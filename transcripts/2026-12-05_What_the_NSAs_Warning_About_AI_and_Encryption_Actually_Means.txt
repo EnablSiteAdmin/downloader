@@ -1,0 +1,1133 @@
+ Is the NSA cryptography warning actually dire?
+ Was the Jensen hearing actually enlightening or just a show trial?
+ These are the hard-hitting questions that we will catch up on today on the AI Daily Brief.
+ The AI Daily Brief is a daily podcast and video about the most important news and discussions
+ in AI.
+ Alright friends, quick announcements before we dive in.
+ First of all, thank you to today's sponsors KPMG, Robots and Pencils, Gartner and
+ Blitzi.
+ To get an ad-free version of the show, go to patreon.com.ai-dailybrief or you can subscribe
+ on Apple Podcasts.
+ If you want to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ Finally, I am excited to announce that we are live with a year-end listener survey.
+ Couple parts of this.
+ It should only take about two or three minutes to finish it.
+ And what I'm looking to understand is how people's AI habits have changed over the
+ course of the year and any interesting predictions you have for next year.
+ It's also a chance to tell me what you want more or less of on the show in 2027 and I'd
+ be so appreciative if you take the time to fill it out.
+ Now in addition to that, I've also got this idea to do an episode at some point over the
+ course of the next month with the working title, The No BS Case Studies of Christmas.
+ And when I say case studies, I do not mean some polished McKinsey-esque thing.
+ I want to know the real dirt of how AI is working inside your companies or not.
+ We talk about all these themes moving to mono threads using video, the personal
+ agent paradigm.
+ And it's very easy to start to think that everyone is out there doing those things.
+ However, especially inside most companies, we're still barely scratching the surface.
+ I want to hear about the stuff that has actually worked internally and I want to
+ hear where you guys have tried and found that for some reason, be it the models
+ or some internal policy or something else entirely, it just didn't work.
+ In other words, I'm not just looking for success case studies.
+ I'm also looking for fumbles where you had to stop and things where the work
+ is still ongoing, but you've already started to learn something.
+ You don't have to provide a ton of information to share those stories, and
+ you can choose whether you want it to be anonymous.
+ Ultimately, I'll include some set of those case studies in an episode later this month,
+ assuming that I get enough of them.
+ So go check it out.
+ All of this will be linked from the top of aidealybrief.ai.
+ We kick off today with an interesting update out of China.
+ DeepSeq is saying that they could limit the release of open models over AI
+ safety fears.
+ In a new report, DeepSeq laid out their policy for systemic risk management.
+ The report detailed four major risks that DeepSeq is now testing their model
+ capabilities against.
+ Cyber offense, chemical or biological risks, harmful manipulation,
+ which is essentially propaganda generation, and loss of control.
+ DeepSeq said that they would now conduct what they call red line analysis for
+ any model demonstrating near frontier performance in certain domains.
+ They wrote, open weight releases may not proceed unless the red line analysis
+ concludes with an internally documented margin of safety.
+ For models that aren't released as open weights,
+ DeepSeq expects to release them as managed services through their web app and API.
+ While the document is only 14 pages long, it describes a fairly thorough risk
+ framework and most notably demonstrates a willingness to hold back open weight
+ models for safety reasons.
+ That would be a fairly big hit for DeepSeq standing in the market as most US
+ enterprises aren't particularly comfortable trusting hosted services provided by
+ the Chinese labs.
+ The report reinforced arguments that we've been hearing over the past year
+ from open source advocates with DeepSeq writing.
+ Open weight release accelerates academic research.
+ It strives economic innovation, increases transparency by allowing external
+ parties to inspect and verify model behavior, allows data to remain under
+ local governance where deployment is on premise, and complements closed systems
+ with customizable defenses that reduce dependence on any single point of failure.
+ These are the reasons we release model weights and they also explain why the
+ question is rarely whether to release but through which channel and on what terms.
+ The purpose of this framework is to manage the risks of open weight release
+ while preserving these benefits rather than to treat openness itself as the risk.
+ The report also took a fairly nuanced view on dual use capabilities like
+ cybersecurity and biological research commenting,
+ we adopt the term dual use deliberately.
+ Capabilities such as autonomy and cyber operations are simultaneously sources
+ of potential severe harm and sources of substantial public benefit.
+ A governance framework that treats them as purely hazardous would neither
+ describe them accurately nor support proportionate decisions.
+ The details I've given you are actually only scratching the surface of the report
+ which is worth a full read if you're particularly interested in AI policy.
+ But in broad strokes, it adds some evidence to the idea that Chinese labs
+ aren't just throwing caution to the wind and pushing highly capable models
+ into the world with little regard for safety.
+ DeepSeq, at least on the surface, is demonstrating a deep and considered
+ view that weighs the risks and benefits of continuing to release open models.
+ Moving back to the US for some fundraising news,
+ cognition is closed to new round of funding valuing the agent lab
+ at a cool $78 billion.
+ The round raised $3 billion and ends what has been a banner year for cognition
+ as a genetic coding became the hottest category in AI startup land.
+ One could argue it's kind of the only category in fact,
+ although that of course would be overstating it just a bit.
+ Now SpaceX establishing a $60 billion price tag for cursor over the summer
+ led many VCs to wonder if they'd been undervaluing their closest competitor.
+ In fact, it has been reported although also denied
+ that cognition turned down an acquisition offer from SpaceX
+ because they thought the company was more valuable as an independent entity.
+ That bet seems to be paying off with cognition raising three rounds this year
+ and tripling their valuation in the process.
+ Revenue is also heading in the right direction,
+ growing from a $900 million run rate in September to $1.4 billion as of this month.
+ Cognition said that the cybersecurity environment is now driving a lot of their business,
+ writing approximately 20% of Devon sessions now involve security work
+ and Devon security scans have grown 5X in the past two months.
+ They're also promoting their product as having tangible ROI,
+ boasting that Citi has achieved a 30% reduction in tech vendor spend,
+ a 20X return on what they put into it.
+ While some categories of AI startup are starting to look a bit soft,
+ there's certainly no such concern for coding agents.
+ Investor at Avenir Andrew Sugru said,
+ we think it's the largest market of AI.
+ It's the fastest growing one and we think it's the best position team to take advantage of it.
+ One company that is reportedly not doing as well in fundraising is OpenAI.
+ The latest negative press for the company
+ comes in the form of rumors of a revenue slump.
+ The Wall Street Journal reports,
+ OpenAI is falling behind internal targets it set for fourth quarter revenue,
+ ratcheting up pressure to improve its finances ahead of a potential public listing.
+ Sources told the Journal that annualized revenue has been stuck at $50 billion since the end of September,
+ blaming a quote, lackluster debut for GPT 6.2.
+ That's around 20% less than their internal target for the final three months of the year.
+ An OpenAI spokesperson claimed the rumors weren't all that meaningful, commenting,
+ we're still in the very early stages of realizing the economic potential of this technology,
+ our advertising business is scaling rapidly,
+ and we're unlocking significant new commercial opportunities in areas like cybersecurity.
+ The Wall Street Journal included a chart that showed
+ relative market share for business customers between OpenAI and Anthropic.
+ It showed that OpenAI briefly reached 50% in September following the release of GPT 6 Astra.
+ However, the market share quickly eroded and currently stands at between 30% and 35%.
+ Notably, and as always, I think these charts should come with a massive asterisk.
+ The Journal used data from OpenRouter, which while very valuable,
+ only accounts for a tiny fraction of overall market spend,
+ and skews heavily towards coding teams buying a la carte tokens rather than enterprise contracts.
+ Still, some think that this seaside dynamic between OpenAI and Anthropic
+ is key to understanding this market.
+ Prinze wrote,
+ Anthropic's revenue flatlined this past summer because people switched to GPT 5.5 and GPT 5.6 sole.
+ OpenAI's revenue flatlined this fall because people switched to Opus 5.5.
+ If you think any of this matters to the AI investment thesis,
+ you are missing the forest for the trees.
+ I will say that while I don't necessarily think that OpenAI's PR troubles
+ are behind them or have even crescendoed,
+ this does all kind of feel like setup for the next inevitable moment
+ where OpenAI reclaims the narrative lead.
+ Think about how many stories that sounded like this or even much worse
+ were coming out about Google,
+ but all it took was an increase in pace in the releases
+ and a particularly good one with Gemini for Neon
+ to not only get Google right back in the conversation,
+ but to actually almost give them more narrative juice
+ because of how bad the press was before.
+ In other words, if you're viewing this strictly from a media cycle perspective,
+ while this stinks and probably isn't fun if you're in OpenAI right now,
+ it's just setting up the narrative comeback arc.
+ Next up, a deal that didn't happen.
+ The Tesla annual general meeting has passed by without a SpaceX merger deal
+ being presented to shareholders.
+ Earlier this week, the Wall Street Journal reported that two Musk companies
+ were close to a deal and aiming to present it to shareholders at Thursday's meeting.
+ However, during the meeting, Tesla board chair Robin Denham said,
+ While we are making progress, we have not yet reached an agreement
+ and we cannot guarantee that we will.
+ Denham added,
+ My fellow hardworking committee members and I are very focused on
+ what is best for Tesla shareholders and for the company's long-term success.
+ That could be reflective of reports that some involved with the deal,
+ believe a 20% premium will be required to get approval from Tesla shareholders.
+ The rest of the meeting touched on the next big project for Tesla,
+ none of which featured new vehicles.
+ The slogan, Amazing Abundance, was plastered all over the venue
+ and Elon Musk discussed Project Crystal Sun,
+ a plan to expand solar production to 100 gigawatts a year.
+ The other big initiative is the Optimus Robot,
+ which Elon hopes to have in full production by the fourth quarter of next year.
+ He predicted the robot business could grow to represent 80% of the company's revenue
+ I think this is also fundamentally part of an amazing future,
+ because who would not want their own personal C-3PO or R2-D2?
+ Reports suggest that the boards are still trying to close the deal by Christmas,
+ but missing this opportunity to present a deal to shareholders
+ suggests that timeline might be a little optimistic.
+ Another company relationship that seems like it's on the ups
+ is that between Meta and Apple.
+ Meta CTO Andrew Bosworth says their feud with Apple is dying down
+ as a result of their struggles to adjust to the AI era.
+ In an interview with Bloomberg's Mark Gurman,
+ Bosworth said the animosity is quote,
+ thawing day by day.
+ There are all sorts of dimensions to this feud that go back more than a decade.
+ It cord all comes down to Facebook being an app on the phone
+ and Apple owning the phone,
+ meaning they get to control Facebook's destiny in a way that Zuckerberg does not like.
+ There's a lot more to it than that
+ and there's been a lot of different back and forth.
+ And even coming into this fall,
+ one would have assumed that the feud was alive and well,
+ but the occasion of the power turnover at Apple
+ seems to have been seen as an opportunity to turn a new leaf.
+ When Meta released Muse Spark Open
+ one month after Apple unveiled their new line of Mac studios,
+ Mark Zuckerberg promoted Apple's new workstation
+ and said that the two companies had worked together
+ to make sure Meta's new model ran well on those computers.
+ Bosworth now says,
+ It was a bit of a one-sided rivalry.
+ We always admired Apple and were disappointed
+ that it was kind of challenging to partner with them.
+ They were at their apex.
+ They didn't have to partner with anybody.
+ So they kind of did what they wanted to do.
+ All pretents of not liking Apple
+ is certainly over at Meta with Bosworth adding,
+ We love Apple.
+ I use Apple products and I'm rooting for them
+ and I think that's a great American company right there.
+ I have a lot of friends there as well.
+ Of course, the underlying cause of the shift could also be
+ that Apple could really use some help sorting out their AI strategy.
+ It's now been two and a half years
+ since Apple Intelligence was first announced
+ and AI Siri is still a complete disappointment.
+ Bosworth didn't go all the way to tease a Muse powered Siri
+ but it certainly seems more likely than before
+ that we could see an Apple Meta partnership.
+ And given that we've now seen Meta move more aggressively
+ into the hardware space with things like their Ray-Bans
+ and more recently their device for Muse,
+ could we see the comeback of a Meta phone?
+ When asked about a smartphone style device
+ with a larger screen,
+ Bosworth said,
+ I'd consider it.
+ He said the hardware vision right now is a constellation,
+ his word of devices with Muse as the central focus.
+ It's Muse at the center
+ and then you should engage with your Muse
+ in the way that's convenient to you.
+ It's not going to be one thing anymore
+ because everyone's different
+ and everyone wants different things.
+ Could be some interesting tie ups ahead
+ and more strange bedfellows to come.
+ For now, however, that is going to do it for the headlines.
+ Next up, the main episode.
+ A new study from KPMG in the University of Texas at Austin
+ found that when people work with AI,
+ similar skills don't guarantee similar outcomes.
+ Researchers studied more than 500 early career professionals
+ and found that the best performers
+ consistently amplified the value of AI
+ by guiding, evaluating, and refining its outputs.
+ These top performers, called AI amplifiers,
+ weren't defined by what they knew alone
+ but by how they worked with AI.
+ Learn more about what separates AI amplifiers
+ from everyone else at kpmg.com slash us slash AI amplifiers.
+ The best teams don't have a single star
+ carrying everyone else.
+ They know their own strengths
+ than each other's weaknesses and play to both.
+ That's the team robots and pencils
+ has built on purpose.
+ Nobody there is grinding through busy work
+ to pad a headcount number.
+ People come for the hard problems
+ and they stay because everyone around them
+ is leveling up at the same time.
+ In a market full of companies
+ that are just trying to hire fast,
+ that's worth a look.
+ Check out robotsandpencils.com slash careers.
+ AI is reshaping how work gets done
+ and C-suite executives have critical questions.
+ What skills do your employees really need
+ in an AI world?
+ Are you reinventing how you work
+ or just tacking on AI?
+ How do you govern AI in employee decisions?
+ How do you redesign key roles
+ and processes for the AI era?
+ Gardner works with business and IT executives
+ and thousands of technology providers
+ to find the right balance
+ between humans and machines
+ and prepare for how AI is reshaping work.
+ Find out how they can help.
+ Visit them at gartner.com slash AI to learn more.
+ Blitzy's understanding of massive code bases
+ unlocks autonomous security fixes,
+ modernization and new features.
+ So what happens when there's no legacy code at all?
+ Greenfield is supposed to be the easy part.
+ Clean slate, no technical debt.
+ But even Greenfield moves at human speed
+ once printed a time.
+ Blitzy changes the unit of work
+ from the developer to the project.
+ Autonomously planning, building,
+ testing and validating
+ entire applications from scratch.
+ Hundreds of thousands of lines
+ of production ready code.
+ One Blitzy customer stood up a brand new application,
+ 534,000 lines of code,
+ compressing a 65-week roadmap into two weeks.
+ Another shipped an entire application
+ with no front-end engineer.
+ Legacy or Greenfield, the answer is the same.
+ Software at the speed of compute.
+ Build what's next at blitzy.com.
+ That's blitzy.com.
+ Welcome back to the AI Daily Brief.
+ Today we are doing some important catchups
+ on two key stories.
+ The first being all these concerns,
+ many of which have been presented in
+ aggressively vague language.
+ And the second, of course, being what we heard
+ and learned, if anything,
+ from the grilling of Jensen Huang
+ on Capitol Hill yesterday.
+ First off, more details are emerging
+ about Wednesday's NSA cryptography warning.
+ And in short, while it is something to care about
+ and a reason to rally the troops for the next phase,
+ it certainly is the case that the crisis
+ isn't as massive as some had feared.
+ You might remember that on Wednesday, December 2nd,
+ the NSA issued an advisory bulletin
+ directing organizations to transition
+ to post-quantum cryptography as soon as possible.
+ They cited recent disclosures from multiple AI labs,
+ which, quote,
+ impact the security of some cryptographic systems
+ currently in use.
+ I covered the initial wave of panic on yesterday's show,
+ but The Financial Times has published some comments
+ from anonymous sources that gives a bit more context.
+ The FT writes,
+ The findings did not compromise RSA 2048 encryption,
+ the main standard used to secure websites,
+ online banking, email,
+ and tools used to securely access the internet.
+ That came from two sources that were familiar
+ with the disclosures.
+ Those sources also confirmed that the advisory
+ had nothing to do with Anthropics Monday announcement,
+ which most cryptography experts had already suggested.
+ The Times also printed that tech companies
+ are urging the government to clarify the threat
+ and provide further details to calm fears.
+ During the initial wave of discourse,
+ many suggested that the NSA should specifically name
+ the affected cryptographic schemes to quell fears.
+ Indeed, in the cold light of day on Thursday morning,
+ many criticized Cloudflare's CEO Matthew Prince
+ for fanning the flames of panic.
+ He has deleted several of his concerning 3AM posts,
+ including a comment that things are worse
+ than breaking RSA 2048 encryption.
+ After spreading the Doomsday message overnight,
+ many were surprised that Cloudflare's response
+ was merely to speed up their quantum migration timeline
+ from 2029 to 2027.
+ Alex Fatif wrote,
+ Wait, that is the urgent morning update
+ that Matthew Prince teased at 3AM
+ after telling people to assume all RSA
+ and elliptic curve is affected?
+ I just read Cloudflare's new Project Quantum Leap post
+ and I called it two hours ago.
+ They're using that fear to pull everyone straight
+ onto their own stack.
+ There are zero new cryptographic details in it.
+ It repeats CISA's line that recent advances, quote,
+ do not present an immediate and widespread threat,
+ admits replacing internet systems, quote, could take years,
+ and sets Cloudflare's own deadline
+ for post-quantum cryptographic authentication at Q2 2027
+ and full internal migration by the end of 2027.
+ And then comes a dedicated section
+ called How You Can Use Cloudflare
+ to make the post-quantum transition
+ that pitches companies on putting
+ unprepared origin servers behind Cloudflare Tunnel,
+ putting their corporate network on Cloudflare One,
+ moving SSH behind Cloudflare Access
+ and using Cloudflare's new Q1 2027 certificate authority.
+ Nine hours ago, it was 3AM cryptic riddles
+ about not holding crypto.
+ At noon, it's an enterprise in zero trust onboarding brochure.
+ Now, certainly, I don't think that most people have any issue
+ with a company promoting its services
+ and saying, hey, this thing that's coming
+ makes the need for those services even more pertinent.
+ It's the combination with the extremely cryptic
+ and, frankly, fear-fanning posts of the CEO
+ that has people annoyed.
+ But hey, it worked.
+ Cloudflare stock was up 13% on the day.
+ Still providing more evidence
+ that this should be seen as a call to arms
+ rather than an emergency,
+ Google VP of Security Heather Atkins announced on Thursday
+ we've been championing this transition since 2015
+ and we accelerated our timeline to 2029.
+ They announced that Chrome will stop trusting keys
+ that use 256-bit elliptic curved cryptography
+ in three months' time,
+ which gives us a pretty good indication
+ of which cryptography scheme is affected.
+ Overall, the longer this story goes on,
+ the more it feels like the next dimension
+ of what we got with the announcement
+ of Project Glasswing back in the spring.
+ Remember, when Anthropic announced Project Glasswing,
+ they said that their new models had reached
+ a certain level of capability
+ when it came to cybersecurity issues
+ where they needed a mass movement
+ to get people to offensively close vulnerabilities
+ before the models were released more broadly.
+ So far as I can tell all of this amounts to the fact
+ that this newer generation of models
+ has driven that even further
+ and then it's not just bugs in the code
+ that people need to be working on
+ but more fundamental changes
+ to the way that they secure their systems in general.
+ And it seems to be the case if that was a three-year plan,
+ maybe it should now be a one-year plan.
+ All of that is important
+ and something that should get wide coverage.
+ It is not, however,
+ something which suggests that people should run out
+ and buy guns in gold and bury them in their backyard
+ as a lot of the tone of the coverage has been.
+ One sub-story, however,
+ is that in the cryptocurrency space,
+ fears are still running hot.
+ For most entities, a viable cryptographic attack
+ means losing customer data
+ or having critical systems go down.
+ For crypto owners,
+ particularly those that are over-invested in the asset class,
+ a viable cryptographic attack could destroy their net worth.
+ Plenty of influential people announced
+ that they'd sold sizable portions of their Bitcoin
+ largely due to the uncertainty
+ rather than any clear knowledge
+ that this revelation would destroy the asset class.
+ Others put out a rallying cry.
+ Justin Drake, a developer who works on Bitcoin security,
+ wrote,
+ Dear blockchain industry,
+ we are in cryptographic war mode.
+ We shall survive. We shall thrive.
+ Do not panic. Do not rush.
+ A small percentage of us must act,
+ and we will with focused urgency.
+ His assumption is that the elliptic curved cryptographic keys
+ that secure Bitcoin wallets
+ are no longer unconditionally safe.
+ However, his belief is that the NSA warning
+ probably implies an attack on those keys
+ is now cheaper than previously believed
+ rather than all of a sudden trivial.
+ His advice was that anyone holding less than $10 million
+ doesn't need to freak out
+ as it's unlikely an attack of their wallets
+ is economically viable.
+ For custodians holding other people's money,
+ he suggested moving funds to wallets
+ that have never transacted.
+ Known cryptographic attacks rely on deriving
+ a private key from a public key,
+ which is broadcast during a transaction,
+ so this method should boost protection against attacks.
+ This is, by the way, exactly what Coinbase
+ has been doing for some time now.
+ CEO Brian Armstrong posted a note
+ he sent his team stating,
+ A sense of urgency is healthy,
+ and I appreciate the NSA
+ encouraging every organization to get ready.
+ Fortunately, we've been preparing for years
+ at Coinbase for a world
+ where we may need to upgrade to post-quantum cryptography.
+ Those system upgrades are already well underway.
+ He noted that their custody setup
+ is already quantum resistant
+ because they don't disclose their public keys.
+ They will continue adding further safeguards,
+ but Armstrong said,
+ There is no immediate threat
+ and Coinbase and cryptocurrency are safe,
+ but we don't expect everyone to understand
+ the nuance and implications of these announcements,
+ and it's imperative we do everything in our power
+ to maximize customer trust
+ and combat fear, uncertainty, and doubt.
+ It's also possible that additional discoveries
+ will be made in the future
+ that shorten the timeline even further.
+ Therefore, I've decided to call a Code Red
+ to accelerate our work
+ delivering post-quantum protections.
+ For Coinbase, the Code Red means
+ that quantum hardening is the top priority,
+ and anyone working on it
+ can demand all necessary resources.
+ Armstrong said this was only a short-term sprint,
+ but that they would continue working
+ to be prepared for future AI advancements.
+ Binance had a similar outlook,
+ writing in a statement,
+ Over the past 24 hours,
+ new warnings across the tech sector
+ have sparked urgent conversations
+ about encryption
+ and the timeline for post-quantum cryptography.
+ Here's where things actually stand
+ and what we're doing about it.
+ There is no public evidence
+ that the cryptographic algorithms
+ securing Bitcoin or other major blockchains
+ have been broken.
+ Your funds on Binance and on Chain remain safe.
+ No action is required.
+ Still, they continued,
+ We don't wait for theoretical risks
+ to become operational ones,
+ and listed several steps
+ that are already underway,
+ including engaging with experts
+ and government sources,
+ reviewing cryptographic dependencies
+ across their platforms,
+ and coordinating with cryptocurrency projects
+ to update their blockchains.
+ Largely, the warning was for customers
+ to be extremely cautious
+ of phishing attacks during this moment,
+ explaining that they would never ask
+ customers to migrate
+ to a quantum safe wallet
+ or upgrade their encryption.
+ They concluded,
+ cryptographic transitions have happened before.
+ The industry adapts by working together early
+ and we're ready to do our part.
+ Even for those of you
+ who never pay attention to crypto at all,
+ this might be the rare area
+ where, since they have even more
+ of an incentive to get out ahead of this problem,
+ what these companies do over the next several months
+ might provide some useful templates
+ for other types of companies
+ that can learn from their learnings
+ and move even farther faster.
+ Now, the second big update
+ that we needed to do
+ was around the Jensen-Huang NVIDIA scandal.
+ Huang has concluded his time in Washington,
+ at least for now,
+ with a public hearing
+ in front of the Senate banking committee.
+ And yet, many questions remain unanswered.
+ Huang was grilled for several hours on Thursday,
+ which represents the first time
+ we've heard the details of the scandal
+ directly from the CEO.
+ However, anyone who turned into the hearing
+ looking for a major bombshell
+ or a smoking gun came away empty-handed.
+ For those of you who don't
+ spend much time watching these things,
+ congressional hearings are not
+ necessarily known for their quality.
+ Many lawmakers are more interested
+ in using their allotted time
+ to generate a viral clip
+ than they are in actually
+ getting to the heart of the matter.
+ Still, this one seemed particularly bad
+ on that showtrial kind of dimension.
+ Plenty of senators were still pronouncing
+ the company's name as NVIDIA,
+ and during what was supposed
+ to be an impactful line of questioning,
+ Senator Elizabeth Warren accused Jensen
+ of having knowledge
+ that Megaspeed's biggest customer
+ was Aliyaba.
+ The point, of course,
+ is not to dunk on the senators
+ for misspeaking.
+ But for those who view this
+ as the most important
+ national security scandal in decades,
+ not being fully across your briefs
+ such that you can pronounce
+ the names of the companies involved
+ isn't a particularly encouraging sign.
+ Indeed, many felt that the most pressing
+ issue for lawmakers
+ was social media impressions.
+ Tech journalist Kylie Robison wrote,
+ I am not well informed
+ on the history of Senate hearings,
+ though I've watched many as a reporter.
+ Have they always been
+ such unserious clip farming campaigns?
+ Was there a shift at some point?
+ Like, did the tiktokification
+ of our government happen overnight?
+ Steve Howe from Silicon Data commented,
+ Watching congressional hearings
+ is like watching keyboard warriors
+ argue on X without the keyboards.
+ The problem with this
+ is not just that it's annoying,
+ and we here at the AI Daily Brief
+ strive to live in the real world,
+ which unfortunately means recognizing
+ that just like politicians
+ need to fundraise,
+ they also need those social media
+ impressions as well,
+ even if we wished it weren't so.
+ The issue
+ is that their time with Jensen
+ is zero-summon limited.
+ If you use four of your five minutes
+ to try to get a gotcha,
+ that means you only have
+ one of your five minutes
+ to try to get real answers.
+ And of course, the answers
+ shouldn't just be the one
+ that these senators want,
+ but should be the ones
+ that the public is owed.
+ To give one example,
+ and not to call out Senator
+ Alsobrook specifically
+ because she certainly wasn't
+ the only one,
+ her line of questioning
+ about Nvidia changing
+ their reporting around sales
+ to Singapore
+ completely missed the mark.
+ This was a critical part
+ of the scandal,
+ with Nvidia reporting
+ 22% of their sales
+ into Singapore
+ in Q2 of 2025.
+ The following quarter,
+ they changed their reporting standards
+ to list sales
+ by a company's headquarters
+ instead of where the chips were sent.
+ Many believe this was done
+ deliberately to obscure
+ the volume of chip smuggling
+ moving through Singapore.
+ The important question
+ to get on the record
+ was why Nvidia changed
+ this reporting standard
+ in the quarter
+ after Alice Huang
+ was questioned
+ by authorities in Singapore.
+ Instead,
+ Alsobrook's treated it
+ as an issue of shareholder disclosure.
+ That allowed Jensen
+ to dodge the question,
+ responding that Singapore
+ is a billing and procurement
+ entities hub
+ and implying that the change
+ provided more accurate information
+ to shareholders.
+ Again,
+ it was not just Alsobrook's
+ who missed the point
+ of the line of questioning
+ prepared by her staff
+ and to her credit,
+ at least she was trying
+ to ask something substantive.
+ But overall,
+ it seemed like most lawmakers
+ were primarily interested
+ in being seen
+ as being tough
+ and grilling Jensen.
+ To the extent that we learned
+ anything,
+ it was the confirmation
+ that Nvidia's compliance practices
+ were not up to scratch.
+ Jensen acknowledged,
+ for the first time publicly,
+ by the way,
+ that Nvidia chips
+ have made their way to China,
+ stating,
+ Regretfully,
+ I do believe that computers
+ are being smuggled
+ with our chips in it.
+ However,
+ he blamed Nvidia's customers
+ on a complicated supply chain,
+ adding,
+ Along the path,
+ there are sources of leakages.
+ Jensen testified
+ that it wasn't feasible
+ to track the chips
+ all the way to their destination.
+ He said,
+ It is nearly impossible
+ for a chip company
+ to understand the end users
+ several, several layers
+ down the supply chain.
+ Knowing the end user
+ of an end user
+ of an end user
+ continues to be difficult.
+ Still,
+ when Senator McCormack
+ asked if Jensen was aware
+ of Nvidia chips
+ being used by the Chinese military,
+ he had a slightly different response, commenting,
+ I believe we are aware
+ of our customers' customers' customers.
+ As for the Chinese spy angle,
+ Jensen testified
+ that he wasn't aware
+ that Alice Huang was a Chinese spy
+ and hadn't even considered
+ the possibility.
+ He said he received legal advice
+ that he wasn't required
+ to disclose the relationship
+ to the US government,
+ despite having a security clearance
+ to receive classified information.
+ And when asked
+ if he had security clearance,
+ Jensen responded
+ that he wasn't sure.
+ This was the primary focus
+ of the hearing,
+ but at the end of the day,
+ there wasn't much there.
+ Arguably the larger bombshell
+ came from Nvidia
+ General Counsel Tim Teeter,
+ who testified behind closed doors
+ on Wednesday.
+ He told lawmakers
+ that Jensen had proposed
+ the company hire Alice Huang
+ as a government liaison
+ for the CCP.
+ A suggestion that Teeter said
+ was not a good idea.
+ Jensen's definitive statement
+ on the chip smuggling was,
+ It is my belief
+ that Nvidia has not sold
+ restricted chips
+ to any customer
+ it believed was diverting
+ or would divert chips to China.
+ Diversion is not acceptable
+ and will not be tolerated.
+ I did not believe Megaspeed
+ was diverting chips to China.
+ Now of course,
+ none of this is to say
+ that Jensen should be taken
+ at his word
+ and he may have stepped
+ in a few very large holes
+ along the way.
+ I've so far shared
+ the broad criticism
+ of the show trial nature
+ coming from the senators,
+ but it's not like Jensen here
+ showed up with a bunch of candor
+ and a willingness
+ to really engage.
+ In fact, lawmakers were
+ visibly frustrated
+ by the lack of candor.
+ With Senator Pete Ricketts fuming,
+ you couldn't recall
+ disclosing your relationship
+ to federal security officials
+ or even your security clearance level.
+ You claim not to know
+ that the Chinese military
+ uses Nvidia chips.
+ You claim to be unaware
+ that Chinese intelligence
+ was targeting your technology.
+ You spent years telling us
+ about China's chip industry
+ and why it needs Nvidia's technology.
+ Yet when it comes to threats
+ posed by communist China,
+ you seem to know
+ remarkably little.
+ You don't have credibility here.
+ I don't believe a single word
+ that you say.
+ To be clear,
+ although that hearing is over,
+ it certainly doesn't mean
+ that Jensen is out of hot water.
+ As to the question of
+ whether there would be
+ any actual charges
+ levied at Jensen or Nvidia,
+ it's difficult to find
+ an obvious answer.
+ Many pointed to the line
+ of questioning from Senator
+ John Kennedy
+ as the toughest of the day.
+ He grilled Jensen
+ about his affair with Alice Huang
+ and being ignorant
+ of her presumed links
+ to the Chinese government.
+ At the height of his questioning,
+ Kennedy asked,
+ through this naive,
+ do you think Elvis
+ is still alive?
+ Do you think you can land
+ on the sun
+ if you go at night?
+ Perfect for a social media clip.
+ And certainly,
+ Kennedy's questions
+ tend to be the funniest
+ of this genre.
+ But to be clear,
+ it got very little
+ on the actual record
+ from Jensen.
+ Summing up,
+ journalist David Morris wrote,
+ This was absolutely not
+ a masterful cross-examination.
+ The entire hearing
+ was primarily outrage theater
+ that Huang had made himself
+ extremely vulnerable to.
+ The substance will take
+ a lot more time and work.
+ Arguably, mispronunciation aside,
+ Senator Elizabeth Warren
+ was more successful
+ in pinning Jensen down.
+ Her line of questioning
+ went to export paperwork
+ lodged with the Commerce Department
+ and whether Jensen
+ knowingly misled the government.
+ Warren threatened to
+ publicly release the documents
+ and alleged that Jensen
+ breached scores
+ of export control laws
+ and securities laws.
+ Once the dust settled,
+ Warren told reporters
+ that Jensen, quote,
+ demonstrably lied to Congress.
+ That is a felony.
+ Still, if after all of this,
+ all Congress ends up
+ with his perjury charges
+ rather than export control
+ violations,
+ it will certainly feel like
+ this was more than
+ a bit performative.
+ Thomas Massey,
+ the exiting GOP congressman
+ who has clearly stopped caring
+ about putting up appearances,
+ kind of gave the game away.
+ In a walk-and-talk interview
+ with TMZ Outside the Capitol,
+ he said,
+ It's all overblown.
+ You can buy some of these
+ chips for your gaming system.
+ China's gonna make this
+ stuff on their own.
+ I think it's all about nothing.
+ I'm not kidding you,
+ you can't ban math.
+ Our best open models
+ come from China.
+ At that point,
+ the flabbergasted journalist asked,
+ AI can kill us all, right?
+ Chuckling Massey responded,
+ No.
+ That's what some of the AI CEOs
+ want you to think,
+ so that you can't have it
+ at your house.
+ It's all about trying
+ to maintain power
+ among a limited set of people.
+ This is not about
+ some export scandal.
+ Asked if he cares
+ about the Jensen hearing,
+ Massey said,
+ I care.
+ I think people
+ are wasting a lot of time on it.
+ At that point in the interview,
+ Massey noted that
+ he spent six years
+ at the MIT AI lab
+ so knows his stuff.
+ He concluded,
+ People are trying to treat
+ AI like nuclear energy.
+ That it's something
+ only government should use
+ and that it could kill us all
+ or do wonderful things
+ for us all,
+ but the government's
+ got to control it.
+ AI is more like fire.
+ Can fire burn your house town?
+ Sure.
+ Should we keep people
+ from putting it
+ in their fireplaces?
+ No.
+ It's not about keeping it
+ from China.
+ It's about keeping it
+ from you.
+ Still, after all was said
+ and done,
+ the single sentence
+ that I think sums this all up,
+ more than anything else,
+ comes from China hawk
+ Chris McGuire
+ who sits on the council
+ on foreign relations.
+ He said,
+ Simply put,
+ that after the hearing today,
+ it was quote,
+ astounding
+ that we still don't have answers
+ on how many Nvidia chips
+ went to mega speed.
+ And indeed that is the level
+ of basic information
+ that did not get addressed
+ during this hearing.
+ Now speaking of hearings,
+ it seems like
+ Commerce Secretary Howard Lutnick
+ will testify in an open hearing
+ later this month
+ for many getting to the bottom
+ of why the Commerce Department
+ didn't crack down on chip smuggling
+ is an even bigger scandal
+ than Nvidia's conduct.
+ There's an argument
+ that Nvidia has only used
+ the loopholes provided
+ by the Commerce Department
+ which if that's the case,
+ it is the policies
+ of the Commerce Department
+ that are worthy of intense scrutiny.
+ Throughout the week,
+ Senator Lutnick has flip-flopped
+ on whether he would willingly
+ give testimony.
+ He was originally going to appear
+ voluntarily at a hearing
+ scheduled for next week,
+ but he pulled out earlier
+ in this week.
+ This led to Senator Tim Scott
+ calling him out in public
+ on Tuesday night
+ and threatening to compel
+ his testimony.
+ On Wednesday,
+ Axios reported that
+ Lutnick had struck a deal
+ with Scott
+ and would testify
+ behind closed doors,
+ leading to intense scrutiny.
+ Senator Elizabeth Warren
+ who will take over
+ from Senator Scott
+ as the chair of the banking
+ committee in January
+ told the press,
+ he can do it now
+ in December,
+ or he can do it in January.
+ On Wednesday night,
+ Lutnick cracked,
+ declaring in the next post,
+ You guys want a public hearing?
+ I have nothing to hide.
+ See you on the 17th.
+ LFG.
+ Senator Tom Tillis
+ wants to eliminate any doubt.
+ At the beginning of Jensen's
+ hearing,
+ he interacted to propose
+ a subpoena vote,
+ stating,
+ Since Mr. Lutnick posted
+ last night that
+ he's in an LFG mood
+ to come and meet with us,
+ I'd like to eliminate
+ the speculation
+ among the press
+ as to whether or not
+ he will show up.
+ Committee chair Tim Scott
+ elected not to take that vote,
+ declaring it unnecessary,
+ but was clear that he
+ wouldn't tolerate Lutnick
+ skipping out on his appearance.
+ Finally, President Trump
+ is trying to get this
+ all over and done with.
+ In a mid-hearing
+ social media post he wrote,
+ Congress should do its work
+ thoughtfully and tough,
+ but if nothing is found,
+ it should be ended.
+ Jensen should be allowed
+ to focus on growing
+ Nvidia,
+ and they should continue
+ to dominate China
+ and everyone else
+ in what has become
+ the single most important
+ weapon in the world today,
+ a chip.
+ Separately,
+ in an interview with
+ The New York Times,
+ Trump said he's open
+ to investigations.
+ Quote,
+ I feel the Republicans
+ should do whatever they
+ want to do to feel comfortable.
+ I want the total truth
+ to come out.
+ Whatever the truth may be,
+ I want that to come out.
+ Still The Times noted
+ that he's still standing by
+ Jensen,
+ but reserving the right
+ to pull support
+ as new information emerges.
+ So there you go.
+ To the extent
+ that there is any takeaway,
+ it's that we are now
+ officially living life
+ at 11,
+ and media opportunitism
+ and outraged theater,
+ cloud chasing
+ through being appalled,
+ all of those are turned
+ up to about a 20.
+ Unequivocally,
+ there is plenty
+ to be outraged about,
+ and based on the little
+ that we've learned
+ so far when it comes
+ to this cryptography issue,
+ there is work to be done,
+ but the disposition
+ with which we engage
+ in all of that does matter.
+ So hopefully,
+ we can all turn it down
+ just a little bit.
+ For now though,
+ that is going to do it
+ for today's AI Daily Brief.
+ Appreciate you
+ listening or watching,
+ as always,
+ and until next time,
+ peace.
