@@ -1,0 +1,326 @@
+ From context audits to monothreads to thinking about yourself as a director and editor,
+ here are 15 ways to improve your use of AI and get more out of it right now.
+ The AI Daily Brief is a daily podcast and video about the most important news and discussions
+ in AI.
+ Alright friends, quick announcements before we dive in. First of all, thank you to today's
+ sponsors KPMG, Robots and Pencils, Gartner and Blitzy. To get an ad-free version of the show,
+ go to patreon.com slash aidailybrief or you can subscribe on Apple podcasts.
+ And to learn more about sponsoring the show, send us a note at sponsors at aidailybrief.ai.
+ Welcome back to the AI Daily Brief and welcome to another weekend Big Think slash
+ Long Reads episode. And I don't know about you guys, but after the last couple of weeks,
+ I've almost had too much big think. We are now absolutely swimming in the seas of change
+ and contending with the mass acceleration not just in AI but in the discourse around AI.
+ We've got Jensen testifying in DC, warnings about cryptography from the NSA,
+ and all sorts of very important issues that I will continue to cover day in and day out for
+ you. But in the meantime, we also have this super powerful new set of tools that could,
+ for most of us, be helping even more than they currently are. Remember, the whole point
+ of trying to fight through the rest of those issues is the payoff of what we can do with it.
+ And so with that in mind, I thought for this Long Reads episode, it'd be more fun at this
+ moment to do an operator's cut with a fairly unstructured rip through a bunch of different
+ things I'm thinking about right now about ways that each of us could be doing more or
+ getting more out of AI right this moment. Obviously, I'm going to be biased towards
+ using it for work and there's probably another 15 I could think of from a personal
+ perspective, but in no particular order, and more or less off the top of my head,
+ let's talk through some ideas for doing more with AI. One quick honorable mention that I
+ didn't put on here because I've said it so many times at this point, just assume that for each of
+ these, you should be using voice more than you probably are to engage with AI, whether it's
+ through something like Whisper that you've got installed on your machines, or through the native
+ voice tools inside something like ChatGBT. I know it can feel weird, especially for the boomers,
+ Gen Xers, and elder millennials among us. And this is not to say that there aren't
+ times that writing is extremely valuable to structure your thoughts and consolidate ideas.
+ But in general, when it comes to the frenetic go go go of using AI, your voice is going to be a lot
+ faster. In any case, idea number one for getting more out of AI is to try things that used to not
+ work again. This is a mistake that's really easy to fall into, which is assuming or even
+ less than assuming just not really thinking about the fact that you might have written off
+ certain types of use cases for AI, because previous models just weren't that good at them.
+ But in many cases in the meantime, in the two or three different model releases since you
+ last tried that thing, that might have been a new capability that was actually unlocked.
+ It's worth doing a little bit of a personal inventory to think about things that you had
+ wanted and been excited for AI to potentially help you with in the past that the models that you
+ tried with just weren't quite good enough to do. A lot of the story of the models of the last
+ year, especially models like Opus 4.5 and more recently Opus 5.5, is these subtle but
+ clear capabilities jumps that came with a bunch of new use case on locks that really
+ transformed the landscape of what was possible. People only figured those things out by doing them
+ and often that meant trying something again rather than leaving it in the pile of things
+ that AI can't do yet. One example that I've seen recently of this that I'll admit that I'm not
+ completely yet bought into, the team at every recently published an article about how you
+ could set up AI to actually sound like you in writing. This has been a long desired thing,
+ especially for the content creator among us. And while I still don't believe it, maybe
+ that's just my old biases getting in the way of something that could be really powerful.
+ The next up is a mindset shift where something that I'm really trying to embrace these days
+ is thinking of myself as director, but frankly even more as editor. And let me explain. I think the
+ director part will be a little bit more intuitive to lots of you. If you've started to work with
+ agents, especially in the context of modern harnesses, where you are interfacing with a
+ main organizer or coordinator agent that's going off and spinning up sub agents or teams of
+ sub agents to do the work, thinking about yourself as a director that is setting the
+ goals, the parameters, the guardrails, reviewing the first versions coming back with feedback,
+ that will probably be a little bit familiar. A director is a creative analogy, but it's also
+ a manager type role. Still, if you're not thinking about yourself like that yet,
+ I do think that for big, big chunks of knowledge work, that is how you have to think about
+ yourself. No longer as doing the work, but as managing a team of digital intelligences that
+ do that work for you. The editor piece, though, is a bit more of a tough pill to swallow.
+ I've been feeling this a lot in the context of my new process for the new podcast, How We Got Here.
+ Those shows are about an hour long. They involve a ton of upfront planning where I am
+ working with AI to architect the narrative that I want, to get into how it's structured,
+ to get into the subsections of each chapter, and then long before we record,
+ to start to edit the dossier of bullets and facts and talkover points that become the
+ raw material that I then go riff over. That upfront part involves a lot of the
+ directorial iteration. But then, each episode also comes with a companion experience,
+ which can be a five or six thousand word essay that's meant to not just be a transcript of the
+ show, but to really put it in the format that makes sense for reading. Now by the time the AI
+ is working on that essay, it has the full transcript of my episode as I performed it,
+ meaning it's got a narrative flow that it can hue pretty close to. But that doesn't mean that
+ it's not going to do all sorts of AI type things with the writing. At first, I was
+ super annoyed at how long I was spending editing what it produced. I had to build a custom CMS to
+ be able to edit it line by line and paragraph by paragraph, because there were so many changes
+ to make. It wasn't like I could just feed it into the box. I had to build it into the software
+ itself. And what I realized at some point was that that sort of editing was not a distraction
+ to the job, not some annoying piece that was holding me from getting back to the real stuff
+ by nature of the world as it is now. That editing is the real stuff. And even
+ though if you said to me, what's more fun writing an essay or editing an essay,
+ I would 100 times out of 100 say writing it. The reality is I couldn't be writing a 6000 word
+ companion essay alongside the episode without the use of AI. It simply wouldn't be possible.
+ Meaning that if I want that asset, being the editor is the job. I'm sure there are
+ going to be other things like this that we all realized too, about where our jobs simply
+ have changed, not always in ways that we love, but which when we take a step back,
+ enable something that totally wasn't possible before. And even if they introduce a new sort of
+ pain, that pain we determine is very much worth it for the product that we get out on the other side.
+ The problem is that if we don't accept some of those painful new things like editing these essays
+ is a part of the job. That's how we get a world of slop. By the way, before we shift to the
+ next one, another valuable thing that editing might help with is seeing that this woman,
+ despite using GPT image 2.6, still has three arms.
+ Idea number three for getting more out of AI right now is for those of you who are still working
+ exclusively in the co-work or chat GPT type paradigm and haven't made the jump yet to the
+ cloud code or codex interface. Now, obviously, these user experiences are increasingly blending.
+ What's more, even the chat GPT and regular cloud or co-work side of those applications
+ is still doing things with code underneath. However, it's very clear that when it comes
+ to feature innovation and core interaction principles that the labs are experimenting with and trying
+ to bring into our AI experiences, it's cloud code and codex where they first live
+ and where they're really pushing. One of the best examples of this right now is cloud code projects,
+ which are where the monothread paradigm that I'll talk about in a little bit primarily lives.
+ I think even if you don't view yourself as a coder and even if you don't yet have things that
+ you do with code, even if you're not a coder, just try taking some of your normal work
+ like an ongoing brainstorm or an ongoing marketing campaign type of work and do it in cloud code or
+ codex instead of where you normally do to get a feel for how those interfaces differ and see if
+ they might add some new types of value. Speaking of which, and by the way, if you are not yet
+ doing anything with code or software, now is a good time to try. I did an episode a couple of
+ months ago about all the different types of work where you once had one type of output,
+ think a slide deck or a spreadsheet or a report where I suggested you instead use HTML and build
+ a website as the asset that comes out. It takes some time on task to figure out where doing your
+ traditional knowledge work with the help of code and writing software is actually worth the
+ additional effort as opposed to just how you used to do it before and it won't be everywhere.
+ But unfortunately, that's a set of work that just has to be figured out through experimentation.
+ One really easy example if you need an idea is whatever sort of end of year reporting
+ you're doing, where you have to summarize a bunch of things that happened. Try doing it by
+ building a website instead of whatever you were planning to do. I think you might be surprised
+ how different it is when you have the transformed tapestry of the endless digital landscape that
+ a website can represent to present information, to make that information interactive, to let people
+ wander down trails specifically within the information that weren't just the way that
+ you structured it. Imagine for one person who cares more about the financial side of
+ something and the other person who cares more about the examples of the campaign and the
+ other person who cares more about the overall narrative, each of those, while starting from
+ the same experience, could be very different rabbit holes that building that presentation
+ or that report with code can enable in a way that any sort of standard click-through
+ presentation never could. Now for the folks among you who are perhaps a little bit more
+ advanced at using code and software, but who maybe are still in that mode of simply
+ replacing PowerPoints with websites, another next step you could take is to experiment with
+ building one small personal tool that is really discreet to a need that you have and
+ that doesn't exactly fit some other type of software that you might buy or where the
+ software that you would buy is too expensive for it to make sense, but the building of it might
+ not be. The example that we saw most often in the personal software episode from last week
+ was personal CRMs, where people built really discreet specific types of contact management
+ systems that really reflected exactly what they were trying to achieve and didn't come with
+ all the baggage of the standard off-the-shelf systems. An example that I was just discussing
+ is the fact that I built my own content management system for the how we got your website
+ as opposed to using something off the shelf like a sub-stack. This is a good exercise I think both
+ in terms of understanding how the tools out there allow you to build things as well as in
+ building some reps with the inevitable set of services that you're going to have to
+ integrate to actually make it work, things like for sell, get hub, maybe plugging in APIs for image
+ or video models and strictly from the standpoint of understanding where personal software might
+ actually be worth it, again I kind of think that that's something that you can only figure
+ out by trying. Now one specific recommendation that I have that builds on the whole cloud code
+ and codex thing is you've probably heard at this point I am very monothread piled. The paradigm
+ shift that we're seeing is sort of like when organizing files on our computer shifted from
+ folders to search. Once you got that spotlight window on your Mac, where you put a particular
+ file as long as you remember that file's name became a lot less important. Now this
+ of course doesn't mean that people don't still use folders. Even the most spotlight
+ and search piled among us still have some things that make sense to be organized in that sort of
+ folder format. And that's kind of what I'm seeing now with the way that the labs are having people
+ organize projects. The old version of projects in cloud, which confusingly still exists because
+ they're using the same name, was basically that folder system where you would group a set of
+ sessions that had shared contexts, shared set of artifacts, shared access to a specific group
+ of files, but which were each and of themselves their own sessions just grouped
+ basically in a folder. The new projects has one single thread that is the main thread
+ and the main coordinator agent that you're interacting with for everything. It then spins
+ up and maintains sub threads, which are basically collapsible in a right side panel,
+ which you never have to see or interact with if you don't want to, but which also you can
+ click into and dive down and see the full record of what they've done. So the ideas
+ for something like AIDB, instead of having a project and folder for social clips and another
+ one for episode ideas and another one for custom software that I built to run the whole affair
+ and another one for sponsors, all of that is managed through a single mono thread with one
+ coordinator agent that can be called upon to tap into or create a new sub thread at any given time.
+ Some people will find it extremely intimidating and it probably will be a level of organization
+ that feels too messy to really be comfortable with. Certainly though, for me, it is much more
+ reflective of how I work and I think has a lot of benefits. I'm still in the middle of
+ figuring out where I prefer the more traditional folder style project systems and my guess is
+ that they won't force us fully to choose and we'll still offer both of those types of options.
+ But I do think that since the mono thread is the new paradigm, it's worth getting some reps in with.
+ A new study from KPMG in the University of Texas at Austin found that when people work with
+ AI, similar skills don't guarantee similar outcomes. Researchers studied more than 500
+ early career professionals and found that the best performers consistently amplified the value of AI
+ by guiding evaluating and refining its outputs. These top performers called AI amplifiers weren't
+ defined by what they knew alone, but by how they worked with AI. Learn more about what separates
+ AI amplifiers from everyone else at KPMG.com slash us slash AI amplifiers.
+ The best teams don't have a single star carrying everyone else. They know their own
+ strengths and each other's weaknesses and play to both. That's the team robots and pencils has built
+ on purpose. Nobody there is grinding through busy work to pad a headcount number. People come for
+ the hard problems and they stay because everyone around them is leveling up at the same time.
+ In a market full of companies that are just trying to hire fast, that's worth a look.
+ Check out robotsandpencils.com slash careers. AI is reshaping how work gets done and
+ C-suite executives have critical questions. What skills do your employees really need
+ in an AI world? Are you reinventing how you work or just tacking on AI? How do you govern AI in
+ employee decisions? How do you redesign key roles and processes for the AI era?
+ Gartner works with business and IT executives and thousands of technology providers to find
+ the right balance between humans and machines and prepare for how AI is reshaping work.
+ Find out how they can help. Visit them at Gartner.com slash AI to learn more.
+ Every AI coding tool on the market does the same thing first. It starts writing code.
+ Blitzy does the opposite. Before writing a single line,
+ Blitzy spends days reverse engineering your entire code base. Thousands of agents ingest millions of
+ lines mapping every dependency, every undocumented constraint, every architectural decision made
+ over the last decade. The result is a dynamic knowledge graph that understands your software
+ the way a principal engineer would after 30 years in the building. Other tools guess
+ it context with grep searches and markdown files, Blitzy never guesses. It builds true
+ understanding first, then delivers over 80% of entire software epics autonomously,
+ validated, end-to-end tested production grade pull requests. That's why Fortune 500 engineering
+ teams trust Blitzy with the code bases that matter most. See for yourself at Blitzy.com,
+ that's blitzy.com.
+ Speaking of context, a great thing to do, especially as we head into the new year,
+ is to do a context audit. What I mean by that is pull up clod or codex or Gemini or
+ whatever model you use, and with whatever systems it has access to, have it go audit all of the
+ information about you, your work, your projects, etc. that it has access to. I wouldn't be
+ surprised if a lot of us found that a lot of the context that we thought our AIs have,
+ either they don't and never did, or have been lost to time and compaction, shifts in where we do
+ different types of work, differences between models and harnesses. I basically think that
+ all of us could pretty much always have our context organized a bit better, and that there
+ is almost always some gain to be had in the performance of our AI if we do so.
+ Next up we have again another very specific recommendation, which is to go try Gemini 4 Neon.
+ It has been a long time since Google has truly been in the conversation, basically since Opus
+ 4.5 came out and the true agent era actually began. Google's models for most of this year
+ just haven't been good enough when it comes to some of the core functionality,
+ especially around coding, to be in the conversation alongside OpenAI and Anthropic.
+ But if you've heard the evidence on this show, a lot of people are convinced that that has changed.
+ On sites like OpenRouter and T3 Code, Gemini in general and Neon in specific is eating into the
+ budgets, especially of Anthropic but also of OpenAI as well. Now for me, that's not where Neon
+ has started to fit into the rotation. Instead, the way that I use it is as a very different
+ quote unquote thinking partner when it comes to planning or strategy, or even something
+ like the structure of content. One of the things that many people have commented on
+ is the fact that while yes, there are differences, the models from OpenAI and Anthropic
+ often feel fairly similar. They seem to see the world in the same way. They will often give you
+ similar suggestions when it comes to things like strategy, whereas the Gemini models and
+ especially Neon feel like they just think about things in a really different way. I've used
+ it a number of times to unclog and improve narrative structure around how we got their
+ episodes and I think it might be worth trying if in no other way than as a sort of second
+ opinion. Now of course I know not all of you are in a position to use multiple models
+ and I certainly don't think we're at a point yet where you need to drop something out of your
+ existing rotation to replace it, but even if you're not in a position to try it yet,
+ I do think you should keep an eye on it especially heading into next year.
+ Recommendation number nine, do a personal agent test. We've now got Muse, Dots, Duet, Grockbot,
+ all as personal agents that their respective companies are investing a lot of work into
+ improving and frankly redesigning a lot of the core experience around. Using them even for
+ just a couple of different tasks will show you just how different they are and so one part of
+ this idea of doing a personal agent test might be if you are in a position to be a bit omnivorous
+ with your models to pick a task and try two or three or even four of those agents against one
+ another to see which you prefer and why. But even for those of you who are locked into a
+ single ecosystem, if you haven't spent some time seeing where a personal agent is going to
+ fit into what you do, I think it's worth testing. For me so far it has been Claude's
+ duet that has been the one that has best fit my personality and the way that I work. It's not
+ anthropomorphized, it doesn't have a cute name, it doesn't have a cute icon, all of which make it
+ worse for some people but much better for me and while I use all of the models, so much of what I
+ do is at least coordinated by Claude that investing in duet for me has made a lot of sense.
+ Now I'm still figuring out exactly where it fits relative to everything else that I do with AI.
+ What I'm finding so far is that I am a little bit using it in the way that I had previously
+ used Notion as sort of an ongoing check board of my to-do lists and ideas and things I want to
+ come back to. Basically I can pull it up on my phone while I'm on the go and tell it to add
+ things to various lists. But when it comes to more active support, I've now got it connected
+ to my AI daily brief email as well as to the companion Google Drive and it is drafting a
+ fairly significant number of my email responses at this point. It's starting to help maintain
+ the sponsor calendar for next year and doing a bunch of these things that I do extremely
+ begrudgingly at the end of a long day or more accurately at the end of a long week because I
+ know they have to get done but are never going to be my first priority. I have found it to be quite
+ valuable if only for that and my guess is that I'll find even more things over time that I get
+ comfortable outsourcing it to. My big thing for you guys is that I don't think that just
+ because it's called a personal agent or because the labs keep advertising things like making
+ restaurant reservations or buying plane tickets those are the types of use cases that you're
+ going to get a lot of value out of. I think in other words that you shouldn't stay away
+ because they're called personal agents and it's worth giving a concerted effort to see if any of
+ them could actually help. I'll try to pick up the pace here as we're starting to get a little bit long.
+ Idea number 10 is something that I'm thinking about how to do as well but is experimenting
+ with a team agent. One of the things that I think is going to be a big theme for 2027
+ is that as we get more and more comfortable with our personal agent stacks the natural
+ next place to go will be to figure out how to integrate agents that sit in the flows where
+ our work connects with the work of others. Now frankly the labs aren't yet doing a ton to enable
+ this sort of experience. There's still so much work to be done just on the personal use of agents
+ whether in a personal or professional capacity. The place that I'm thinking about experimenting
+ here is basically instantiating a bunch of the agents that I use personally around the
+ content process particularly for how we got here as software that interacts with and can
+ manage those agents and can sit between people. So unfortunately I have fewer specific
+ suggestions here for this but it's something I'm going to be thinking a lot especially heading into
+ next year. One thing that I think you can do for your team and almost everyone can do for their team
+ is to write up an AI tips document and this could be a bunch of different things.
+ One version of this could be just a list of the three favorite use cases you have explaining
+ how you use AI and for what and why it's so valuable. Another version might be some actual
+ best practice that you've stumbled across like some sort of template for a markdown
+ file that you've found helps transfer context between different work. The goal of this idea
+ is to remind us that everyone is new at this and that even the people that look advanced
+ usually have just spent a bit more time than others on this but are still firmly in the
+ very first blushes of this new way of working. Lots of people don't have the time or bandwidth
+ to go out and do all that experimentation themselves and so if you have one of the
+ best ways you can contribute value is just to simply write up what you've learned. Now maybe
+ you already have structured ways to do this and share across your team and if you do good on you
+ because that is not the common thing that I see. An AI tips document doesn't have to be extensive,
+ it doesn't have to be big, it literally could just be the single best use case that you get
+ out of AI. Imagine how valuable it would be if every single person in your office or company
+ shared once a month the single thing that they've gotten the most value out of AI with
+ the previous month. I think we would radically accelerate all of our adoption and utilization
+ of these tools if we started to do that sort of sharing. 12th recommendation kind of harkens back
+ to an operator's cut from recently. Go try making a video man in the same way that I'm recommending
+ you go try to move some work into the coding and software realm even if it's strictly on a
+ personal level. Go try and be a director, fire up quad code or codex, connect it to something
+ like foul which has access to all sorts of different video generation models and come up
+ with an idea where communicating something with video might actually be really valuable.
+ I did a whole episode about all the different ideas for ways that people who don't normally
+ make videos might actually find value there so go check that out if you haven't yet but I really
+ think that genuinely this is a process that is democratizing in ways that are going to be
+ really really useful in communicating ideas and in entertaining those around us.
+ And now we start to turn the corner into the forward looking. Number 13 and number 14
+ kind of work together. Number 13 is do a 2027 AI work audit and number 14 is start preparing
+ your AI resolutions. Basically what I'm suggesting with a work audit is give Claude or chat gbt or
+ your preferred agent of choice access to as much as you can and ask it to tell you what work it
+ thinks you should be asking it to help with in the year to come. Remember we don't always have
+ to be the ones to tell the AI how it can help us. We can ask it to figure that out for us.
+ And a lot of times it's going to have ideas about how it could help that might be better
+ or at least different than the ones that we would have. I think a work audit is a really
+ simple way to start to see that and that of course can lead to some specific goals that you set for
+ yourself in the new year in terms of making it your best work year yet which gets me to the final
+ point just to ask the AI how to do it. I was talking with a friend recently who was asking
+ if Claude could become her marketing lead. She runs a store and a couple of different
+ fashion businesses and I said yes I think that's actually a great use for Claude.
+ And when she started to ask me about what the tips were best practices it wasn't that I had any
+ but what I told her was that the secret is that the best way to get started is to just ask the AI.
+ So maybe for example she's thought about video rather than going and watching a bunch of videos
+ on YouTube about how other people are using AI to make videos. My suggestion would be to
+ just start talking with Claude about the specific uses she has for video the types of
+ assets she has access to and let Claude start to figure out and put together a process and
+ a pipeline for how they specifically are going to do video. Remember even for things that the
+ AI doesn't know it can go out and read everything to figure it out. It doesn't necessarily know what
+ the best tools for making and integrating animations are but you better believe it can
+ go read a bunch of stuff and determine that a lot quicker than we can. So if and as you
+ take me up on any of these suggestions remember to always start by just asking the AI what it
+ thinks is the best way to go about whatever it is that you're trying to achieve. Note that
+ this does not mean that it will always be right and this does not mean that you are
+ surrendering your agency to be the director and tell it what to do but things move so
+ fast at this point that I think a lot of the best practices are about throwing the best
+ practices out the window and just figuring it out based on whatever is the newest information
+ available. Anyways friends hopefully this provides some interesting thought starters for
+ new ways to get more value out of AI for now that is going to do it for today's
+ AI Daily Brief. I appreciate you listening or watching as always and until next time peace!
