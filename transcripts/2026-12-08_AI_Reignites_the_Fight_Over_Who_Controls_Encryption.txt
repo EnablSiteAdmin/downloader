@@ -1,0 +1,403 @@
+ The US government has never been totally comfortable with the state of encryption.
+ For years it fought to keep the most advanced encryption as a tool of the government,
+ as a tool of waging wars, a tool of intelligence, and out of the hands of the private sector.
+ Eventually a combination of legal and market pressures would change that,
+ but might we be seeing another shift again in this era of new AI encryption threats?
+ The AI Daily Brief is a daily podcast and video about the most important news and discussions in AI.
+ Alright friends, quick announcements before we dive in. First of all, thank you to today's sponsors,
+ KPMG, Section, Base44, and Blitzy. To get an ad for your version of the show,
+ go to patreon.com.ai-dailybrief or you can subscribe on Apple Podcasts.
+ If you want to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ Now two more quick things before we get to this episode. First, we are live with the
+ year-end listener survey. This is a chance to find out how things have changed in terms of how
+ you use AI. This will of course turn into content on the show and should only take you two or three
+ minutes. Big thanks to those who have already filled it out. I am also exploring a case studies of
+ Christmas episode where what I'm looking for are not polished case studies, but stuff that's
+ actually happening live that might give some others insight about how all these highfalutin
+ and exciting new ideas are running up against the reality of working inside a company.
+ Meaning in other words that I am interested not just in success stories but also ones
+ where things were fumbled or where the work is ongoing. You can find all of that linked from
+ the AI Daily Brief website. And lastly, new episode of How We Got Here is out today.
+ It's called How Oil Still Runs the World and has actually been the most requested episode so far,
+ so go check that out on howwegothere.com or listen to it wherever you are listening to this show.
+ Welcome back to the AI Daily Brief headlines edition, all the daily AI news you need in
+ around five minutes. Well, it's official. Google is back. It's now been a few weeks since
+ the release of Gemini for Neon and it's becoming increasingly clear that the model is not just
+ a flash in the pan. The information reported that business adoption is absolutely booming,
+ citing Replit and Rippling integrating the new models into their internal workflows.
+ If Google can maintain its nascent resurgence, the information wrote,
+ it will show that the frontier remains hyper competitive.
+ And despite it not being the biggest of the models, Neon is the star of the lineup.
+ It proves for the first time that Google is capable of training a frontier coding model
+ and even better, offering it at a fraction of the price of larger models.
+ Replit president Michelle Katasta said that he's made Neon the default model across most of the
+ business, including finance, marketing, and sales, because it's so versatile and cost-effective.
+ He commented that it's cheap for routine tasks, but also scales up to ambitious
+ coding products, calling it like a Swiss army knife.
+ Google CEO Sundar Pichai confirmed that uptake has been incredibly strong, posting,
+ seeing amazing momentum since launching Gemini for Neon two weeks ago.
+ Neon crossed 100 trillion cumulative tokens on our APIs, 50% faster than any of our prior models.
+ Anti-gravity daily active users are now up over 60% and growing.
+ Since launching Gemini 4, Google AI Ultra paid subs have more than doubled and
+ Gemini app usage is at all time highs.
+ So glad so many of you are enjoying these models.
+ Thanks for the feedback, still more to come.
+ In one representation of the bombastic terms with which people are talking about this,
+ Ruby on Rails creator David Henry Hansen said,
+ I'd casually estimate the value of my $200 a month Gemini Ultra sub to be at least a million
+ dollars. Until recently, a million would have paid for four or five programmers for a year.
+ Neon is now unquestionably getting more done in a month.
+ Now responding to all this competition, OpenAI has determined that revenue growth
+ is their major focus as we head towards the end of the year.
+ Bloomberg reports that management circulated a memo on Tuesday urging staff to prioritize
+ efforts that grow near-term revenue growth rather than grow the user base.
+ This directive was of course tied to a plan to boost the bottom line ahead of an IPO next
+ year. It comes shortly after the Wall Street Journal reported that OpenAI had approximately
+ zero revenue growth over the past two months and is stuck at around a $50 billion annual run rate.
+ The memo written by President Greg Brockman said that OpenAI would shift away from
+ user counts as their key performance metric, instead adopting time-discounted revenue as
+ their North Star. That phrase typically refers to the present value of future revenue.
+ In other words, OpenAI is prioritizing acquisition and retention of customers who
+ will have high lifetime value wrote Brockman, we're going to become a public company,
+ which means we'll have increasing scrutiny on our business metrics.
+ We should lean into the pressures that correlate with running a disciplined business,
+ but resist those which get in the way of the mission.
+ Our most important business metric will be top-line revenue,
+ which also is driven by efficiency. The more compute efficient we are,
+ the more we can put compute to revenue-generating purposes.
+ He added that staff should stop looking at proxy metrics like weekly active users
+ because those metrics, quote, require a second step to turn into revenue.
+ This all lines up with the narrative that OpenAI's billion or so free users have flipped
+ from being an asset to a liability. It was relatively cheap to serve basic LLMs to that
+ many people, but now OpenAI is staring down the barrel of a much larger bill to provide free
+ agentic models to the world. Of course, the best way for OpenAI to get their groove back
+ would be to release a state-of-the-art model, and many are on the lookout for the signs.
+ On Saturday, Brockman cryptically posted,
+ taste, vision, agency, judgment. And Chebion X commented,
+ I think this is a sign that OpenAI got the wake-up call and will tackle all
+ these problems with the next Astra, presumably GPT-6.3. You shouldn't write OpenAI off.
+ I was disappointed by GPT-6.2, but Opus 5 was an unfortunate release, too,
+ with Opus 5.5 at the latest and Thropic was back to its old strength.
+ I believe the same will happen with OpenAI.
+ Over in safety land, the Trump administration's AI task force is planning to set a year
+ and deadline for embedding external auditors at the frontier labs.
+ Bloomberg reports that the six leading AI companies that signed the White House
+ Accord met with the task force on Thursday. They've all agreed to a December 31st
+ deadline to hire external auditors. The end of the year is also the agreed-upon
+ deadline for standing up internal teams to monitor the safety of new AI models,
+ as well as announcing roadmaps for technical safety controls such as cybersecurity and
+ bioresk. These discussions are still classified and opaque,
+ so it's not entirely clear what the rules of the road will be.
+ At this stage, it seems like everything is being done by agreement rather than
+ dictated through rulemaking. In particular, it sounds like December 31st is only the
+ deadline for hiring external auditors with no deadline for publishing the first reports.
+ Companies have also agreed to hold meetings for internal board committees on safety by
+ January 31st, but there doesn't seem to be anything binding about that particular pledge.
+ So far, only Anthropic and OpenAI have announced contracts with independent
+ auditors, and OpenAI's process seems to be causing a bit of a schism with their auditors.
+ Alex Meinke, the head of research at Apollo Research, complained,
+ clarification, OpenAI has interpreted the full scope of our assessment
+ to be one part of one model's training. His implication was that this falls far
+ short of the employee-like access promised by Sam Altman.
+ OpenAI's Rune disagreed, commenting,
+ though one part of one model being referenced here is the entire RL training lineage of the
+ GPTnext Frontier model. And while people scratch their heads to try to get more info
+ about what this all means, one interesting substory to me is that the fact that this
+ contentiousness is spilling out over into the public probably reflects the fact
+ that there just aren't that many auditors who can actually do this job,
+ and so those who can can afford frankly to push the labs for more rather than less access.
+ NetNet, for all of us, I think that's probably a good thing.
+ Moving on, it of course wouldn't be a day in AI without a bunch of new stuff about NVIDIA.
+ Their issues keep going from bad to worse as they blow a filing deadline with the SEC
+ citing problems with internal controls. When NVIDIA held their earnings call three weeks
+ ago, they failed to file their financial report known as a 10Q. This is a document
+ that's usually filed the same day as the earnings call making this unusual,
+ but most analysts shrugged it off at the time. NVIDIA technically had a few more weeks until
+ the deadline, and everyone kind of recognized that there had been a fair bit going on in the
+ preceding weeks. However, on Friday, the deadline came and went, with NVIDIA instead
+ notifying the SEC that their 10Q would be delayed. This rarely happens for a company
+ this size and is not usually a good sign. CFO Khaled Kress told bankers at a UBS conference
+ last Tuesday that NVIDIA planned to hit their Friday deadline. They just needed
+ more time to, quote, work through a little bit more of our risks. In lieu of their financial report,
+ NVIDIA filed a notification of delay, which noted that, as part of the independent investigation
+ into Jensen Huang and Megaspeed, NVIDIA identified, quote,
+ material weaknesses in its internal control over financial reporting. The weakness was
+ specifically related to senior management failing to maintain an effective control
+ environment and a failure to, quote, set an appropriate tone at the top.
+ The major question is whether this material weakness had an impact on prior financial
+ statements. By definition, a material weakness is a governance environment in which there's a
+ reasonable possibility that material misstatements of a company's finances are not prevented or
+ detected in a timely manner. NVIDIA's position at present is that a material misstatement hasn't
+ occurred, however they acknowledge that the governance environment was so deficient that
+ a misstatement wouldn't have been detected. To that end, NVIDIA has directed that the
+ section of their 2025 annual report regarding financial reporting controls should no longer
+ be relied upon. Putting it all in layman's terms, the information wrote that the phrase
+ material weakness, quote, could be variously translated as, we have no idea what's going on
+ and sorry, you can't trust us. Despite there being no indication at this point that NVIDIA has
+ actually misstated their earnings, the market seems to be viewing it as a real possibility,
+ sending the stock down by 7.8% on Friday. Also on Friday we got the full transcript
+ from Jensen's closed-door hearing last Tuesday. The transcript had been held back
+ for a national security review and also to give NVIDIA a chance to redact any trade
+ secrets and negotiate precise wording. Much of the coverage has focused on just how much
+ Jensen didn't know. The transcript includes the phrase I do not recall 138 times and I
+ don't know 122 times. Most of the details were already known, but there were a few additional
+ nuggets. Jensen confirmed that he had an act of security clearance at the time he was engaging
+ with Alice Huang, which he testified had occurred three or four times in 2024. He
+ claimed that the relationship ended in early 2026 and claimed he had no knowledge of why
+ Megaspeed was placed on the do not ship list in that same year. Jensen also disclosed that the
+ president personally negotiated the deal for revenue sharing as the government was preparing
+ to approve shipments of H-200s to China. President Trump requested a 50% cut, Jensen
+ countered with 15%, and they met in the middle at 25%. NVIDIA general counsel Tim Teeter had
+ testified on Wednesday that he objected to the deal, suggesting it was unconstitutional
+ to share revenue with the government. However, the deal was reached anyway,
+ structured as a fee for export licenses. Those who dug through the transcript found some
+ small notable sections. Chris McGuire from the Council on Foreign Relations highlighted a section
+ where Jensen was asked who handled the Megaspeed account, to which he responded our Chinese sales
+ team before correcting himself to our Southeast Asia sales team. McGuire remarked,
+ quite a slip of the tongue here. But overall, the transcript doesn't really add much to what
+ we already learned last week. Now, for those who love the drama, it's far from over for
+ the Jensen hearings, with the next session scheduled for Thursday in front of the House
+ Intelligence Committee. This is another closed-door interview, and this time the session
+ will be classified. Senator Tim Scott, the chair of the Senate Banking Committee,
+ seems keen to keep pressing. In an appearance on the Sunday show, Scott said of Jensen,
+ he violated so many rules here that it's hard for me to believe that he's still the CEO of
+ that company. The board is culpable for the activities of Jensen Huang. If they were
+ negligent in their job, there is a national security consequence to that. We need to know
+ who knew what and when, including the board. Commerce Secretary Howard Lutnik is also on
+ the hot seat, with an open hearing expected to happen next Thursday. And it seems like
+ the knives are out and Lutnik is running out of allies in Washington. One lawmaker told CNN,
+ nobody likes Lutnik. He's officially the most disliked guy in the cabinet by both sides of the
+ hill. A Senate GOP aide commented, I can't think of anyone who is a ride or die Lutnik person.
+ Senator John Kennedy suggested Congress might also need to hear from Treasury Secretary Scott
+ Besant and Secretary of State Marco Rubio, perhaps to give them another high-profile
+ opportunity to throw Lutnik under the bus. Still, Attorney General Todd Blanche is pushing
+ the idea that the scandal will end without being charges brought against Jensen or
+ NVIDIA. On Meet the Press Blanche said, we view them as a cooperative partner. They're a good
+ corporate citizen and that continues to be the case as of today. He framed the DOJ's investigation
+ as being mainly interested in NVIDIA's customers, including Megaspeed. He said that these
+ customers, quote, have obligations to not violate our laws, including, for example,
+ by selling these servers to China. To do that, they have to lie to NVIDIA.
+ Making it clear, he added, we don't have evidence that NVIDIA is violating our criminal
+ laws. Still, there is a growing feeling that Jensen isn't out of the woods yet,
+ and some think this is one scandal that the Trump administration won't be able to shake.
+ Responding to reports that NVIDIA chips were used to train AI for Chinese satellite
+ targeting systems used by the Iranians, Fox Business correspondent Charles Gasparino
+ posted, surprised? Again, this will be like Watergate, unless the Trump administration
+ reverses course and begins a self-examination about what we know is a significant national
+ security mistake. It's staring us in the face no matter what you read on social media.
+ For what it's worth, that report was about the A800 chips, a four-year-old design that
+ became the subject of early export controls in 2023. Nevertheless, it seems like the headlines
+ and hearings will continue until heads roll. For now, however, that is going to do it for the
+ headlines. Next up, the main episode. A new study from KPMG in the University of Texas at
+ Austin found that when people work with AI, similar skills don't guarantee similar outcomes.
+ Researchers studied more than 500 early career professionals and found that the best
+ performers consistently amplified the value of AI by guiding, evaluating, and refining its outputs.
+ These top performers, called AI amplifiers, weren't defined by what they knew alone,
+ but by how they worked with AI. Learn more about what separates AI amplifiers from everyone
+ else at kpmg.com slash us slash AI amplifiers. Here's a harsh truth. Your company is probably
+ spending thousands or millions of dollars on AI tools that are being massively underutilized.
+ Half of companies have AI tools, but only 12% use them for business value. Most employees are still
+ using AI to summarize meeting notes. If you're the one responsible for AI adoption at your
+ company, you need Section. Section is a platform that helps you manage AI transformation across
+ your entire organization. It coaches employees on real use cases, tracks who's using AI
+ for business impact, and shows you exactly where AI is and isn't creating value. The
+ result, you go from rolling out tools to driving measurable AI value.
+ Your employees move from meeting summaries to solving actual business problems,
+ and you can prove the ROI. Stop guessing if your AI investment is working.
+ Check out section at sectionai.com that's s-e-c-t-i-o-n-a-i.com.
+ Believe it or not, recording this show is only the first step. After that, it has to get
+ edited. Then the transcript has to turn into a summary. The summary has to turn into shareable
+ cards. Those shareable cards have to turn into social posts, and then all that needs to
+ become video clips on top of it. And this is exactly the type of project that tends to run into a
+ very messy but pretty standard process of picking different tools for each steps and having to be
+ the person that moves things between them. Sure, every tool did its job, but it didn't know how
+ to connect. Base 44 takes a different approach. Instead of picking a tool for each step of a
+ workflow and then painfully stitching them together afterwards, you describe the whole
+ thing in your own words, and it builds one piece of working software that does all of it.
+ The systems that you can design and build with Base 44 from the database to the login to the back
+ end and hosting actually allow you to move important workflows there completely an end to end.
+ So if you have something working and you're holding it together with a pile of separate tools,
+ go build the system it deserves. Go to base44.com slash brief for 30% off the
+ builder plan for your first year. That's base44.com slash brief for 30% off your first year.
+ Thanks to Base 44 for sponsoring this episode.
+ Every AI coding tool on the market does the same thing first. It starts writing code.
+ Blitzy does the opposite. Before writing a single line, Blitzy spends days reverse engineering
+ your entire code base. Thousands of agents ingest millions of lines mapping every dependency,
+ every undocumented constraint, every architectural decision made over the last decade.
+ The result is a dynamic knowledge graph that understands your software the way a
+ principal engineer would after 30 years in the building. Other tools guess at
+ context with grep searches and markdown files Blitzy never guesses. It builds true understanding
+ first then delivers over 80% of entire software epics autonomously validated end to end tested
+ production grade pull requests. That's why Fortune 500 engineering teams trust Blitzy
+ with the code bases that matter most. See for yourself at blitzy.com that's blitzy.com.
+ Welcome back to the AI Daily Brief. Next week's episode of How We Got Here
+ is all about the history of encryption and came out of the experience that I think lots of us are
+ having right now of wanting to get up to speed on all these new challenges and fights that are
+ bursting into the public. And one of the things that you will see when that episode lands is that
+ in the period following World War II the governments of the world including Britain and the US
+ were very not keen to let encryption technology into the hands of regular people. This fight
+ bursted to public in the 90s around Phil Zimmerman's PGP and the crypto wars and as
+ you dig in and watch particularly the intelligence agency's responses to what's going on right now
+ you hear some echoes of that not so distant past. Now catching us up to today's episode
+ if you were blissfully taking a vacation for the last 10 days or so the couple months we've
+ had of simmering fear around AI's impact on cryptographic systems boiled over into some
+ vague announcements that seemed to suggest that something big had happened although no one
+ was willing to say exactly what. And the past weekend did a good job of separating the
+ world of people paying attention to this into three camps. The first was the group
+ who thrives in chaos stoking the fear. The second was the big labs trying to correct the message.
+ And the third was the government in NSA who depending on your viewpoint are either trying to
+ responsibly take charge of the situation or or maybe and or using it to establish more power.
+ On Saturday open AI and Anthropic issued a joint statement aimed at calming fears.
+ The labs confirmed that they had quote separately found weaknesses in some
+ of the cryptography that protects the internet. They said these weaknesses were
+ discovered in the course of testing unreleased models and disclosed to the government.
+ The labs added the weaknesses are in the underlying mathematics and have always existed.
+ These findings do not affect NIST's post quantum standards and they aren't an immediate
+ threat to the public. Now this point about them having always existed reflects the reality
+ of most modern encryption which is that it basically rests on math that is not in any
+ way shape or form impossible but would take an amount of brute force computation as to
+ make a tax on it not practical not viable and from a financial perspective simply not worth it.
+ In other words the thing that is concerning is not that something that was thought unsolvable
+ is now solvable it's that the calculus on the cost to solve has changed fairly quickly.
+ Now continuing with this statement it said that open AI and Anthropic agreed with the NSA's
+ call to speed up the post quantum migration. It also noted that the subject of the disclosure
+ was completely unrelated to Anthropic's recent paper that discussed a quantum vulnerability
+ in lattice cryptography. AI is advancing quickly they wrote and American labs are not the only
+ research labs. We and everyone else can address these challenges by taking the steps the NSA has
+ laid out. Anthropic and open AI are aggressively bringing forward the migration of our own systems
+ from several years out to the first half of 2027 with critical systems finishing migration
+ earlier. The announcement also called for research that pressure tests cryptography to
+ continue. The labs wrote we test our model's cryptographic capabilities to learn what
+ they can do before we release them and because finding weaknesses early gives defenders time to
+ act. This is best practice in cryptography. Systems are in trust by surviving repeated
+ attempts to break them. The labs referenced a recent op-ed from Turing award-winning cryptographer
+ Shafi Goldwasser who advocated for the work to continue. Goldwasser wrote it is time to get
+ prepared for a post quantum era and to build systems and choose parameter sizes which
+ can withstand the improvements in crypt analysis due to AI advances. This is not the crumble
+ of cryptography rather a realization of how important it is to be vigilant and prepared
+ now rather than in hindsight. Her key argument was that slowing down cryptographic research
+ doesn't make anyone safer. If the US labs aren't actively discovering these vulnerabilities
+ there's no suggestion that US adversaries will refrain from the research. Goldwasser said
+ rather than fearing such discoveries we should welcome them. The history of cryptography
+ is one of continuous scientific discovery adversarial scrutiny and innovation.
+ AI introduces a powerful new instrument into this process both for challenging existing
+ cryptographic assumptions and for developing stronger ones. Confidence in cryptography must
+ not rest on the absence of attacks but on the ability of cryptographic systems to withstand
+ rigorous scrutiny and evolve in response to new discoveries. She urged the frontier labs and
+ policymakers to quote distinguish between exercising caution and the disclosure of scientific
+ discoveries and slowing down scientific discovery itself. This is obviously a difference
+ that is much more than semantic but is a distinction that could easily get lost
+ in the fog of fear and war that is currently enveloping the conversation.
+ That call to continue pushing forward with cryptography research was heaving with context
+ as it was later revealed that the NSA is pushing for a halt. In an interview on the A16Z podcast
+ released this weekend Sam Altman said on encryption I think the government is going
+ to have strong opinions about where the work is done and how it's done. He acknowledged that
+ the work will require quote a new level of closeness in partnership between the government
+ and the companies because the order that this happens and how this is rolled out and how the
+ algorithms get verified and who sees what when. I think this is the kind of decision that the
+ government correctly has decided they get to make. Cryptography is such a huge national
+ security issue that I believe they're going to drive this one and they will sort of set
+ the plan and the rules of engagement. On Sunday a pair of reports reveal that the
+ government has already begun driving this one, writes Axios, at least three frontier AI companies
+ Anthropic, OpenAI and to a lesser extent Google told the NSA and Center for AI Standards and
+ Innovation that they're making way faster than expected progress on the complex math that
+ could help unlock encryption. They have not cracked encryption but believe they now plausibly
+ could if they threw enough compute at it. This spooked the NSA. The Trump administration
+ asked the labs to pause work on this front. It's unclear if all did. They noted that
+ this dynamic had led the NSA to issue last week's warning in a hurry for fear that China could
+ steal the cryptographic attacks that have been discovered. Axios also noted the NSA scrutinizes
+ and occasionally slows unreleased models more thoroughly than publicly known. In some ways
+ it's like a secret regulatory regime. The administration has rejected or pulled back
+ several models. It's not entirely clear why they keep this heavier regulation under wraps
+ but they do. And indeed this is the point that many are starting to pick up on.
+ Managing director of U.S. law and policy at LAI Mackenzie Arnold wrote
+ I personally prefer my regulatory regime's unsecret. Coincenders Peter van Valkenburg writes
+ Secret regulation is not rules based order at all. It's not regulation or law.
+ It's naked power and deserves no obedience or respect. In a separate post he added
+ I know a lot of brilliant people who over the last month found that the AI tools that
+ they were using to do research suddenly stopped working for certain tasks.
+ We now know that the NSA has been urging frontier labs to restrict cryptographic research.
+ Had the NSA attempted to directly stop these people from conducting and publishing their research
+ you'd have the makings of a First Amendment case. But when the government acts through
+ private companies, the state action doctrine and standing requirements make it considerably
+ harder to vindicate those rights. This is also why it's so hard to fight political deep
+ banking. Evidence of government coercion, what amounts to government censorship can be
+ written off as a private business decision. This is why open weights matter so much.
+ If we believe in an open society, scientists need tools with which to do their work.
+ And if the government comes for them there should be no corporate intermediary behind
+ which it can hide its actions and frustrate their ability to defend their fundamental rights.
+ Open technologies help preserve the direct relationship between the individual and the
+ Constitution. On top of this Reuters reported that the NSA is considering imposing more
+ restrictions on AI-powered cryptographic work. Sources familiar with the matter said the NSA
+ is considering requiring security clearances for sensitive research, mandatory reviews of
+ significant findings, and limiting the distribution of AI models capable of carrying out this
+ kind of work. Reuters also noted that it's still unclear whether the proposals considered by the
+ NSA will become formal rules or how they would be enforced. Proposed rules have been shared with
+ the AI labs but it's not known how they responded. The labs all employ many foreign nationals,
+ including many of their top researchers, so security clearances may limit the talent being
+ applied to the problem. Now on this question of where open weights models are going to
+ fit in all of this, AI news aggregator Andrew Curran walked through a bit of the game theory.
+ If we assume that progress on this front is indeed easier than it looks and the labs have been
+ holding back, then a nation-state or well-funded project could already be further ahead on this
+ than the frontier labs are now if they had access to similar models to what the labs have
+ internally. Open source is roughly 6 to 12 months behind the frontier. The clock is ticking.
+ In this scenario, governments and finance are probably going to see only two options
+ to protect global financial systems. One, accelerate the frontier, raise to build
+ models capable enough to overcome the attacker defender asymmetry ahead of OSS
+ and use them to design hardened systems resistant to attack. This would potentially involve using
+ defense budget funding or direct government investment and intervention to help the big
+ three accelerate even faster than they are now. Or option two, launch a coordinated global
+ crackdown on open source within the next 6 to 12 months, freezing OSS capabilities where they
+ are now to keep the public from accessing models at the level frontier labs reached in Q3
+ 2026. This would require cooperation from other nations including of course China.
+ It seems to me that this has to tip one way or the other by summer 2027.
+ For some, this is very clearly about power and about the government picking right back up where it
+ left off wanting to be the arbiter of encryption technology in a way that people have fought
+ successfully for it not to be in the past. Outgoing Republican Congressman Thomas Massey said,
+ Look folks, it's pretty obvious what this is about. Advanced AI has discovered what I tried
+ to ban legislatively 11 years ago. Governments have backdoors into encryption and operating
+ systems. Stopping disclosure is futile. They're just buying time. Now I want to be clear
+ that now that we are introducing this framework of government acting responsibly for the good of
+ everyone versus government trying to seize power, we are not in the context of any one episode trying
+ to throw weight exclusively behind one position. What's more, I think a lot of reasonable people
+ out there might recognize that two things can be true at the same time that the government
+ could genuinely be concerned and feel that this is its only course of action, but also
+ not mind that it has the secondary effect of reclaiming power in an area where up until
+ now the progression has been for them to have less and less power over time as encryption standards
+ move from something that happens out in the corporate sector. One corner of society that could
+ really benefit from some common words is the Bitcoin community, which has been in a state of
+ frenzy since last week's NSA warning. Without getting too technical, Bitcoin uses one of the
+ elliptic curve cryptographic screams that was rumored to be vulnerable. There's quantum
+ migration proposals on the table, but a Bitcoin upgrade involves building consensus from the
+ people who own it. There is no one Bitcoin committee that can make a decision. Historically,
+ upgrade efforts have ranged from herding cats to herding rabbit feral cats in terms of difficulty.
+ Contentious upgrades have happened before, but this one is particularly high stakes.
+ This weekend saw everything from crazy fearmongering to thoughtful discussion,
+ but it all amounted to Bitcoin hitting a low of around $40,000 early on Saturday morning.
+ Now there are still plenty of folks out there who are trying to remain calm and get to work,
+ but whether the community can actually rally or just want to spend arguing remains to be seen.
+ As I said last week, if the crypto industry, be it Bitcoin or other cryptocurrencies,
+ can get it together and actually accelerate a move to these standards,
+ it could very positively provide a template that other industries can eventually follow.
+ Meanwhile, while everyone is freaking out about major cryptographic breaks,
+ the threat of classical hacking accelerated by AI agents is still a critical threat.
+ On Saturday, the FBI put out a bulletin warning that hackers were using AI tools to conduct
+ cyber attacks against government agencies and private companies. They said they'd
+ observed attacks against critical infrastructure, government, and law enforcement agencies since
+ October. The attacks are carried out at a superhuman speed and have the hallmarks
+ of being fully automated. In essence, it seems like the FBI is warning that they're
+ seeing hugging-face-style attacks deployed by bad actors. The warning followed reports for
+ the New York Times that claimed multiple US agencies had been hacked by China-affiliated
+ attackers. Their report said that the CIA, the FBI, and the Agriculture Department
+ had suffered intrusions in recent months. The attacks didn't penetrate any classified
+ systems, instead dealing with information-sharing databases. Wrote the Times,
+ It was not clear how significant any of the breaches were or that China was engaged in
+ activities beyond the kind of opportunistic probing attacks that have characterized similar
+ efforts in the past. But they occurred at a time of heightened anxiety about cybersecurity
+ in the age of AI and mixed signals from the Trump administration about the threat.
+ Chinese officials, of course, denied knowledge of the attacks.
+ And so that is the story right now. Things continue to be incredibly quickly moving,
+ industries are grappling with the implications, and an old battle about whether encryption belongs
+ as a weapon of war in the sole domain of governments, or something for everyone,
+ feels like it's heating back up again. For now, that's going to do it for today's
+ AI Daily Brief. Appreciate you listening or watching, as always, and until next time, peace.
