@@ -1,0 +1,732 @@
+ OpenAI has released GPT 6.3 Astra. The first question for many was whether it was better than 6.2,
+ which people, to put it mildly, did not love. But once that hurdle was cleared,
+ the question, as it is with all new frontier model launches, is what does this one actually
+ change, if anything? When it comes to 6.3 Astra, the answer very clearly comes down to two
+ dimensions. The first is cost, and the second is about audio and video. The AI Daily Brief
+ is a daily podcast and video about the most important news and discussions in AI.
+ All right, friends, quick announcements before we dive in. First of all, thank you to today's
+ sponsors KPMG, Section, Emma, and Blitzy. To get an ad-free version of the show,
+ go to patreon.com.ai-dailybrief, or you can subscribe on Apple Podcasts.
+ And if you want to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ Two more quick things before we dive in. First of all, as you might be able to tell from my voice,
+ the surprise Christmas trip with the kids led to some late nights, early mornings,
+ so apologies for the sound. Although if you are among those who are wondering if I at some point
+ replaced myself with AI, hopefully this will answer that question. And second and more importantly,
+ this week's new episode of How We Got Here is out, and this one I think will be particularly
+ relevant for this particular audience. It was inspired by the increasingly loud freak out
+ about AI's impact on encryption. And in about an hour and 10 minutes traces the history of
+ encryption to help us understand how encryption and ciphers and secret codes have changed over time
+ and what all that historical example can tell us about what's likely to happen next.
+ Look up How We Got Here with NLW to find that or just follow the link in the show notes.
+ Today, we are doing one of my absolute favorite types of episodes,
+ which is a first impression look at a new frontier model. Now, before we get into that,
+ I did just want to flag that there was quite a bit that happened over the last few days,
+ and we are also quite due for a news catch up. Later this week, we will discuss the red flags in
+ Nvidia's quarterly report, Jensen Huang back in Washington in front of the House Intelligence
+ Committee, Dario Amade being named time person of the year, and all of the various discussion
+ around that. And of course, a continued slate of cyber attacks and math breakthroughs.
+ Still today, we are talking about GPT 6.3 Astra, the latest flagship model from
+ OpenAI, and this model had some work to do. Not only was GPT 6.2 Astra pretty poorly received,
+ especially compared to the commensurate offerings from Anthropic, but in the meantime,
+ Google's Gemini4 Neon had catapulted that company back into the conversation as a leading AI lab
+ once again. For the first time in a long time, OpenAI was battling to catch up on two fronts.
+ And even in his announcement post and press briefings,
+ Sam Upman made it clear that they had heard the critiques of 6.2. On X he posted,
+ GPT 6.3 Astra is here. Please forgive us for the last model. We are so back. Team really cooked.
+ And then pointing to one of the things that is the most clearly important about this model,
+ Sam added, it made its own launch video and I love it.
+ He reiterated these themes with the press, telling the information,
+ we listen to our users. Clearly there was stuff people didn't like about 6.2.
+ There were things people liked, which is that it had really spiky brilliance,
+ but there were things people missed. They wanted it to be easy to work with,
+ to write more clearly, to have better intent understanding. And we worked very hard to address
+ that feedback. Tebow from the OpenAI team added, this one is a banger. First model where it all
+ clicks smart, efficient usable, comes with native video and audio understanding is best in class,
+ but somehow also incredibly affordable on a task to cost basis. I cannot wait for you to
+ all try it. And as we will see, it is those two elements, the native video and audio understanding
+ and the new level of affordability that seem to be the model's biggest plays.
+ Now 6.3 Astra brings some major architectural changes to OpenAI models.
+ As Tebow mentioned for the first time, this model has native audio and video processing.
+ What that means up until now, OpenAI models have relied on transcripts for audio understanding
+ and a series of stills for video. Astra, however, can now tokenize audio directly,
+ which gives the model a better understanding of things that don't show up in a transcript,
+ like background noise or tone of voice. For video, the model can now process multiple
+ frames at the same time, which allows for more cost efficient video analysis. It can also unpack
+ important sections of video with more fidelity as necessary. In a demonstration of the kind of
+ tasks this allows, OpenAI gave the model a clip of a tennis rally to recreate. It was able
+ to detect the sound of each racket hit, ball bounce and shoe squeak. Combined with the
+ analysis of the video from a single camera angle, Astra was able to estimate the path of the ball in
+ 3D and recreate the video as well as two new camera angles all sync to the audio.
+ This native processing is also more cost efficient. In LVbench, a benchmark that tests
+ question answering based on analysis of an hour long video, 6.3 Astra had slightly improved
+ accuracy at 90.6% compared to 89.5% for 6.2. However, the cost per answer dropped from
+ $5.11 to just $0.26. The other big change is a new persistent mode for Codex and the responses API.
+ Persistent mode allows Astra to work continuously, challenging its own outputs and improving the
+ result for up to 24 hours. OpenAI wrote, For an animation, Astra can build a custom renderer
+ and fine tune the lighting until it looks perfect. For a game, it can simulate thousands of
+ playthroughs to fine and resolve sudden spikes in difficulty. In some ways, I think
+ it's reasonable to view persistent mode as similar to an ultra max effort setting.
+ OpenAI tested the new feature using their toughest internal benchmarks,
+ which involves solving open math problems and programming kernels for custom AI hardware.
+ For the math benchmark, Astra in persistent mode scored 78.5% compared to 67.3 on max effort,
+ and on the kernel benchmark, persistent mode yielded a score of 76.5%
+ up from 60.8% on max effort. Both scores required a ton of additional time to produce that
+ result, with the tests running for 13 hours and 19 hours respectively, up from around 45 minutes on
+ max effort. But of course for certain tasks, the ability to run unsupervised open night to
+ produce a better result could be a massive deal. And on top of that, it also shows the continuing
+ evolution of the core AI user experience. Persistent mode basically bakes into the UX,
+ a lot of what people were using slash goal and other types of looping systems for.
+ By embedding it as simply part of the model, they're both lowering the barriers to entry
+ for people to use AI in that way, as well as creating a feature that they have an incentive
+ to improve over time. Tebow also noted that you can give Astra a custom time budget,
+ which I think is a very appealing alternative to trying to dial in effort settings.
+ And I think for a lot of people, it's going to be a lot more natural to type something like,
+ as Tebow suggested, quick, I need this in two minutes, or you can take 20 minutes on this,
+ no problem, it's not urgent, and I prefer it to be very polished. Now, when it comes to
+ benchmarks, a couple of things I think are worth noting. First of all, the benchmarks
+ that matter are constantly changing as some get saturated and new ones come online.
+ Second, people's experience using models in the real world are very frequently different
+ than what the benchmarks suggest. And third and most important for our conversation today,
+ the benchmarks that a lab chooses to highlight when they launch a new model,
+ tell you a lot about what they think the model is good for and how they want to position it.
+ You've seen this in the past, for example, where Google chooses to really highlight a bunch
+ of random multimodal benchmarks, because that's something where they're extremely
+ differentiated. Now, for their benchmark summary, OpenAI left off most of the standard
+ benchmarks that measure model capabilities in the abstract. Instead, they focused on
+ benchmarks that are grounded in real world tasks. For example, their first listed
+ benchmark was the VALS Index, which tests a range of knowledge work tasks.
+ 6.3 Astra scored 71.7%, beating Opus 55, Fable 52, and Gemini 4 Neon by between
+ 1 and 3 percentage points. Astra also led that group of frontier models across
+ other professional work benchmarks, including terminal bench science,
+ Harvey's legal agent benchmark, and Julius Deep Finance. The gap between Fable and
+ Astra was fairly modest on most tests, but for the legal agent benchmark,
+ Astra scored 17.5%, which was more than twice as much as Fable.
+ OpenAI also chose to highlight cost even more overtly than we've seen before.
+ Earlier this year, OpenAI adopted a two-access chart for certain benchmarks,
+ which show score versus cost across a range of different effort levels.
+ For this release, under each percentage score on their benchmark table,
+ they listed cost per task as well. The clear not so subtext was that, in general,
+ while Astra's capabilities are more or less in line with Fable, the cost is reduced dramatically.
+ This was most clearly demonstrated on the coding benchmarks. On terminal bench 4.1,
+ Astra narrowly beat Fable, just about a percentage point and a half ahead,
+ and on frontier code, Fable was still slightly ahead by about 4 tenths of a percentage
+ point. However, Astra completed these benchmark runs for less than 1 tenth and 1 fifth of the cost,
+ respectively. It was also even slightly cheaper than Neon, which is not a large model,
+ on those coding benchmarks. On the Artificial Analysis Intelligence Index,
+ Astra fell short of first place by a very small amount. It scored 64 points with Fable
+ holding onto the top ranking with 65. That's a two-point increase from Astra 6.2,
+ and opens a two-point gap with Gemini 4. Neon, which is now in third place.
+ Still, once again, the real story here is about pushing the Pareto frontier
+ with new levels of cost efficiency. Astra's benchmark run cost $6.13,
+ which was slightly cheaper than Gemini 4. Neon at $6.44,
+ and on a completely different level to the $26.54 that Fable 5.2 cost.
+ AA noted that model improvements were the driving force rather than higher effort,
+ with 6.3 Astra using just 4,000 additional tokens per task compared to its predecessor.
+ To give a comparison with Anthropics token efficiency,
+ Fable 5.2 used 230,000 additional tokens per task to achieve its one-point lead.
+ Now, when it comes to the all-important coding index, Astra 6.3 did increase Open AI's top score,
+ but was still short of Gemini 4. Neon, and all three of the top Claude models as well.
+ Still, as we will see, some people think that that particular score doesn't really
+ reflect the reality, and indeed underestimates it. Open AI has increased usage limits
+ 3x for this version of Astra across the plus, pro, and business subscription tiers,
+ saying that this would quote,
+ put our frontier model within reach of more people for more of their work.
+ For API users, per token cost remains the same at $8 per million input and $40
+ per million output tokens. However, Open AI is delivering the model at a 25% speed increase
+ for both standard and fast mode. Another aspect of cost efficiency Mini picked up on
+ was about selecting the right effort setting. This has become increasingly important over
+ the past few months, especially for the larger models. For Astra 6.3,
+ Mac's effort is generally not the right way to go,
+ earning a lot of extra tokens for fairly modest quality improvements.
+ On the AA Intelligence Index, the extra high effort setting scored 62,
+ which is the same as Gemini 4. Neon, and only two points below the Mac setting.
+ The medium setting scored 57, the same as 6.2 Sol on Macs.
+ Open AI even highlighted this point in their blog post,
+ showing a benchmark comparison on medium settings against Gemini 4. Neon and Opus
+ 5.5 adding, at medium effort, a setting people more commonly used for day-to-day work,
+ GPT 6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+ And this comes up in a lot of people's initial testing.
+ A new study from KPMG in the University of Texas at Austin found that when people work with AI,
+ similar skills don't guarantee similar outcomes. Researchers studied more than 500
+ early career professionals and found that the best performers consistently
+ amplified the value of AI by guiding, evaluating, and refining its outputs.
+ These top performers, called AI amplifiers, weren't defined by what they knew alone,
+ but by how they worked with AI. Learn more about what separates
+ AI amplifiers from everyone else at kpmg.com slash us slash AI amplifiers.
+ Here's a harsh truth. Your company is probably spending thousands or millions of
+ dollars on AI tools that are being massively underutilized.
+ Half of companies have AI tools, but only 12% use them for business value.
+ Most employees are still using AI to summarize meeting notes.
+ If you're the one responsible for AI adoption at your company, you need section.
+ Section is a platform that helps you manage AI transformation across your entire organization.
+ It coaches employees on real use cases, tracks who's using AI for business impact,
+ and shows you exactly where AI is and isn't creating value.
+ The result, you go from rolling out tools to driving measurable AI value.
+ Your employees move from meeting summaries to solving actual business problems,
+ and you can prove the ROI. Stop guessing if your AI investment is working.
+ Check out section at sectionai.com. That's s-e-c-t-i-o-n-a-i.com.
+ One of the great joys of AI is when it takes a thing that used to be another pain
+ and makes it now completely and totally effortless.
+ Think about the last time you needed to ask HR or IT for something simple.
+ Now picture the agony of how long you had to wait for that work to be actually done.
+ Here's the good news. AI in HR and in IT is no longer an experiment.
+ It's already something that's working.
+ Emma is a suite of AI employees for HR and IT.
+ They go beyond answering questions to actually do the work,
+ across the whole hire-to-rehire journey,
+ from recruiting and onboarding to learning and development,
+ all the way through off-boarding.
+ Emma's AI employees are already running at global 2000 companies,
+ like at Wipro, where 240,000 employees get HR requests
+ actioned in seconds instead of what used to take days.
+ It works across 250 plus systems your company already runs on,
+ like Workday, ServiceNow, SAP, and ADP.
+ If I were running any sort of team in these domains,
+ this is exactly the type of AI employee experience that I would be trying to implement.
+ If AI is in your 2027 plan,
+ see how Emma is already working hard for companies just like yours.
+ Try it today at emma.ai.ai-dailybrief,
+ that's e-ma.ai-dailybrief,
+ or send it to whoever runs HR or IT operations at your company.
+ Emma, work done.
+ Every AI coding tool on the market does the same thing first.
+ It starts writing code.
+ Blitzy does the opposite.
+ Before writing a single line,
+ Blitzy spends days reverse-engineering your entire code base.
+ Thousands of agents ingest millions of lines,
+ mapping every dependency, every undocumented constraint,
+ every architectural decision made over the last decade.
+ The result is a dynamic knowledge graph that understands your software
+ the way a principal engineer would after 30 years in the building.
+ Other tools guess at context with grep searches and markdown files,
+ Blitzy never guesses.
+ It builds true understanding first,
+ then delivers over 80% of entire software epics autonomously.
+ Validated, end-to-end tested, production grade pull requests.
+ That's why Fortune 500 engineering teams trust Blitzy
+ with the code bases that matter most.
+ See for yourself at blitzy.com, that's blitzy.com.
+ So what do people think?
+ We'll talk first about a couple of the most comprehensive reviews,
+ starting with every.
+ The TLDR from the every team in Dan Shipper
+ was that Astra63 was out and it was good,
+ and it corrected a lot of the things
+ that people hated about 6.2.
+ But that, as Dan put it,
+ with Anthropic and Google pushing the frontier so hard,
+ it wasn't quite good enough
+ to get many of the folks on the every team
+ to switch back after testing was complete.
+ The key highlights for the every team
+ were that it was fast, concise, cheap and action-oriented,
+ but also that it was too fast, concise and action-oriented.
+ They found that it was indeed
+ a much better coder than Astra62,
+ and their staff writer, Katie Parrott,
+ said that she actually liked writing with it again.
+ When it came to the new persistence mode,
+ they found that while the feature
+ could potentially be quite powerful,
+ that it wasn't exactly clear yet just how to dial it in.
+ In fact, Shipper wrote,
+ persistence sometimes actually lowers scores on their benchmark.
+ Now, one critique they had,
+ which didn't exactly seem to be the experience of some others,
+ was that it was in their words
+ low on creativity and wow moments.
+ Basically that run-to-run,
+ it likes doing the same thing every time,
+ and while certainly there is a lot of value
+ in that consistency,
+ you also lose something in the exchange.
+ Overall where the team landed
+ is that while it wasn't enough
+ to really get a lot of them to shift behaviors yet,
+ they were impressed by how fast OpenAI
+ was course-correcting after the fairly dismal 6.2.
+ Now, someone who shifted their perspective
+ even more from 6.2 was developer and investor Matt Schumer.
+ When OpenAI released 6.2 in September,
+ he called it utterly unusable.
+ 6.3 in contrast, he said,
+ absolutely blew his mind.
+ The centerpiece of Schumer's previous testing
+ was an open-world game
+ with fully destructible environments,
+ which he called aftershock.
+ It was visually impressive bordering on AAA
+ and creating a physics engine
+ that could handle demolishing a city block
+ with a rocket launcher is fairly complex work.
+ Now Schumer referred to this as a one-shot,
+ but his review video revealed
+ that he did a ton of work to prime the model
+ and teach it how to develop a game
+ using agent swarms before setting it to task.
+ The tweet even received a community note stating,
+ Matt Schumer admits to having used
+ over 300 billion tokens in the first three days alone,
+ which amounts to millions of dollars worth of tokens.
+ It would be dishonest to say he received no benefit
+ from OpenAI for this video and post.
+ And this is not just a problem with Matt's review,
+ something that the practice of giving early testers
+ effectively unlimited tokens obfuscates
+ what the actual user could do with a normal plan.
+ Schumer, however, defended his review,
+ claiming that most of his token usage
+ went into planning multi-agent strategies
+ and that this version of Astra
+ could actually produce this kind of result
+ on the $200 plan.
+ He had Astra estimate his token cost for aftershock,
+ which with caching would have represented
+ around $4,000 in API costs,
+ which is actually within the usage
+ allowed on a $200 a month plan.
+ Schumer commented,
+ you can do this on a Codex plan, be ambitious.
+ Not content to take Schumer out his word,
+ legendary Blizzard game developer Matt Kern,
+ better known as Grums, decided to replicate the work.
+ Grums said it took around four and a half hours
+ of work to rebuild Schumer's game
+ with a cyberpunk twist.
+ He wrote, so what did I conclude?
+ I think people are freaking out
+ and attacking Schumer unfairly.
+ While I don't know if you can one-shot it
+ with a long enough prompt,
+ I do know it only took 16% of my usage
+ in a few hours to get nearly the full game.
+ Matt's Gotland prompt and agent workflow
+ could very well have one-shotted it.
+ I didn't use his methods, I just prompted my way along.
+ I was pretty confident
+ that it wasn't going to cost me quote-unquote millions,
+ and in fact, it fit nicely in my pro subscription.
+ Reflecting on some of the outrage Grums added,
+ I think these posts are an attack against Matt
+ and against AI game dev
+ because a lot of people got surprised this weekend.
+ The models have just gotten so capable.
+ It's melting a lot of people's brains.
+ You can definitely solo dev now
+ without hiring a coder or an artist.
+ The gameplay is what matters.
+ And why this conversation
+ is worth getting a little deeper into
+ is that it's not actually just a social media bunfight,
+ but it gets at one of the core shifts
+ that the model represents.
+ Basically, the ultra-large models
+ had already shifted what was technically possible.
+ That was true for Six Astra,
+ Fable 5.2, and Opus 5.5.
+ This release, however,
+ feels like it's about taking what's technically possible
+ and also making it economically viable.
+ When we're actually talking about
+ the democratization of different types of creation,
+ we can't think about that
+ on the single axis of model capability
+ we have to consider cost as well.
+ Another person who came away very impressed
+ was T3 creator and content producer Theo,
+ who called GBD63 Astra the best model ever made,
+ fixing his complaints about 6.2
+ and also breaking his brain.
+ In his review video, he said,
+ OpenAI is back for real this time.
+ The only thing I think OpenAI got wrong here
+ is the name.
+ This shouldn't be 6.3 Astra.
+ This should be GPT-7.
+ Now, for a significant number of models,
+ Theo has been testing them
+ by creating a game he called Fishslop.
+ It's a submarine game,
+ and until now, every model has produced a small demo
+ with a submarine scooting around
+ a modest world with some fish.
+ This version of Fishslop
+ has around two hours of gameplay,
+ missions, a giant map,
+ and looks absolutely incredible.
+ Said Theo,
+ I actually can't fathom
+ that this is a thing
+ you can just prompt into existence.
+ I had very little to do with the creation of this.
+ I just gave it a vague idea
+ of the things I liked
+ and what I wanted to make,
+ and it made something unbelievable.
+ The models are now good enough to do this,
+ good enough that I'm excited to sit on my couch
+ and finish it later.
+ In fact, it was so good,
+ that Theo decided it deserved a different name,
+ rebranding it Slopwater,
+ and actually making it available
+ to play now online.
+ From here on out, by the way,
+ if you weren't already watching this
+ rather than listening to it,
+ I'd highly suggest jumping on over
+ to either Spotify or YouTube
+ to see the video version,
+ because especially the comparison points
+ to where things were just a half year ago
+ are fairly staggering
+ and something that's much easier
+ to see than to describe.
+ As we always see,
+ a lot of the initial tests
+ that people shared
+ were video and 3D renders.
+ Fang Fu Lu wrote,
+ The code to video era is coming.
+ GPT-63 Astra resurrected
+ the legendary Sutro Baths and Blender
+ 60 years after its destruction.
+ Armed with historical blueprints
+ and hundreds of archival photographs,
+ Astra reconstructed a world
+ that no longer exists.
+ Code is becoming the universal medium
+ for visual intelligence.
+ Kish wrote,
+ I gave GPT-6.3 Astra one prompt
+ to recreate a historically accurate
+ cinematic time lapse
+ of the 144-year-long construction
+ of the famous Sagrada Familia.
+ Over the course of 20 hours,
+ it found historical archives,
+ images, blueprints, satellite imagery
+ to reconstruct the entire model in 3D
+ to an excruciating detail inside Blender.
+ It's truly the first model
+ where you can be extremely ambitious
+ and unrealistic with your prompts
+ and actually see it come to life.
+ SPAC 89 writes,
+ I've been testing it in Blender
+ and the level of realism it can achieve
+ from a single prompt is ridiculous.
+ It feels like you're working
+ with an actual 3D artist.
+ Summing it up, Leo at Synthwave wrote,
+ 6.3 Astra might be 3D AGI.
+ Sharing a different game they created,
+ Token Grimlin wrote,
+ GPT-63 Astra solved game development.
+ I built this in just one hour and 11 minutes,
+ an entire 3D world
+ running straight in the browser,
+ inside a single HTML file
+ under 15 megabytes,
+ no external assets.
+ At this point,
+ the only limit is my creativity.
+ Now, this is the point
+ at which some people threw down and said,
+ all right, let's hold on just one second.
+ Das M wrote,
+ OpenAI is running the most misleading
+ campaign ever for GPT-63 Astra.
+ Is it an amazing model that shines
+ in some areas?
+ Yes.
+ Can it build a pro level game
+ in 26 minutes?
+ No.
+ Can it one shot an exceptional game?
+ No.
+ I've worked in this space a long time
+ and I've seen this happen over and over.
+ I've done a lot of work in games,
+ tech and design,
+ and I tested Astra myself.
+ It's nowhere near what they're hyping.
+ The picture you're trying to paint,
+ that the second you get a $200 subscription,
+ you'll be able to make a full game,
+ is completely false.
+ It'll just leave you frustrated
+ thinking the problem is you
+ and how you work when it's not.
+ Now, holding aside,
+ whether the average person
+ could actually recreate
+ some of these experiments,
+ others are just annoyed
+ at the disparity between
+ judging a model based on
+ Blender and 3D renders
+ and what most people
+ are actually going to do with it.
+ tilt.com Sam Elliott wrote,
+ I'm starting to dislike
+ OpenAI model updates
+ because the timeline becomes
+ absolute Blender Slop for a week.
+ Even the very rarely snarky
+ Martin Casado from A16Z wrote,
+ I woke up this morning
+ in a bit of a malaise,
+ something is missing from my life.
+ Then I realized
+ what I needed was more
+ half-baked Blender and 3JS demos.
+ I have made this critique myself,
+ that if the vast majority of people
+ aren't using these models
+ for 3D renders
+ and video creation like that,
+ then it seems a fairly poor way
+ to judge the model.
+ And yet in this case,
+ I do think that things
+ are a little bit different.
+ Remember, I said at the top
+ when I was referring to Tebow's post,
+ that the two big things
+ to kick away from this model
+ are one, the affordability
+ on a task per cost basis,
+ and two, this native video
+ and audio understanding.
+ Again, rather than having to
+ translate video and audio
+ into other mediums
+ that are easy for an LLM
+ to understand, like a transcript,
+ these models process sound
+ directly as tokens,
+ the same way it does
+ for text and images,
+ and it can also encode
+ video frames together,
+ allowing it to catch
+ more important details.
+ And if you've been following
+ along recently,
+ you'll know that I think
+ that we're at a major moment
+ of democratization of video creation
+ because of the latest round of models.
+ One person who has most been
+ at the vanguard of that
+ is Riley Brown.
+ He wrote,
+ I'm going to wait until later this weekend
+ to share my complete thoughts
+ on GPT-63 Astra.
+ I've been using it for a bit now,
+ and all I have to say is,
+ I'm in shock, blown away.
+ He discussed what video
+ understanding actually means,
+ writing,
+ the new model can process
+ motion and sound together,
+ understand how they relate
+ over time,
+ and revisit specific moments
+ at a higher frame rate.
+ It can now understand things
+ like if animation is synchronized
+ with the sound effect,
+ if someone's tone of voice
+ is sarcastic or serious,
+ whether a transition feels abrupt,
+ whether what's happening
+ on screen matches the narration,
+ whether a camera movement
+ is too fast for viewers
+ to read something.
+ And while he says that,
+ yes, Gemini models can do this
+ if Claude can't,
+ quote,
+ from what I can tell so far,
+ the new open AI models
+ might be better at it.
+ I had 6-3 Astra going
+ in a video editing loop
+ where it would edit,
+ render, then watch,
+ then edit again,
+ and it's so good
+ at catching all the areas
+ it can improve and edit,
+ even subtle things like sound,
+ pacing, etc.
+ This was useful when doing design work
+ because it can record itself
+ using the app in a browser,
+ then watch that video back
+ finding areas for improvement.
+ It's great for 3D design
+ because it can again
+ record a video
+ and analyze the blender shots.
+ I know what I'm doing this weekend.
+ He then went meta,
+ creating a video that tested
+ Astra on its visual understanding,
+ then asking it to explain
+ how it did everything.
+ His final verdict
+ after more playing with it
+ was that, quote,
+ GPT-63 Astra is,
+ without a doubt,
+ the model of the year.
+ Now the grain of salt
+ that you have to take that with
+ is of course,
+ that this particular use case
+ around video
+ is the one that Riley cares most about.
+ But as I have said,
+ in the same way that it would have been
+ incorrect a year ago
+ to not really care about
+ what people said about AI's coding
+ because you weren't a coder,
+ I think something similar
+ is true for video generation today.
+ I certainly don't think
+ it's to the same extent as coding.
+ I think that coding is,
+ as it turns out,
+ a universal unlock type of use case
+ that is not just an output
+ but an input to many others,
+ whereas video is something
+ that you still want to be using
+ to generate video exclusively.
+ It is in other words not an input
+ and an output medium like coding
+ but just an output.
+ Still, I would be shocked
+ if next year at this time
+ a meaningful portion of you
+ who don't interact with video at all today
+ have actually found reasons
+ and ways to incorporate it
+ into your daily work.
+ Overall, the enthusiasm for this one is big.
+ And I think in some ways
+ it might not be just Astra 6.3
+ but a capstone moment
+ on the set of models
+ from Opus 55
+ that includes Gemini for Neon.
+ Epic Games COO Daniel Vogel wrote,
+ The release of Astra 6.3 today
+ marks a turning point
+ in how 3D content is made.
+ With models at this level,
+ we're watching a fundamental shift
+ in artistic expression.
+ We're moving from hands on a mouse
+ and keyboard
+ to manually sculpt,
+ push vertices and texture
+ to a workflow where creativity
+ is expressed first through sketches,
+ quick paintings or words,
+ spoken or typed
+ and translated into assets by AI.
+ Iteration then happens
+ through paintovers,
+ markups or further conversation
+ with the model.
+ This will be divisive, no doubt
+ but it is clearly the future.
+ What public discourse often misses
+ is a simple misread.
+ People assume that because
+ traditional artists aren't talking
+ openly about these workflows,
+ they're against them.
+ In reality,
+ we're seeing a wide adoption
+ that is paired with a reluctance
+ to speak up publicly
+ due to social pressure campaigns
+ initiated by people not interested
+ in an honest discussion of the merits.
+ Internally, a lot of artists
+ are genuinely excited about working this way
+ because the path from creative vision
+ to seeing it on screen is shortened
+ and the ability to go deep on details
+ is no longer limited by time
+ but by creativity and vision.
+ I don't want to downplay
+ the hard part of this.
+ If your identity and passion
+ are rooted in the mechanical craft itself,
+ like putting pen to paper
+ or the act of sculpting,
+ the new workflows will take that piece away.
+ At the same time,
+ we have a lot of artists at Epic
+ whose passion isn't the mechanical aspect
+ of the craft
+ but bringing the vision
+ in their mind's eye to life.
+ Game development is a commercial business.
+ Artists don't have unlimited time
+ to build an asset.
+ When you remove the barrier
+ of manual implementation,
+ creativity is unleashed.
+ You can get closer to your vision
+ in a fraction of the time
+ and push detail much deeper
+ than was ever possible before.
+ I expect models like Astra 6.3 and beyond
+ to have the most dramatic impact
+ on how art is created in game development
+ since the transition
+ from 2D to 3D modeling tools
+ and potentially an even more profound one.
+ Speaking to that,
+ how IAI's Claire Vaux
+ reposted Daniel and added,
+ regarding AI in the arts,
+ Astra 6.3 made me cry.
+ I've always been a little art kid inside
+ and I can begin bridging my imagination
+ with some hard skills
+ and tools that always felt out of reach.
+ My creativity is on fire
+ and my heart is full.
+ I think judging a model
+ on the impressions from the first few days
+ tends to not fully get it,
+ either to the downside or the upside.
+ We've seen models with positive first impressions,
+ turned sour,
+ and we've also seen models
+ take time to reveal their full powers.
+ I'm going to be doing a bunch of my own tests
+ with 6.3 this week
+ and I'll share what I find.
+ For now though,
+ it looks like there is a lot of exciting capability
+ to play with
+ and I can't wait to get into it.
+ That is going to do it for today's AI Daily Brief.
+ Appreciate you listening or watching,
+ as always,
+ and until next time,
+ peace.
