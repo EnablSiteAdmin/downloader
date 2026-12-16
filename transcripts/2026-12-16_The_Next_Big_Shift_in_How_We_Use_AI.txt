@@ -1,0 +1,1182 @@
+ A new release from OpenAI is generating a fascinating debate.
+ For some, it's the closest thing we've ever seen to Jarvis,
+ the system that powers Tony Stark's Iron Man Enterprise.
+ And yet for others,
+ they argue that the type of computer used to feature enables
+ is not something that average people are ever going to really care about.
+ Today we are looking at Skydive and some of the core ways
+ in which how we interact with AI and agents is changing.
+ The AI Daily Brief is a daily podcast and video
+ about the most important news and discussions in AI.
+ All right friends, quick announcements before we dive in.
+ First of all, thank you to today's sponsors, KPMG,
+ Robots and Pencils, Publises, Sapient and Blitzy.
+ To get an ad-free version of the show,
+ go to patreon.com.ai-dailybrief,
+ or you can subscribe on Apple Podcasts.
+ And to learn more about sponsoring the show,
+ send us a note at sponsors.ai-dailybrief.ai.
+ While you are at ai-dailybrief.ai,
+ you can also find a link to our year-end listener survey
+ thanks to everyone who has filled that out.
+ I'm going to be closing that probably on Friday.
+ So just a couple more days to get your answers in.
+ It should only take you two minutes
+ and I would really appreciate it.
+ Not only is it going to contribute to some great content on the show,
+ it'll also help me plan how to make this the best possible show
+ and most useful possible show for you guys next year.
+ And if you have any case studies,
+ I am also planning a case studies of Christmas show
+ so you can get those submissions in now as well.
+ Finally today, this week's episode of How We Got Here,
+ my longer, weekly deep dive episode
+ on the most important phenomena in the world,
+ is all about the history of encryption
+ and how AI is currently challenging it.
+ So write up your alley
+ and if you haven't checked out How We Got Here yet,
+ you can find it on any podcast app
+ or at howwegothere.com.
+ Dario Amade has been named Time Person of the Year,
+ reflecting how the rise of Claude and Thropic
+ and the AI safety narrative has shaped the discourse in 2026.
+ The profile framed Dario as a paradox.
+ In their words,
+ a reluctant businessman who leads one of the world's fastest growing companies,
+ a tech mogul who dislikes tech moguls,
+ and a scientist training the world's most powerful AI systems,
+ even as he warns they risk causing human extinction.
+ Indeed, Time was far from delivering unqualified praise for Amade,
+ noting that he is, quote,
+ remaking the world without public consent.
+ As happens almost every year,
+ many people are pointing out that Person of the Year
+ is not about glorifying the subject,
+ but rather profiling the people who shape the world.
+ Much of the article focused on the decisions Dario is making
+ as the head of Anthropic on behalf of society
+ and the obvious weight he places on them.
+ As seemingly every conversation with anyone in Anthropic,
+ because we can't have a single interview with a tech leader
+ without them saying something incredibly weird,
+ Dario's comment that he likes to talk through major decisions with his horse
+ was unsurprisingly met with derision across social media.
+ In an accompanying article about their decision-making process,
+ Time wrote that their choice was about how AI leaders
+ are being granted the ability to shape society.
+ They wrote that Anthropic's products are poised to transform
+ everything from work to war,
+ and that Amade is now, quote,
+ willing humanity into a new reality of his making,
+ in part because he could not stand to see anyone else do it.
+ To the shock of absolutely no one,
+ there has been a lot of controversy around the pic.
+ Former AI czar David Sacks alleged that Time was influenced
+ by the effective altruism donor network,
+ but it was not the choice but follow-up interviews,
+ which have led to the most controversial moments.
+ Speaking with Time, Dario said that he didn't know
+ how many militaries Anthropic was selling Claude to outside of the US.
+ He also floated the idea of merging all AI companies into one
+ as a regulatory measure.
+ He did acknowledge that this wasn't necessarily a great idea, adding,
+ I do think that as we get to the next year
+ and the powers of this technology increase,
+ we're going to have to consider somewhat crazy
+ and somewhat out-of-the-box ideas.
+ In his 60-minutes interview,
+ he argued that people like Jensen Huang and Mark Zuckerberg,
+ named specifically,
+ were underestimating the complexity of AI safety
+ and in fact didn't understand AI.
+ He suggested that the previous crop of tech leaders
+ view AI through a simplistic lens.
+ Quote,
+ If we're building something that isn't safe,
+ it's just an engineering problem.
+ You just look inside the system
+ and if there's a bug in it, you fix the bug.
+ What's the challenge?
+ I don't think they understand the nature of these systems,
+ that there's no one specific bug.
+ The issue is that AI is a more complex
+ and unpredictable technology.
+ What's clear is that as we finish up this year,
+ the debate around AI safety is only growing more intense.
+ There is an entire show's worth of discussion
+ to be had around Dario's recent comments
+ and the policy proposals that stem from his views.
+ Depending on how busy the final week of releases ends up being,
+ we might get to that later this week.
+ But for now, it is pretty unarguable.
+ The Dario, through both his company and his media exposure,
+ is one of the most influential people on the planet
+ and for good or ill,
+ will continue to shape the conversation.
+ Next up, the AI math blitz continues
+ as open AI and Anthropic trade new results.
+ On Saturday, open AI updated their math repo
+ with 12 new proofs.
+ I won't even begin to try to explain each of them,
+ but they cover similar areas to the prior releases.
+ Of note, this drop includes an extended
+ Riemann hypothesis proof.
+ The general Riemann hypothesis proof
+ published by Anthropic researcher Levin Alpogge last month
+ defines how prime numbers are distributed
+ within the integer set.
+ This new proof claims to deliver an extended solution
+ that applies to every number field.
+ Not to be outdone,
+ Levin's proofs are also fully available now,
+ allowing mathematicians to begin validating
+ and understanding them.
+ One of the curious things Levin mentioned
+ during his last release of proofs
+ was that he used Claude to help find what he called
+ the quote-right definition.
+ He described this as a behind-the-scenes relationship
+ that explained number theory more deeply.
+ Levin wrote that it felt sci-fi having it in hand
+ and like quote being able to meet the integers
+ for the first time.
+ Now that the proofs are out
+ and open AI has added more of their own,
+ a lot of mathematicians are having a similar experience
+ while trying to understand the math.
+ Queen's Mary University London Professor Abhishek Saha
+ reflected on his reading of both the Levin's
+ general Riemann proof
+ and the new extended proof from open AI.
+ Saha described Levin's proof as a quote
+ superhuman tour through the frontiers of number theory
+ guided by a human and executed by AI.
+ He argued that it took a circuitous route
+ to the proof that was completely counterintuitive
+ but still in his words, recognizably human.
+ However, he wrote that open AI's proof quote
+ reads like a psychedelic dream
+ conjured up by a superhuman AI
+ bearing little resemblance
+ to recognizable human mathematics.
+ And unlike Levin's proof,
+ this one seems to have actually built
+ an entirely new and rather
+ alien mathematical theory to get there.
+ Yes, it is very, very weird.
+ This so-called alien mathematical theory
+ is called tensor geometry
+ and was developed and deployed across the many proofs
+ open AI has released this year.
+ So far, every mathematician who has taken a look at it
+ seems to find the theory to be quite profound.
+ Harry Stoltz of NYU wrote,
+ Been playing around a bunch with the arithmetic
+ tensor geometry stuff
+ and all I can say is, wow,
+ there is a very elegant and powerful theory here
+ which still needs to be chiseled out and polished up.
+ Cornell Professor Stephen Strogetz
+ described this as a kind of
+ grand unifying synthesis
+ that combines number theory,
+ matrix theory and quantum mechanics.
+ He wondered if we're glimpsing
+ the beginning of an era where AI quote,
+ not only proves the Riemann hypothesis,
+ it might help us understand what the Riemann hypothesis
+ is really all about.
+ Something interesting is coming out of these proofs,
+ which seemed to point to some deeper,
+ previous hidden truth.
+ Futurist academic Andrew Sandberg called this
+ the first time AI has escaped the quote,
+ convex hull of previously understood human mathematics.
+ Bartoszness Recky from the University of Poznan, Poland, wrote,
+ Alien mind, alien ideas.
+ If you let the model write its own code,
+ its own developments,
+ and let it prove them in mathematical language,
+ it develops some sort of knowledge
+ which might not have any kind of human drive or motivation,
+ but eventually might become profound or novel.
+ I believe we are going to soon experience proofs
+ which none of us will ever fully comprehend,
+ and the consequences of these proofs on our lives
+ might become non-trivial.
+ What do we do then?
+ Meanwhile, as we continue to adapt to the new world,
+ outages continue to plague
+ digital infrastructure around the world,
+ with AI taking the blame.
+ Microsoft Azure suffered a massive outage
+ across Western Europe and South Asia to begin the week.
+ Systems are now back online,
+ and Microsoft has blamed a DNS networking issue.
+ Indian airline Indigo suffered the highest profile issue
+ as a result of the outage,
+ canceling hundreds of flights on Monday morning.
+ Taking Microsoft's explanation at face value,
+ it doesn't seem like an AI-powered cyber attack.
+ Instead, the most plausible alternative explanation,
+ which I've discussed here on the show a number of times,
+ is an increase in patching cadence.
+ Last week's monthly patch from Microsoft
+ addressed over 1,500 critical vulnerabilities,
+ including four zero days.
+ To give a point of comparison,
+ the December patch in 2025 addressed
+ just 57 critical vulnerabilities.
+ Meaning that the scope of patches
+ is increased by several orders of magnitude.
+ In addition, many companies have changed
+ the way they address patching systems.
+ In the past, it was usually safe
+ to leave a critical system unpatched
+ for weeks or even a month
+ to see if any problems surfaced.
+ The likelihood of an attack in that window
+ was pretty small,
+ as it would involve a human hacker
+ targeting their system.
+ For the same reason,
+ IT workers could afford to wait
+ until the middle of the night
+ to install a patch to minimize the risk of an outage.
+ Now, AI tools have allowed hackers
+ to scan for unpatched systems
+ to exploit on a massive scale,
+ meaning applying patches is a race against time.
+ Meanwhile, in Australia,
+ the largest supermarket chain
+ in the country, Woolworths,
+ was hit by a massive cyber attack
+ that seemingly brought down
+ most of their operation.
+ Shelves were bare in some stores
+ over the weekend as supply chains failed,
+ and the company disclosed
+ that 14 million customers
+ had had their personal data stolen.
+ Woolworths has said
+ that the multi-day disruption
+ cost $180 million in lost revenue.
+ Australian Prime Minister Anthony Albanese
+ met AI leaders in Miami
+ ahead of this week's G20 summit.
+ In advance of the meeting,
+ OpenAI released a statement
+ claiming their models were not to blame
+ for the cyber attacks currently ravaging
+ Australian businesses.
+ They wrote that Chinese models are, quote,
+ significantly more compliant
+ and therefore more likely to be utilized
+ for cyber attacks
+ than any US origin models.
+ Still, OpenAI pledged
+ to make their frontier cyber models available
+ for defensive work in Australia.
+ We remain clearly in a transitional moment
+ when it comes to cybersecurity,
+ and I expect to see a massive increase
+ in the discussion,
+ particularly around open models,
+ as we begin 2027.
+ Lastly today,
+ Elon Musk has a new solution
+ for the data center backlash,
+ build a gigantic wall.
+ The Wall Street Journal reports
+ that SpaceX is planning to build
+ a 64-foot wall around their Mississippi facility.
+ The thinking is that the wall
+ will block out the noise
+ from the data center on the campus.
+ It's a similar solution
+ to sound blocking walls
+ built along some highways
+ and industrial facilities.
+ But this wall is extraordinarily large
+ at roughly six stories tall.
+ The tallest part of the US-Mexico border wall
+ is only 30 feet tall,
+ and the Great Wall of China
+ tops out at 46 feet.
+ Still, if anyone can build
+ a giant wall in a hurry,
+ it's Elon Musk's companies.
+ Local Mayor Darren Musselwhite
+ says he expects the wall to be functional
+ by the end of January.
+ It's a site that's arguably ground zero
+ for the data center backlash.
+ It's home to the original Colossus data center,
+ which was the first to scale
+ above 100,000 GPUs,
+ as well as the multi-building
+ Colossus 2 cluster.
+ The Colossus buildout in 2024
+ was a feat of engineering,
+ with just four months
+ between groundbreaking
+ and the first GPUs powering up.
+ In order to achieve
+ that speed of construction,
+ a few corners were cut.
+ The facility has no permits
+ to operate on-site gas generators,
+ which SpaceX claims are portable
+ because they slap some wheels on them.
+ They argue that portable generators
+ don't require permitting,
+ but that argument is still being litigated.
+ Residents have complained about the noise
+ since the generators first fired up.
+ Jason Holly, a local resident
+ and one of the plaintiffs in the lawsuit
+ called the near-constant noise torture.
+ You're looking for a plane to land,
+ he said, and it don't land.
+ SpaceX has claimed their facility
+ is not a public nuisance,
+ and said that they've invested
+ millions of dollars in sound walls,
+ silencers, and next-generation turbines
+ with advanced quieting technologies.
+ Yet now it seems like SpaceX
+ will invest millions more,
+ constructing one of the largest walls
+ in the U.S.
+ But hey, if it works,
+ it becomes a fairly simple solution
+ for one of the biggest complaints
+ about data centers.
+ Still, that is going to do it
+ for today's headlines.
+ Next up, the main episode.
+ Hello, everyone.
+ One big change around AI
+ is we've shifted our thinking
+ from how we rank our pages
+ to how do we become the source
+ that AI trusts enough to answer with.
+ At KPMG, they're seeing this firsthand.
+ AI-generated results now surface answers
+ directly, often without a single click.
+ That's why they are increasingly focused
+ on generative engine optimization, or GEO,
+ structuring content so AI systems
+ can retrieve it, understand it,
+ and cite it as trusted authority.
+ This is not just an SEO evolution,
+ but a visibility mandate.
+ And indeed, the GEO mandate
+ from KPMG is simple.
+ If AI is shaping decisions,
+ your expertise needs to show up
+ inside the answer.
+ Read all about it at
+ kpmg.com slash us slash GEO.
+ Again, that is kpmg.com slash us
+ slash GEO.
+ At this point, it's no longer a question
+ of whether companies are actively using AI.
+ Using it well, on the other hand,
+ is a whole different story.
+ Robots and pencils, though,
+ is a company that I can point to
+ that is actually built for this time.
+ They're an applied AI engineering firm
+ working directly with clients on problems
+ that matter to the business,
+ not experiments that live in a slide deck.
+ Every engagement starts by working backwards
+ from the outcome a client actually needs.
+ If you're trying to tell real AI engineering
+ apart from noise in this space,
+ that's the difference maker.
+ Head to robotsandpencils.com.
+ AI has had quite the sales pitch.
+ What it can do, could do, will do.
+ But for a lot of enterprises,
+ the results just haven't caught up.
+ And at some point,
+ you're going to want the receipts.
+ That's why I'm talking today
+ about Pugos' Sapient.
+ They know you don't get results
+ by sprinkling AI over everything
+ and hoping.
+ They help figure out where it makes sense,
+ then bring people and products together
+ to rethink how work gets done.
+ They offer AI built around your enterprise,
+ fully integrated and built to scale.
+ And those receipts,
+ it comes in the form of results
+ that you can measure.
+ Five times faster to market.
+ 40% lower IT operating costs.
+ Less, imagine the possibilities
+ and more, here's the impact.
+ Pugos' Sapient, AI that's built to deliver.
+ Let's see deeply understands
+ your code base before it writes code.
+ Here's the first place that pays off.
+ Security in the age of AI.
+ Vulnerabilities don't live in isolation.
+ They live buried inside millions
+ of lines of interconnected code
+ where patching one thing
+ quietly breaks three others.
+ That's why surface level scans fail.
+ Blitzy starts from its knowledge graph
+ of your entire application,
+ identifies and surfaces CVEs
+ across the full estate,
+ proactively recommends patches
+ and can execute the PR.
+ Each fix is grounded
+ in how your systems connect
+ and validates or nothing new breaks.
+ And the knowledge graph dynamically
+ updates keeping you ahead
+ of an ever accelerating threat landscape.
+ One Blitzy customer resolved
+ 21 active CVEs across
+ six core microservices in four days.
+ Zero compile errors,
+ every validation scanned clean,
+ months of planned work
+ fixed in less than a week.
+ Security remediation grounded
+ in real architectural context
+ at the speed of compute.
+ Harden your code base at Blitzy.com.
+ That's blitzy.com.
+ Welcome back to the AI Daily Brief.
+ I am firmly in the middle
+ of end of year content right now.
+ And one of the things that becomes
+ very clear
+ when you look across the scope
+ of the entire year
+ is that 2026
+ was when a lot of the initial
+ promises of AI,
+ things that we've been looking at
+ ever since ChatGPT launched,
+ actually started to become real.
+ I'm talking, of course,
+ about agents,
+ but more importantly,
+ what agents represent
+ in terms of the shift
+ in how we do our work.
+ Broadly speaking,
+ there is a change happening right now
+ where many knowledge workers
+ are going from doing things
+ themselves
+ to directing agents
+ that do it on their behalf.
+ And yet even as that type
+ of capability has come online,
+ the interfaces and interaction
+ services for how we do
+ that new type of direction
+ are still emerging.
+ But for some,
+ OpenAI has just released Skydive.
+ Might be the fullest expression yet
+ of that new paradigm of interaction.
+ Skydive is a new style of interface
+ that brings together
+ everything that OpenAI
+ has been working on
+ over the past couple of years.
+ It is enabled by their improvements
+ in computer use,
+ which have seen a major uptick
+ over the course of 2026.
+ And this is true computer use
+ with the AI model
+ typing and clicking
+ in the standard interface
+ rather than accessing programs
+ through APIs or MCP servers.
+ To execute commands,
+ users can talk to the model
+ or type instructions.
+ Functionally,
+ OpenAI is delivering on the promise
+ they presented in the original
+ GPT-6 Astra launch video
+ from September.
+ That video showed users
+ sitting in a room
+ with the computer
+ projected on a wall
+ executing tasks by merely talking
+ and letting the AI model
+ handle the rest.
+ Part of the big shift
+ with Skydive though is speed.
+ OpenAI wrote,
+ Skydive is the fastest way
+ for AI to operate a computer
+ and it maintains the high accuracy
+ and intelligence
+ expected from our frontier models.
+ Compared to previous
+ computer use modes,
+ OpenAI found Skydive
+ was up to 17 times faster
+ or 26 times faster
+ when using fast mode.
+ On the normal settings,
+ they measured a top speed
+ of 210 clicks per second.
+ For a human reference point,
+ the Guinness World Records
+ for actions per minute
+ in Starcraft is around 1000,
+ so about 16 clicks per second.
+ Which by the way
+ is still absolutely insane.
+ In any case,
+ to achieve this,
+ OpenAI completely rebuilt
+ their implementation
+ of computer use.
+ Earlier versions worked
+ by taking a screenshot,
+ sending that screenshot
+ to an AI model
+ that then delivered
+ an action output
+ and then repeating that
+ a dozen times a second.
+ Skydive takes advantage
+ of new video understanding
+ to instead send a live video
+ of the desktop
+ to allow for continuous actions
+ and massively reduced latency.
+ And again taking advantages
+ of native audio understanding,
+ the other big new feature
+ announced with 6.3 Astra,
+ the audio from user instructions
+ is now also streaming
+ which significantly reduces
+ the delay in responses.
+ Now OpenAI did add a few caveats.
+ Skydive still relies
+ on your computer
+ in a conventional manner.
+ So it's bound by any latency
+ and slow loading websites and apps.
+ They say that no video
+ or audio recordings are retained
+ but safety systems
+ rely on transcripts
+ so there is some data retention.
+ It's also limited
+ to pro subscribers
+ for the moment
+ and as you will see
+ is pretty significantly token hungry
+ and finally at launch
+ at least it's Mac only.
+ And yet even with those constraints
+ Skydive is generating
+ a significant response.
+ Million.dev's Aiden Bay wrote,
+ I have to take a moment
+ and say this is easily
+ 10x more exciting
+ than GPT63 Astra launch.
+ This feels like
+ a new way to use computers.
+ Is synchronous computer use
+ finally solved?
+ Sheree shared a video
+ of Tony Stark using Jarvis and added,
+ We finally made it to the timeline
+ where you just talk to your
+ computer and watch it do the work.
+ Satrini analyst Jukin wrote,
+ Just tried Skydive
+ and holy crap
+ how is it this good?
+ It basically killed typing for me.
+ A few things I just used it for.
+ It read a sell side chart
+ and highlighted what to pay
+ attention to.
+ Yes, it actually highlights
+ it in real time.
+ I asked where an unsourced
+ screenshot of a Chinese post
+ came from
+ and it found the original instantly.
+ I was watching Oracle's earnings call.
+ Skydive read straight off my screen
+ and checked if the same question
+ came up on last quarter's call.
+ This is literally Jarvis.
+ Microsoft's Nicholas Bustamante wrote,
+ Holy moly, I asked OpenAI
+ Skydive to clone Apple Notes
+ using cloud code and went to cook dinner.
+ 50 minutes later,
+ I had an exact replica.
+ Zero human supervision.
+ It opened Apple Notes,
+ clicked around,
+ explored all the features,
+ wrote a ridiculously detailed spec,
+ got cloud code to build it,
+ tested it,
+ and kept going back and forth
+ with cloud
+ until you literally couldn't tell
+ which one was the original.
+ If anything,
+ the new one feels faster
+ because it's built on a more
+ modern stack.
+ Now for Nicholas,
+ the obvious question that comes up
+ is the same question
+ that's been dogging investors
+ in the SASpocalypse narrative all year.
+ He continues,
+ Where does that leave us
+ as software engineers?
+ You don't even need
+ a sophisticated harness anymore.
+ Just an AI that can see your screen,
+ click around,
+ and tell other AIs what to do.
+ I knew this was coming,
+ but man,
+ I'm still processing
+ what I just witnessed.
+ The great rewrite
+ of all the software
+ ever written by humans
+ is about to happen
+ and I'm starting to wonder
+ if we'll even need
+ software engineers for it.
+ And yet,
+ while Nicholas used this
+ almost entirely autonomously,
+ in other words,
+ he gave it something to do
+ and then went away,
+ others are remarking
+ on the fact
+ that some of the specific choices
+ that OpenAI is making
+ seem to be focused
+ not on going for full autonomy,
+ but on perfecting
+ the human interactive interface
+ where humans are
+ the Tony Starkey
+ and Supercyborgs
+ that get everything done.
+ Dan Schipper
+ from every put it this way,
+ what's particularly interesting
+ about this release
+ is that OpenAI here
+ is innovating on the human
+ in the loop experience
+ instead of long asynchronous runs.
+ What is it like
+ to actually work with your AI
+ on a computer
+ when the AI
+ can use your computer
+ faster than you can?
+ Now, he points out
+ that given persistence mode
+ that we talked about yesterday
+ with 6.3 Astra,
+ OpenAI now has a
+ as he puts it
+ dual threat
+ of a persistent agent
+ that can work with you
+ in real time
+ and a frontier model
+ like Astra 6.3
+ that can go off
+ for long periods
+ and produce incredible work.
+ But I think he's right
+ to hone in on that idea
+ that OpenAI
+ is seeming to make
+ an argument with Skydive
+ that the point of having Jarvis
+ is to make everyone
+ a Tony Stark.
+ OpenAI president Greg Brockman
+ seems to affirm that point
+ when he wrote
+ Skydive feels like
+ a human first way
+ of working with technology.
+ One of the most delightful
+ AI moments for many
+ of our early testers
+ myself included.
+ Now, while the difference
+ is subtle,
+ I do think that
+ the design principle
+ for a human
+ who's sitting there
+ commanding the work
+ is different
+ than an agent
+ that just goes off
+ and does things
+ entirely on its own.
+ The lines between them
+ are blurry
+ because there are certain
+ types of work
+ where the iteration cycle
+ is so long
+ that each individual run
+ will be effectively autonomous
+ but I think that
+ for the vast majority
+ of knowledge work
+ that people will do
+ this model of sitting there
+ instructing
+ or perhaps more accurately
+ pacing around excitedly
+ while talking
+ is much closer to the fit.
+ Not everyone agrees though
+ and for all the folks
+ that are sitting there
+ about the gap
+ at this new release
+ there are a number of folks
+ who are basically arguing
+ that this is not something
+ that normal people
+ are going to care about.
+ Big Joel memes it like this
+ me talking to my computer
+ scroll down computer
+ I wish to see more
+ of this intriguing web page
+ quoting parts of the launch video
+ Emma writes
+ quote keep scrolling
+ quote click that link
+ yeah this is so much better
+ than a computer mouse
+ signal writes hot take
+ it's unclear to me
+ that computer use
+ will matter all that much
+ maybe for legacy stuff
+ but yeah overall
+ I don't think improving
+ latency for computer use
+ is that big of a deal
+ Bendy Francesco wrote
+ I know this will not be
+ a popular opinion
+ but I think voice interfaces
+ for AI
+ will be like virtual reality
+ headsets in the following way
+ nerds are really excited
+ about them
+ but they will absolutely
+ flop with normies
+ for reasons that ought to be
+ obvious
+ but I think a reasonable
+ question to ask is
+ does it matter
+ if this is just for power users
+ rather than normies
+ I talked recently about
+ how the AI gap was
+ becoming a chasm
+ on both an organizational
+ and an individual level
+ and if that persists
+ and there are super users
+ who end up having
+ the productive output
+ of a hundred
+ or even a thousand others
+ do all features
+ have to be for everyone
+ or is building for those
+ power users enough
+ which to be clear
+ is not to say that
+ power users know exactly
+ how to use this yet
+ analyst max wineback wrote
+ in terms of actual use
+ for productivity
+ or outside of demos
+ I was kind of struggling
+ to find anything to use with it
+ that wasn't already better
+ using an mcp server
+ already connected to that service
+ and my daughter alive
+ conversation in a chat
+ should be t-thread
+ some tedious things
+ like having it go change
+ settings for me
+ or walking it through
+ tweaking things
+ in our cms design wise
+ it was a little bit easier
+ to just sit there and talk
+ but overall I'm not sure
+ if I would consider this
+ a massive difference
+ in how I would use a computer
+ and there's also the fact
+ that at least for now
+ skydive is very expensive
+ in fact as Leo puts it
+ impractically expensive
+ he writes
+ to use it at the speed
+ shown in open ai's demo
+ it would eat through your entire
+ weekly usage on a $500 subscription
+ in just 2.7 hours
+ once you ate your limit
+ it jumps to $1200 per hour
+ via credits
+ that's $2,333,520 a year
+ to use skydive 40 hours a week
+ creator Riley Brown writes
+ this thing burns so many tokens
+ but analyst zepher points out
+ that this is a temporary
+ state of affairs
+ they write
+ in a year from now
+ they can probably provide
+ skydive capability to everyone
+ with a $20 a month plan
+ they will likely shift
+ to a smaller lunatier model
+ in six months
+ they will probably roll it out
+ for iOS and Android as well
+ I wonder how Apple will respond
+ to it
+ very positive for open ai's
+ Q1 ARR
+ because existing power users
+ will love using it
+ there were in fact
+ a number of people
+ who made the argument
+ that this is really something
+ that Apple should have built
+ visas mehear writes
+ this is what Apple
+ should have been focused on
+ building
+ by the way
+ a quick preview
+ of the 2027 predictions
+ is it possible
+ that we would actually see
+ an Apple open ai merger
+ put it in that one
+ because we'll definitely
+ come back to it
+ overall
+ I think the fact that people
+ have such wildly divergent views
+ about this
+ does suggest that at least
+ has the possibility
+ of being something really
+ significant
+ it could also be nothing
+ but one would have to assume
+ that if we were talking
+ about a real paradigm shift
+ in interaction patterns
+ that not everyone
+ would grok it right away
+ and that even the people
+ who had an instinct
+ that it was really powerful
+ would feel like
+ they still needed to get
+ their hands on it
+ to really understand
+ where it was going to change
+ how they worked
+ if nothing else
+ it opens another front
+ in the agent wars
+ which is good
+ because those wars
+ do nothing
+ but continue to heat up
+ this week for example
+ Google launched Gemini agent
+ which by some counts
+ is their third attempt
+ at a personal agent product
+ those previous attempts
+ have had a ton of issues
+ including users
+ not quite being ready
+ to use AI
+ through a personal agent
+ the model is not quite
+ being good enough
+ and token cost
+ being too high
+ third time of course
+ could be the charm for Google
+ as they now have
+ a selection of top tier models
+ and the user education
+ gap has been
+ significantly closed
+ fundamentally
+ this new agent
+ is the personal agent
+ that everyone expected
+ from Google
+ it can complete tasks
+ across the Google suite
+ with native connectors
+ and do all the other things
+ users have come to expect
+ from a personal agent
+ Google highlighted
+ that Gemini agent
+ can triage emails
+ complete online
+ shopping tasks
+ and make calls
+ on a user's behalf
+ the agent has its own
+ virtual machine
+ as we've come to expect
+ and it's also set up
+ to be proactive
+ sending reminders
+ and alerting the user
+ to things they might have missed
+ last week
+ prior to the release
+ of Gemini agent
+ Google released
+ Gemini agent minis
+ with a slightly
+ different use case
+ minis are designed
+ to complete
+ narrow repeated tasks
+ rather than general agents
+ minis allow you
+ to teach an agent
+ to carry out individual tasks
+ like providing
+ a morning calendar summary
+ or checking the status
+ of a project
+ so given that Google
+ needed to have
+ a competitive entry
+ in this personal agent space
+ and that it looks like
+ it has all of its bases
+ covered
+ but doesn't necessarily
+ push the innovation
+ how might Gemini agent
+ stand out
+ in an increasingly
+ crowded field
+ first
+ being natively connected
+ to the Google suite
+ could have big implications
+ for usability
+ especially
+ if Google decides
+ to limit access
+ to competitors
+ which is here
+ in just a moment
+ is not a totally
+ unrealistic scenario
+ for people who live and work
+ in Gmail and Google Drive
+ having that full context
+ could be a major point
+ of differentiation
+ the other big point
+ is that Gemini agent
+ can be set up
+ within enterprise environments
+ using all the governance
+ and security tools
+ that apply to Google's
+ other AI products
+ so far we haven't seen
+ a ton of large enterprises
+ roll out personal agents
+ at scale
+ but I don't think
+ that the labs are betting
+ on this
+ being something
+ for individual users only
+ I think they are betting
+ that this mode of interaction
+ of having a core agent
+ that manages lots
+ of other agents
+ and can spin them up
+ and down at will
+ to do the things
+ that you need
+ is going to be the way
+ that we interact
+ with AI going forward
+ and so eventually
+ it will hit the enterprise
+ as well
+ Google's existing interaction
+ with IT departments
+ could be a big advantage there
+ by the way
+ for those of you following along
+ with my mono thread advocacy
+ Josh Woodward from Google
+ points out that
+ Gemini agent
+ takes that same approach
+ he writes
+ the new Gemini agent
+ is one continuous thread
+ like texting a trusted assistant
+ for quick questions
+ and background errands
+ now I hinted a minute ago
+ that the idea of Google
+ shutting off access
+ to some of its services
+ as a competitive tactic
+ doesn't necessarily seem unrealistic
+ and that was specifically inspired
+ by the recent dust-up
+ between meta and instinct
+ instinct if you're unfamiliar
+ was one of the agent startups
+ that launched a personal agent
+ earlier this year
+ in advance of it
+ becoming the paradigm
+ that everyone else was copying
+ their big selling point
+ was being one of the only agents
+ that allows users
+ to communicate via iMessage
+ they later added support
+ for various other messaging platforms
+ including signal
+ Telegram and WhatsApp
+ last Wednesday
+ Instinct announced
+ they would be going cross-platform
+ supporting Android
+ via a standalone app
+ the rollout came on the same day
+ that meta shut down support
+ for WhatsApp messaging
+ through the API
+ now if your first thought
+ was that that sounds
+ kind of anti-competitive
+ the UK government agrees
+ Britain's competition watchdog
+ immediately opened
+ an investigation into the matter
+ and it didn't take long
+ for them to render a verdict
+ on Monday the watchdog
+ ordered meta to allow
+ rival agent labs
+ to access WhatsApp
+ the watchdog is continuing
+ its investigation
+ to determine whether
+ competition laws were broken
+ and whether a fine is appropriate
+ still for folks
+ outside the UK
+ the WhatsApp ban remains in effect
+ take all this together
+ and I think the way to view it
+ is that we are firmly in
+ the user experience
+ experimentation stage
+ with personal agents
+ the labs are at this point
+ all betting
+ that having this sort of
+ core interaction
+ with a main agent
+ is the way that we're going to use AI
+ and now they're figuring out
+ what to put around that
+ to make it as powerful
+ as it can possibly be
+ with skydive open AI
+ is taking advantage
+ of some of its other
+ recent technical innovations
+ to try to offer something
+ really different
+ while still firmly keeping
+ the user in control
+ I'm certainly excited to skydive in
+ and I will report back
+ as I figure out
+ if and how it works for me
+ for now however
+ that is going to do it
+ for today's AI Daily Brief
+ I appreciate you listening
+ or watching
+ as always
+ and until next time
+ peace
