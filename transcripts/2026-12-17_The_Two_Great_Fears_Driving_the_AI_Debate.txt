@@ -1,0 +1,776 @@
+ As the G20 meets in Miami, the tone of the AI discourse is getting increasingly apocalyptic.
+ With predictions of near-term incidents flying, policy proposals are starting to be loaded
+ up from all different sides, the labs, the governments, and everything in between.
+ Today, we're looking at the full spectrum of those debates, including why for some,
+ P. Orwell, or the probability of authoritarian control, is increasingly a bigger concern
+ than AI-related doom.
+ The AI Daily Brief is a daily podcast and video about the most important news
+ and discussions in AI.
+ Alright friends, quick announcements before we dive in.
+ First of all, thank you to today's sponsors, KPMG, Section, Base44, and Blitzy.
+ To get an ad-free version of the show, go to patreon.com.ai-dailybrief, or you can
+ subscribe on Apple Podcasts.
+ And if you want to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ For note, we are now fully into Q2 and Q3 of next year, with Q1 at this point being full.
+ Lastly, two more quick things. First of all, this week's episode of How We Got Here
+ is inspired by a lot of the discourse that we've been having on this show.
+ It's about how secret codes, i.e. encryption, hold up the world, and about why AI is
+ threatening them and what we can do about it.
+ And finally, basically last call for the Year End Listener Survey and the case studies
+ of Christmas contributions, thanks to everyone who has already contributed,
+ and it should only take a couple minutes for those of you who can make the time.
+ All of that is at the top of AIDailyBrief.ai.
+ Finally, today's episode is a main only episode.
+ Many of the things that would have made it into the headlines just became part of the
+ big important story, which is, of course, the ramp up in the AI policy battle.
+ Today, we're discussing the increasingly urgent AI policy battle.
+ And by increasingly urgent, I also mean the increasingly apocalyptic and dire predictions
+ that are being thrown around as ways to provoke action in that battle.
+ AIDoom has reached a fever pitch this week with G20 leaders meeting in Miami,
+ the summit is being held in the midst of rampant AI-powered cyber attacks
+ and a growing fear that accelerating AI development could mean humanity loses control of the technology.
+ And yet, if the tone of the G20 leaders is increasingly dire,
+ in many ways it reflects the tone of the media over the past several weeks.
+ A quintessential example of this came from Wall Street Journal opinion columnist Peggy Noonan.
+ In last week's column, she warned that AI's three-mile island is coming in 2027.
+ Noonan wrote,
+ You couldn't escape the sense this week that things are quickening,
+ that the true state of things is becoming more obvious.
+ This will be the period, the last few weeks of 2026,
+ before the tumult of 27, that history will see and judge.
+ People in politics have no idea that their entire legacies,
+ the meaning of their professional lives,
+ will come down to what they did or didn't do in the next few weeks or months.
+ To point to the heightened stakes of the conversation,
+ Noonan references a number of different voices.
+ Some of them one might note,
+ are longtime AI safetyists,
+ like Skype co-founder and effective altruist funder, Yan Talin,
+ but others she points to are from very different corners.
+ There's the market voices,
+ exemplified by Leopold Aschenbreder,
+ who in his recent investor letter for his situational awareness fund,
+ discussed the possibility that Gabe Noonan's column, her name,
+ of an AI three-mile island incident,
+ that as Aschenbreder puts it,
+ would shift the Overton window for the current US administration
+ and catalyze an enormous reaction.
+ Perhaps the most urgent voice Noonan referenced,
+ came from Microsoft's Brad Smith,
+ who has been on an absolute mediator of frenzied warnings.
+ Indeed, there have been so many places that Brad Smith has expressed this message,
+ that one has to think that it's official Microsoft policy,
+ that it is an intentional and official Microsoft communication strategy.
+ Smith has specifically been predicting
+ very short-term and significant cyber attacks targeting critical infrastructure,
+ up to an including water and food supplies or the US electric grid.
+ Smith told Fortune magazine,
+ we're living on borrowed time, just slow walking into a potential accident or catastrophe.
+ He expressed those points of view again,
+ in a conversation with Anderson Cooper,
+ and Noonan picked up on the fact that Smith seemed to be blaming
+ the competitive market dynamic for a lot of the risk.
+ She quoted him as saying,
+ the research labs, even the most safety-minded,
+ keep rushing forward, believing that slowing down will only
+ cede ground to competitors who keep racing ahead.
+ And indeed, this tone has been picked up by the leaders at the G20,
+ where warnings of impending doom were thick on the ground as the meetings began.
+ UK Prime Minister Andy Burnham told reporters on Monday,
+ it is clear we are potentially months,
+ possibly weeks away from quite a dangerous incident.
+ That's the fear that people have, and therefore we do need to act.
+ Now, if one were so inclined,
+ they could find a lot of problems with that statement.
+ The idea that such a dangerous incident is clearly predictable,
+ and such consensus as to not have to be argued
+ is, I think, perhaps worth questioning,
+ as too is the idea that the job of governments to act
+ is based on people having fears, rather than on their calculus,
+ availing themselves of the full might of their intelligence agencies
+ and other resources that an incident is actually coming.
+ Still holding all that aside,
+ Burnham's point of view here is particularly notable
+ as the UK holds the G20 presidency over the coming year,
+ allowing them to set the agenda for the group.
+ Ahead of the meeting, Burnham had signaled that AI was at the top of his checklist,
+ but previously it had been to use the presidency
+ to foster an AI accord between the US and China.
+ Since late last month, however, when the UK Centre for AI Security Institute
+ sent an open letter warning of the risks of recursive self-improvement,
+ that, plus the rise of cyber attacks that have impacted UK government services,
+ seem to have changed the nature of Burnham's concern in recent weeks.
+ Also on Monday, Finnish President Alexander Staab
+ had a similar warning for G20 leaders.
+ He said,
+ I predict that within the next six months,
+ we will get an AI catastrophe in one form or another.
+ We just don't know what it's going to be like.
+ It could be linked to cyber. It will certainly be rogue AI agents.
+ It could be about rampant frontier models.
+ German Chancellor Friedrich Merz echoed the warnings,
+ commenting that the world should quote,
+ not underestimate the risks of artificial intelligence.
+ If we don't regulate this properly,
+ the situation could completely spiral out of control,
+ and then we'll have achieved the opposite of innovation and progress.
+ Basically, while the mechanism is not exactly clear,
+ the G20 leaders are acting as though it is completely fade-accomplete
+ that 2027 will bring about an AI cataclysm.
+ And this, of course, is not just a conversation happening in the halls of government.
+ Increasingly, on all ends of the political spectrum,
+ this is becoming a key topic.
+ Representing one very far end of that spectrum,
+ you have far-right conspiracy theorist Alex Jones
+ using Brad Smith's comments
+ to argue that there is an AI false flag incident coming
+ that will be used to usher in a globalistic tatership.
+ Unfortunately, those comments came right as many were noticing a post
+ on the Less Wrong Forum,
+ which hosts effective altruism and rationalist-aligned content
+ where a user posted an essay titled
+ All I Want for Christmas is a Mass Casualty AI Incident.
+ The initial post was effectively
+ a wish for an incident that was sufficiently damaging to human lives
+ that it would shock people into action against AI.
+ Wrote the author Philip Harker,
+ I don't think there need to be hundreds of deaths or whatever,
+ some injuries, perhaps some deaths,
+ the sort of thing that would be in the news cycle for at least a few days.
+ Later, he adds,
+ I think a mass casualty event would seriously change the tide of the present conversation.
+ Being very blunt about it,
+ the author's paragraph reads,
+ I cannot avoid the moral elephant in the room.
+ This post basically proposes to trade lives.
+ But if you seriously believe that large numbers of humans,
+ maybe all humans, could die from a result of the
+ AI revolution not going well,
+ this is a calculus worth considering.
+ Technology journalist Taylor Lorenz,
+ who has emerged as a centrist voice for AI realism,
+ shared the post and added,
+ we should be concerned about doomer terrorism.
+ Now to who believed this particular story,
+ the post was discussed but the ideas
+ were not necessarily popular on Less Wrong.
+ In fact, it had significantly negative karma.
+ On top of that, a few days after initially posting it,
+ Harker did retract it.
+ He wrote,
+ On closer scrutiny, I do not actually believe the things
+ that I said in this post.
+ In my desire for the information that would lie on the other end
+ of a 4 plus casualty AI incident,
+ I confused a want for the information
+ with a want for the requisite violence.
+ I therefore was effectively calling for someone to do something terrible,
+ which I hadn't thought through.
+ Deliberately causing such a costly warning shot
+ or being negligent in preventing one would be a bad thing.
+ I apologize.
+ I'm leaving this post up for posterity, he concluded,
+ but I do not stand by its contents.
+ I share the post here, not to make the argument
+ that many or even most in the AI safety community
+ feel the same way, but simply to point out
+ that this is one extreme in the conversation
+ and one that is not without its adherence.
+ Meanwhile, as for the actual AI policy proposals
+ coming from the G20,
+ Canadian Prime Minister Mark Carney is urging
+ the formation of a global AI governance organization.
+ Prior to being elected Prime Minister,
+ Carney spent two decades as a leading central banker,
+ first as the Governor of the Bank of Canada,
+ then as the Governor of the Bank of England.
+ During the early 2010s, he also served as
+ the Chair of the Financial Stability Board,
+ which was tasked with guiding post-crisis banking reform
+ and writing the rules on systemic risk.
+ Carney's proposal is heavily modeled after this approach,
+ even going so far as to call the new organization
+ the Technology Stability Board.
+ The primary remit of the organization
+ would be to establish a unified global playbook
+ for combating AI risk,
+ which at the moment looks like widespread cyber attacks,
+ but the framework is designed
+ so that the nature of the crisis to address
+ could be changed if and as needed.
+ The Board could also be tasked with reviewing
+ new AI models before release
+ and coordinating a Pacing the Frontier initiative.
+ At the same time as Carney was making this proposal,
+ Canada was also dropping an awareness bulletin
+ about preparing for a digital disruption,
+ basically advocating that Canadians get ready
+ for digital disruptions that will quote
+ probably become more frequent, more widespread,
+ and more difficult to manage,
+ as emerging technologies such as artificial intelligence
+ accelerate the threat.
+ One of the issues with the proposal
+ is that we are neither close to a bilateral accord
+ between the US and China,
+ nor close to seeing a willingness to hand over
+ AI governance to a global body by either of those countries.
+ At the end of the G20 summit,
+ after dining with Chinese President Xi Jinping,
+ President Trump said,
+ if they're going to do guardrails,
+ we're going to do guardrails,
+ but if they're not going to do guardrails, we can't.
+ Trump is to the surprise of exactly no one
+ not keen to hand over power to a global body.
+ Earlier in the day in a direct response
+ to the United States totally rejects any attempt
+ to construct a globalist regime
+ or restrict or over-regulate superintelligence.
+ He said that the US and China as the leaders in the space
+ will decide the future of superintelligence
+ between themselves.
+ I do think it's worth noting that while the tone and tenor
+ of that statement may be distinctly Trumpian,
+ US leadership, be it Republican or Democrat,
+ has never been particularly keen to hand over power
+ to global bodies.
+ Absent global AI governance from governments,
+ another idea currently in the ether
+ is merging frontier AI training efforts,
+ perhaps even as a single company.
+ Anthropics CEO Dario Amade mentioned this idea
+ during his recent interview with Time Magazine,
+ commenting,
+ you could merge all the companies into one company.
+ I don't know if that would be great from a market or consumer perspective,
+ but it's definitely one approach you should consider.
+ Dario presented this as just spitballing
+ and not necessarily a great idea,
+ but argued that as AI capabilities accelerate,
+ we're going to need to, quote,
+ consider somewhat crazy and somewhat out-of-the-box ideas.
+ Certainly the idea
+ of designating frontier AI development
+ and cinematography research as national security issues
+ that require security clearance
+ is something that seems to have a live discussion
+ in the halls of power.
+ Axios even reported on this plan late last week,
+ writing,
+ US national security officials and top AI companies
+ are privately discussing a modified version of nationalizing AI,
+ potentially classifying frontier research
+ or requiring tighter federal oversight or security.
+ Axios noted that many top researchers
+ couldn't actually clear the background checks
+ required for a security clearance.
+ Not only were many born outside of the US,
+ including in China,
+ but Axios also mentioned, quote,
+ frequent practices in the research community
+ would complicate any effort to obtain security clearances,
+ listing specifically foreign travel,
+ drug use, and polyamory,
+ which they define as having multiple simultaneous lovers
+ as being common in that community.
+ I'm sure as we begin this conversation in earnest
+ that the global masses will love the image
+ of eight-figure network AI researchers
+ having drug-fueled orgies on private planes
+ as they bop around the world.
+ For some, however,
+ this is bringing up the point that the biggest risk
+ from AI may not be loss of control
+ incidents but about power concentration.
+ Climate and clean energy investor
+ Ramez Naam writes,
+ I think today I understand the emotional response
+ of people with a high P doom,
+ which presenters note refers to probability
+ of doom or the numerical probability
+ that someone ascribes of AI causing human destruction.
+ Ramez continues,
+ In my worldview, the greatest risk is not
+ runaway AI.
+ It's concentration of power over AI.
+ Over the last few days of chatter and proposed bills
+ have increased my P. Orwell quite a bit.
+ By P. Orwell, Ramez means
+ the probability that risks from AI
+ are used to justifying increasingly authoritarian policies.
+ He continues,
+ The ideas of merging all AI labs into one
+ of requiring that you prove your identity
+ to use AI and have steps to effectively ban
+ open source AI are all quite dystopian.
+ They're akin to banning the printing press,
+ eliminating all anonymity online
+ or creating a government registry
+ of every book you've bought.
+ The AI policies that make the world safer
+ without amplifying or enabling authoritarianism
+ let's require more transparency from the labs,
+ encourage collaboration on safety
+ and alignment topics,
+ and invest full throttle in making the world more resilient
+ to both cyber and bio attacks.
+ There's so much we can do that makes us safer
+ while protecting liberty and avoiding the concentration of power.
+ Unfortunately, the AI policies
+ grabbing the headlines and being circulated in DC
+ are largely not that.
+ Venice AI founder Eric Voorhees summed up the issue,
+ has a tyranny ever been imposed
+ in any fashion but safety.
+ Now for lawyer and AI commentator Prins,
+ part of the reason that this concentration
+ risk is so high
+ is that it's the one risk that not many people are talking about.
+ He writes,
+ Importantly, this concern about
+ concentration of power is not one that belongs
+ to any single political affiliation.
+ Progressive commentator Trey Walsh wrote,
+ Now on the reverse side,
+ some have pointed out
+ that maybe libertarians who are concerned about these
+ concentration of power issues
+ should also think differently about how to achieve those ends.
+ Chevalon X writes,
+ As you might imagine the debate about that one was particularly fierce in the comments,
+ but I think it's important as we enter this next phase of the AI
+ policy debate that we don't assume that people's policy positions
+ are simply calcified partisan throughlines.
+ As Trey points out,
+ policies that entrench the power in a very small
+ handful of mega corporations
+ isn't a particularly progressive policy.
+ And as Cheval points out,
+ in the absence of rules that restrict the power
+ of those organizations,
+ they inevitably acquire the power
+ of those organizations.
+ And as Cheval points out,
+ they inevitably acquire more power
+ than the more libertarian minded would be comfortable with.
+ If you're leading AI inside an enterprise,
+ you already know that the gap right now
+ isn't capability but execution.
+ That's why KPMG's You Can with AI
+ is back with a new season featuring conversations
+ with leaders like Serojit Chatterjee of Emma,
+ Mehbib of Rider, McKesson CIO Ellery Fisher,
+ and others focused on practical execution.
+ What's working, what's not,
+ and what it actually takes to move from pilots
+ to real scaled impact
+ across strategy, data readiness,
+ governance, workforce, and value.
+ And of course, it's co-hosted by me, Nathaniel Wittemar.
+ Go listen and subscribe
+ at www.kpmg.us
+ slash ai podcasts
+ That's www.kpmg.us
+ slash ai podcasts.
+ Most employees are still using AI to summarize meeting notes.
+ If you're the one responsible for AI adoption at your company,
+ you need Section.
+ Section is a platform that helps you manage
+ AI transformation across your entire organization.
+ It coaches employees on real use cases,
+ tracks who's using AI for business impact,
+ and shows you exactly where AI is
+ and isn't creating value.
+ The result, you go from rolling out tools
+ to driving measurable AI value.
+ Your employees move from meeting summaries
+ to solving actual business problems,
+ and improve the ROI.
+ Stop guessing if your AI investment is working.
+ Check out Section at sectionai.com
+ that's s-e-c-t-i-o-n-a-i.com
+ Believe it or not,
+ recording this show is only the first step.
+ After that, it has to get edited.
+ Then the transcript has to turn into a summary.
+ The summary has to turn into shareable cards.
+ Those shareable cards have to turn into social posts.
+ And then all that needs to become video clips on top of it.
+ And this is exactly the type of project
+ that tends to run into a very messy
+ process of picking different tools for each steps
+ and having to be the person that moves things between them.
+ Sure, every tool did its job,
+ but it didn't know how to connect.
+ Base 44 takes a different approach.
+ Instead of picking a tool for each step of a workflow
+ and then painfully stitching them together afterwards,
+ you describe the whole thing in your own words,
+ and it builds one piece of working software
+ that does all of it.
+ The systems that you can design and build with base 44
+ from the database to the login
+ to the backend and hosting
+ actually allow you to move important workflows there
+ from the login end to end.
+ So if you have something working
+ and you're holding it together with a pile of separate tools,
+ go build the system it deserves.
+ Go to base44.com slash brief
+ for 30% off the builder plan for your first year.
+ That's base44.com slash brief
+ for 30% off your first year.
+ Thanks to Base 44 for sponsoring this episode.
+ Here's why most legacy modernization projects fail.
+ The AI doing the work
+ can't understand code bases at scale.
+ It sees a small slice of context,
+ examine syntax,
+ this is years of decisions distributed
+ across the global application ecosystem.
+ Blitzy solves this the way it solves everything.
+ Grounded in your code before any migration begins,
+ Blitzy's agents reverse engineer
+ the entire legacy system into a persistent
+ knowledge graph. Every dependency,
+ every constraint, every piece of tribal knowledge
+ that used to live in one engineer's head.
+ From that understanding, Blitzy autonomously executes
+ language migrations, framework upgrades,
+ and monolith to microservices transformations
+ all validated end to end.
+ One Blitzy customer modernized a $10 million
+ monolithic insurance stack in 16 weeks
+ against a 137 week baseline
+ with coding agents. That's 9x compression.
+ Retire technical debt
+ while accelerating your roadmap.
+ See how at Blitzy.com.
+ That's blitzy.com
+ What seems likely
+ is that one of the first manifestations
+ of this conversation
+ is going to come down to open models.
+ Answer AI's Rachel Thomas wrote,
+ My biggest fear about AI
+ is the extreme power and control
+ massed by a handful of billionaires.
+ Open source AI is crucial to counterbalance
+ this concentration of power.
+ Former AI's R. David Sacks is beating a similar drum,
+ writing, Open source is software
+ freedom. You can run your own models on your own
+ hardware free of the whims and control of a big tech
+ company. Open models are the antidote
+ to the biggest risk of superintelligence,
+ which is concentration of power.
+ And yet clearly for some in government, open weight
+ models with near frontier capabilities
+ are the bane of any potential policy
+ designed to slow down closed models.
+ If open weight models with frontier capabilities
+ remain freely available,
+ what's the point in controlling the frontier of the labs?
+ And while for some time there's been discussions
+ about what an open model ban might look like,
+ last week we started to get a picture
+ of those types of policies when representatives
+ Josh Gottheimer and John Moulinar proposed the Trace Act.
+ The law would require
+ banking style identification rules,
+ aka a type of KYC
+ to be placed around the distribution of open weight models.
+ Developers would need to identify themselves
+ to upload open weight models and
+ downloading weights would require users to register
+ with distributors. Gottheimer presented this
+ as the solution to the ongoing cyber threat,
+ stating,
+ Chinese state backed hackers are already using free
+ open source AI tools to automate attacks on
+ American targets, threatening our sensitive government
+ systems in critical infrastructure.
+ Right now anyone can download these tools without leaving
+ a trace. And when one shows up in an
+ attack, investigators are left in the dark.
+ If you're uploading or downloading powerful AI
+ or hacking tools built by China and other foreign
+ adversaries, that platform should know who you
+ are so that bad actors and cyber criminals can be held accountable.
+ Now some are making the claim that identification
+ is a reasonable safeguard to put in place.
+ But others are wondering whether any meaningful amount
+ of these cyber attacks are being launched from US soil.
+ Indeed, in that statement we just heard from
+ Gottheimer, the whole point is about
+ Chinese state backed hackers. You might see the
+ problem here. Are Chinese state backed
+ hackers going to engage with
+ US based systems that are subject
+ to these US based controls? Of course not.
+ And if so, does this amount to just another
+ ineffective security measure that allows the
+ government to be seen to be doing something
+ while actually just putting barriers up to
+ people who aren't at risk in the first place?
+ Unsurprisingly large swaths of the tech
+ community are up in arms over this bill.
+ The Open Intelligence Foundation is currently circulating
+ a petition with thousands of signatures, including
+ from Andrew Ng, Yan Likun and
+ Hugging Face founder Clem DeLang.
+ For some it's a free speech issue. Fireworks
+ head of engineering, Dwarak Rajagopal
+ commented, I signed the open letter because
+ the Trace Act turns I want to understand this
+ and you prove who you are first. You don't
+ need permission to borrow a library book or open
+ a research paper. You shouldn't need it to
+ download open model weights either. That gap
+ is exactly why this bill is a free speech problem
+ not just an AI one.
+ I think one way to look at what's happening
+ is that over the last six months or so
+ based on the political discourse around the
+ midterms and data centers, based around
+ AI safety happenings like the Hugging Face
+ incident and based around the consciousness of
+ AI in society driven by market forces
+ like Anthropics IPO, more people than ever
+ are part of the AI policy conversation.
+ And as that broad swath of democratic society
+ is coming into the discourse
+ people are naturally lining up to advocate
+ for their ideas for what should happen next.
+ Like I said before, one of the things that I think makes this
+ conversation a bit different is that there aren't
+ clear partisan lines that dictate how
+ people are supposed to feel. So much more
+ than many issues, a lot of folks are trying
+ to simply figure out what makes sense to them
+ based on their own personal views of the world.
+ Viewed that way, what we're
+ experiencing is a critical element of the democratic
+ process where ideas
+ even some we might find scary
+ or weird are advocated for in public
+ attempting to win political momentum
+ that can turn into actual policy.
+ A couple of those ideas that have been proposed this week
+ come from the Open AI sphere. Although
+ the first from Dean Ball, Open AI's head of strategic
+ futures, is very explicitly
+ his own view and not a policy proposal from the company.
+ In fact, it's not even really
+ a policy proposal but a question.
+ Can insurance just deal with the issues of
+ frontier AI governance? In a blog post
+ published on OpenAI.com, Ball begins by walking
+ through some of the governance mechanisms that are
+ already being put in place. Things like
+ external evaluators producing safety reports
+ and government oversight of major risk events.
+ But he also identified a missing incentive mechanism.
+ If a safety report flags
+ some element of AI risk and a lab proceeds
+ anyway, then the framework is exposed
+ as toothless. On the other hand,
+ approving a model either tacitly or explicitly
+ carries a large reputational risk
+ if things go badly. What we need,
+ writes Ball, is a mechanism that enables
+ us to strike a middle ground between these two extremes.
+ Happily, such a mechanism already
+ exists. And better yet,
+ it is one of the most battle-tested institutions in
+ American capitalism. Insurance.
+ He continues,
+ insurance incentivizes market participants to strike
+ an appropriate balance between safety and innovation.
+ Rather than relying purely on subjective judgments
+ about the level of risk posed by a frontier
+ system, insurance brings people with money on the
+ line to the table. Their job is to
+ price that risk rather than simply write about it.
+ Insurers have a real incentive to see development
+ and deployment go forward. After all, successful
+ underwriting is how insurers make their living.
+ Basically, if insurers have real skin in the game,
+ they would be incentivized to develop effective
+ ways to evaluate risk, and the labs would also
+ be incentivized to participate in that process,
+ providing access to internal metrics and testing
+ that might be less available to a government regulator
+ or independent evaluator.
+ Now, some saw this as a fairly common-sense proposal.
+ Rajiv Dutney, who founded an AI
+ underwriting company, wrote,
+ To reduce risks, insurers typically
+ enforce minimum safety standards.
+ Insurers are incentivized to set standards
+ that actually move the needle. If they enforce too hard,
+ they lose customers. If they enforce too leniently,
+ their losses go up. If customers don't want
+ to meet the standards, that might serve as a signal
+ that they are not willing to invest in security.
+ And if an insurer decides not to offer insurance
+ after having inspected the risk, and thereby
+ foregoing premiums, that could be a credible
+ signal to government that the lab is acting recklessly.
+ Roon Fist, his co-founder, added,
+ The single fastest way to govern
+ RSI is to set up a mutual insurer
+ owned by the frontier labs. This doesn't
+ require any legislation. If the lab
+ started today, they could have real safety
+ standards in Q1 backed by billions of dollars
+ of coverage. The business of insurance
+ is antitrust exempt. The government could
+ then build on top of this technical foundation.
+ Which is not to say that people didn't have qualms
+ with the proposal. Some pointed out
+ the ball of suggestion of $10 million policy limits
+ would be woefully insufficient to cover catastrophic
+ risk. And others pointed out a more fundamental
+ issue, arguing that liability
+ is not a great mechanism to restrain technological
+ developments like RSI. And that functionally
+ this would be just shifting the calculation of
+ P-Doom from the AI safety community
+ to a group of insurance actuaries.
+ That said, Dean has raised a bunch of useful
+ thoughts that I think are worth pondering. First
+ and foremost, the idea that actually pricing the risk
+ and charging a cost for that externality
+ could be either a better mechanism or at least
+ a complementary mechanism for aligning incentives
+ alongside or instead of a regulatory
+ mechanism alone. The second
+ proposal is an actual policy put forward
+ by OpenAI's Global Affairs Division.
+ In a blog post published on Tuesday they wrote
+ We believe the United States would benefit from a
+ new federal agency with a dual mandate.
+ Protecting people from the serious harms AI
+ could cause and ensuring that people everywhere
+ can benefit from the technology. This new
+ agency would focus on frontier AI systems
+ and ensure development does not outpace the ability
+ to keep them safe and under human control.
+ Specifically, the agency would establish limits
+ for AI development and enforce safety
+ checkpoints before deployment. The agency would
+ have the authority to inspect AI development
+ and the ability to require labs to rectify
+ identified risks. OpenAI is proposing
+ a dual track structure with the US
+ serving as the leader of a global framework.
+ They added, We believe that a new federal
+ agency should work alongside a companion
+ international body bringing countries together
+ around common safety standards. The goal
+ should be to ensure that no company or country
+ feels compelled to sacrifice human control
+ in the race to build more powerful AI
+ and that people around the world can participate
+ in the benefits of the technology.
+ Some coverage did note that the blog was a
+ short on details but the core proposal is clear.
+ OpenAI is formally suggesting
+ a USAI regulator akin to the FDA
+ for AI. In a
+ somewhat related blog post, OpenAI's
+ head of alignment fleshed out how they are thinking
+ about AI acceleration through the lens of human
+ understanding. It contained a number of interesting
+ ideas, particularly around the concept
+ of pacing AI development alongside human
+ comprehension of the technology, which is
+ of course not a static point. The newsworthy
+ part of the blog was that OpenAI will not be
+ pursuing full recursive self-improvement which takes
+ humans out of the loop. They wrote,
+ Our goal is to preserve researchers' ability
+ to follow the research and make deliberate informed
+ decisions about advances in capability even
+ when doing so slows progress. Axios reported that
+ Sam Altman and Greg Brockman will be in Washington
+ this week to formally pitch the idea
+ of this new regulatory body.
+ Chris Lahane, OpenAI's chief global affairs
+ officer told Axios, AI should advance
+ only as fast as people can control it.
+ We believe the United States would benefit from
+ a new federal agency with a dual mandate
+ protecting people from serious harms AI could
+ cause and ensuring that people everywhere can
+ benefit from it. The US can lead the way here
+ bringing countries together around common
+ safety standards.
+ As we begin to sum this up, I think we're
+ in a moment where a much bigger cross-section
+ of society is now engaging
+ in the AI discourse. And although there are
+ some partisan guidelines around how you're
+ supposed to feel about this based on your political affiliation
+ more or less I think people are trying to
+ understand it through the lens of first principles
+ even if they wouldn't call it that. I don't
+ think that this is a particularly easy process.
+ For one thing, the frantic tenor
+ of the conversation and the near certain
+ prognostications of horrifying incidents
+ to come don't necessarily accommodate
+ nuanced, dispassionate discourse.
+ There is also the issue that I dealt with
+ on the very first episode of How We Got Here
+ How Tech Lost America
+ that people are coming to this discussion
+ with very negative feelings about the people
+ and companies at the center of it.
+ And maybe most of all for a large number
+ of people this is not a conversation
+ where they're weighing clear benefits on one
+ hand versus clear risks on the other.
+ Instead, it is weighing
+ highly theoretical benefits
+ i.e. some vague and hand-waving notions of diseases
+ being cured against highly theoretical
+ risks, which while highly theoretical
+ seem pretty darn terrifying
+ if they actually came to pass.
+ Part of the reason that people are starting to get louder
+ about the concentration of power risk
+ is that it is so often dismissed and not
+ even considered by those advocating for greater regulations.
+ Newton's column is a great example
+ of this. If the warnings are wrong
+ she writes, the warners will have made everyone
+ needlessly nervous. So what?
+ If they're right they will have saved the world.
+ I don't believe that making everyone needlessly nervous
+ is the biggest negative consequence of the wrong
+ AI safety policy. And yet
+ with some big portion of the population
+ just would genuinely rather this thing
+ didn't exist at all it makes almost any risk
+ untenable because they're not even sold on the
+ benefits in the first place. But in spite
+ of these challenges this is the
+ conversation we are having now and will be
+ one of if not THE defining political and
+ societal conversation in the next year.
+ Whatever else it is,
+ 2027 will be the critical year
+ shaping control of AI from here on out.
+ So I would say if you have
+ strong feelings about that one way or another
+ now is very much the time to pay attention and get engaged.
+ This is of course something we will pay
+ close attention to here at the AI Daily Brief
+ but for now that's going to do it for this episode.
+ Appreciate you listening or watching
+ as always and until next time
+ peace.
+ you
