@@ -1,0 +1,578 @@
+ All of this powerful AI capability, but what are people actually doing with it?
+ And even more than that, where are they running into trouble and how are they solving it?
+ Today, we are looking at 12 case studies from the AIDB community.
+ It's the case studies of Christmas.
+ The AI Daily Brief is a daily podcast and video about the most important news and discussions in AI.
+ Alright friends, quick announcements before we dive in. First of all, thank you to today's sponsors,
+ KPMG, Robots and Pencils, Emma and Blitzy. To get an ad-free version of the show,
+ go to patreon.com.ai-dailybrief or you can subscribe on Apple Podcasts.
+ And if you want to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ One of the things that has struck me for some time as a real challenge for all of us who are
+ trying to understand how to get the most out of AI, especially on an organizational level,
+ is how much we're all speedrunning the same mistakes in parallel without really being able
+ to learn from each other's experience. This is a little bit better if you're an individual.
+ Go hang out in certain corners of AI social media for a while and you will find people who
+ are sharing their workflows, sharing their best practices, sharing the things that they're
+ learning as they try new models. But nothing really comparable exists on an organizational level.
+ And on top of that, because organizational use cases so often include proprietary data,
+ or just generally protected information, there are even more barriers to actually learning
+ from other people's mistakes, meaning ultimately that we all have to make the
+ same mistakes over and over again, which is, if you think about it, just wildly inefficient.
+ Now the case studies that get published tend not to be all that much help.
+ By the time a case study has been approved by Legal and PR, it's probably so far in the rear
+ view that the models and methods and techniques that were used in the context of that AI case study
+ might genuinely not even be relevant anymore. The lucky thing is that in all of you guys,
+ we have a community of practitioners here, people who are at the forefront of the
+ all-important art of bumbling around figuring things out, making mistakes,
+ until we stumble upon some things that really help. And so I present the 12 case studies
+ of Christmas. All of these come directly from members of the community and tell some
+ story or provide some inspiration, which I hope ends up being useful.
+ Now a couple things of note. First of all, a lot more than 12 of you submitted case studies,
+ and I'm sorry that I didn't have more of a chance to include everyone's.
+ It has been awesome seeing all of the things you guys are working on,
+ and I'm considering whether there are ways to make this sort of content more generally available.
+ Second, there is obviously a huge variety of types of organizations and size of
+ organizations and industries, and so it is very possible in fact likely that many if not most
+ of these case studies won't necessarily seem directly applicable to you. What I'm hoping
+ is that there are lessons underneath in some of the patterns that get revealed
+ and the ways that people work through challenges that are useful even if in a very different
+ context. So let's dive in. First we're going to talk through the 12 case studies,
+ and then we'll get into some of the patterns that cut across. Now the first comes
+ from the Ellsworth Community School, a rural K through 12 public school in northern Michigan.
+ In this story, the superintendent of the school district, who is tech savvy but not a coder,
+ built the district student behavior app. It started with a list of what was wrong with
+ the commercially available products and what a better system should do. Along the way,
+ the superintendent learned GitHub, SuperBase, Resend, as well as staging and production
+ environments, basically all the stuff that you're forced to learn when you're deploying
+ your first app. And importantly, it actually worked. Teachers use it to log
+ classroom behavior incidents and send office referrals, and the student support team sees
+ the data. The app, which they called Lancer Behavioral Support, after being tested with
+ real teachers, was rolled out at the beginning of the school year, replacing a commercial product
+ the district had used for the previous five years. In the first month, 100% of secondary
+ teachers used it, compared to roughly 50% on the old system. Teachers logged about 100
+ classroom incidents and 15 office referrals, which then the student support team could
+ use to plan interventions. Completely dissimilar to any sort of commercial
+ product they could have had, they were able to ship a version two based on teacher
+ feedback within just a few weeks. Not only was there no development team involved,
+ the app actually runs on the free tiers of all those services that I had just
+ mentioned, which is not to say that there were no challenges. As is so often the case
+ in the land of custom built software, the issue is less the code and more the
+ systems that it has to interact with. Specifically, the district IT department
+ had some hurdles for it to climb. There were permissions, email delivery,
+ access issues, all of which had to be overcome to go from a prototype to in
+ production. Said the superintendent, AI has dramatically lowered the technical
+ barriers to creating software, but the institutional and organizational barriers
+ still exist. And some of the pieces of their advice that I think are
+ applicable beyond this one sort of setting, is to begin with the problem,
+ not the desire to build some app, to involve the users who will actually
+ ultimately use that product early on, and to bring in the people who might
+ have issues with it, in this case IT, right from the beginning.
+ Make them co-stakeholders rather than people who are racing to catch up
+ and worried about consequences later. Our next case study comes from a cybersecurity
+ company on the large end with somewhere between a thousand and five thousand
+ staff. The builder was a principal infrastructure engineer at the company
+ and the problem that they were dealing with was visibility.
+ What runs where across several AWS organizations,
+ what it affects and what it costs. Over the summer and fall, the engineer built
+ more than 50 different tools, with Kiro and Claude Code,
+ mostly using Sonnet and Opus models. The tools answer business questions about the
+ environment, find issues, and spot good and bad patterns.
+ The tools found unused resources worth more than a hundred thousand dollars a
+ year in AWS spend, which were then removed. Time to patch went down,
+ tag compliance went up, and end of support deadlines no longer turn into
+ last minute rushes. Before each of those would have been a
+ giro ticket waiting a quarter or more for a team to pick up.
+ The big issues were two-part, arguing over whether the problems were worth the time
+ and picking which tools and platform to use. What changed it was once
+ stakeholders, in this case VPs, started bringing questions and getting
+ answers in minutes or hours. The engineer's advice in this case,
+ perhaps a little bit different than what we just heard before,
+ was to just try it, to talk about a problem and start building,
+ and to recognize that simple tools and simple fixes can stack up into bigger
+ ones. Ultimately this was an example of someone
+ taking initiative to solve problems that extended beyond their part of the
+ business to other areas as well. Our next case study is that of SMART,
+ a transit agency's terminal dispatch office. A terminal dispatch manager at
+ SMART, a transit agency, built a cloud skill that manages the run pick,
+ where bus drivers choose their work for the next shift window,
+ automatically loading the result into the scheduling system.
+ Each pick runs on opus 55, but afterwards fable 52 reviews the skill
+ and improves it for the next one. Claude also checks that the right codes
+ are on the driver's daily and weekly payroll. The dispatch manager said
+ that AI has taken half the work off their plate and made it much more
+ accurate. Which is not to say that there were no
+ challenges, after the login got locked by an errant crock bot, reports
+ had to be done by hand until it got reset. The dispatch manager's advice
+ was don't think you need some advanced AI integration to begin using AI,
+ find a use case and build from there. The thing that I wanted to
+ highlight from this one was the idea of using different models for
+ different purposes. Each pick runs on opus 55, but then
+ there's a review layer that comes from the more powerful and more
+ expensive fable 52 that updates the skill and improves it for the next
+ run that can be picked up by opus 55 again. But there are a ton of gains and
+ benefits to be had right now, simply from knowing how to stack and
+ put different models next to each other for different purposes.
+ One theme for each of the three case studies that you just heard about
+ was the idea that in this new world, regardless of technical skills,
+ the person who does the job can build the tool. Our next theme
+ is a small company doing big company work. And we're starting with sacred
+ dwelling builders, a renovation company in Catskill, New York.
+ 73-year-old Carl Thompson owns the residential renovation company
+ with a crew of four or five carpenters and several jobs running at once.
+ Thompson uses Claude as his chief of staff. It's connected to email and
+ calendar, QuickBooks, the Resio project tool, crew time entries,
+ and a Claude recorder that is worn on site. QuickBooks and Resio have their own AI
+ agents that Claude can interact with, and Thompson talks to Claude by voice from
+ the office, the truck, or the job site. To give an example of a single morning,
+ in about an hour, it built the weekly payroll from approved hours
+ and caught two overlapping time entries. It turned a recorded site walk into a
+ priced estimate, and given the roof coating Thompson wanted, it checked
+ the maker's site, saw the price was for a different version and repriced it.
+ Finally, it reviewed a recording of a hard conversation with a carpenter,
+ listed the follow-ups owed, and drafted emails to a plumber and a software rep,
+ which Thompson then edited and sent. Thompson said that overall,
+ they're now saving 20 to 40 hours a week on scoping timelines and estimates.
+ The goal, says Thompson, is to run the company on about two hours a day within a
+ couple of years, so the crew can carry on the work, and in Thompson's words,
+ my wife and I can travel. What I like about this one, said Carl,
+ the AI doesn't replace anyone. It carries the details I used to carry in my head.
+ Next up, a case study from BushChuk Labs about software for a family-owned
+ acrylic fabrication business. BushChuk Labs builds the software for a
+ small family-owned acrylic fabrication business and its online brands,
+ and it does so without a software team. With Claude Code and Codex as a second
+ coder and reviewer, they built one platform for five storefronts and an operations desk.
+ The desk reads every brand's inbox, drafts replies for a person to approve,
+ tracks each project, and matches payments in zero.
+ Agents run weekly ad audits and daily security scans, and the owner checks one light that turns
+ red only when a person is needed. Even now, as they spend more on AI than they ever have,
+ it still only represents about a third of what the business paid for the software it dropped.
+ Sales starts from a drafted reply, the office no longer types orders into separate systems,
+ and production gets orders and drawings in a single place.
+ One early challenge they found was when 31 jobs were marked reviewed and ready to merge
+ when the review had run on an empty change and passed by default.
+ Nothing bad shipped, but now a review only counts on real,
+ committed work and an empty review fails. This I think is a great reminder
+ that when you switch from existing software to more bespoke, custom-built software,
+ there are a lot of these edge cases and scenarios that you don't even consider
+ that you unfortunately will likely only find out about when the mistake happens.
+ They also found 32 AI-drafted customer pages that had to be redone,
+ unsurprisingly discovering that AI is still fairly bad at writing,
+ now only the strongest model writes customer copy and a person has to approve it.
+ They also found that running a dozen agents from a cloud-synced folder slowed the machine to a crawl
+ until they moved the work out. Based on some of those experiences,
+ their advice was to build the checking before doing the building.
+ Next up, a case study from Famous Aspect, a one-person game studio.
+ A game maker with 24 years in the industry is building Scrabble.
+ It's a daily word puzzle that mixes Wordle with Scrabble.
+ The goal was a polished game, easy for older relatives to play,
+ built and released without having to write code or draw the designs.
+ A lot of the work went up front before AI ever got its hands on it.
+ There was a spec of more than 120 pages, configuration data,
+ storyboards in every asset, with Figma for the layouts.
+ But with that in hand, Codex built the whole game as a React app
+ in about 15 minutes on a $20 plan with no custom skills or extra tools.
+ A private build recently went out around Thanksgiving dinner.
+ Older relatives, teens, and adults were all tasked with playing it with no guidance.
+ That gave the builder the information they needed,
+ about which layouts and art assets needed to change,
+ which ultimately meant rewriting nearly the whole spec and redoing the whole storyboard,
+ and the goal was soon to release the game.
+ Said the game maker, it's a mental game, not a capabilities game,
+ and suggested that at this point, vision and the skill of describing it in detail
+ is more of the bottleneck. Also for those concerned about token spend,
+ the right sort of prep work can solve that in advance.
+ A new study from KPMG in the University of Texas at Austin
+ found that when people work with AI, similar skills don't guarantee similar outcomes.
+ Researchers studied more than 500 early career professionals
+ and found that the best performers consistently amplified the value of AI
+ by guiding, evaluating, and refining its outputs.
+ These top performers, called AI amplifiers,
+ weren't defined by what they knew alone, but by how they worked with AI.
+ Learn more about what separates AI amplifiers from everyone else
+ at kpmg.com slash us slash AI amplifiers.
+ Something I keep coming back to on this show is how fast this industry moves.
+ Models change, tooling changes, what's possible changes,
+ sometimes in the course of a week,
+ all of which makes the big consulting deliverable,
+ the grand plan and the huge deck, look built for a world that holds still.
+ Robots and pencils built its delivery model to match the pace of the industry.
+ They're an applied AI consulting partner,
+ and their approach, frontier delivery, starts with the business need,
+ then sends small, senior, forward-deployed teams to meet it.
+ Think of it as getting in the river instead of drawing a map of where the river used to be,
+ and every release makes the next one faster and your team smarter.
+ If your AI roadmap keeps getting longer without getting more real,
+ that's worth a conversation.
+ Head to robotsandpencils.com slash AI Daily Brief and book an AI briefing.
+ One of the great joys of AI is when it takes a thing that used to be another pain
+ and makes it now completely and totally effortless.
+ Think about the last time you needed to ask HR or IT for something simple.
+ Now picture the agony of how long you had to wait for that work to be actually done.
+ Here's the good news.
+ AI in HR and in IT is no longer an experiment.
+ It's already something that's working.
+ Emma is a suite of AI employees for HR and IT.
+ They go beyond answering questions to actually do the work,
+ across the whole hire-to-rehire journey,
+ for recruiting and onboarding to learning and development,
+ all the way through off-boarding.
+ Emma's AI employees are already running at global 2000 companies,
+ like at Wipro, where 240,000 employees get HR requests
+ actioned in seconds instead of what used to take days.
+ It works across 250 plus systems your company already runs on,
+ like Workday, ServiceNow, SAP, and ADP.
+ If I were running any sort of team in these domains,
+ this is exactly the type of AI employee experience
+ that I would be trying to implement.
+ If AI is in your 2027 plan,
+ see how Emma is already working hard for companies just like yours.
+ Try it today at emma.ai slash AI Daily Brief,
+ that's ema.ai slash AI Daily Brief,
+ or send it to whoever runs HR or IT operations at your company.
+ Emma, work done.
+ Every AI coding tool on the market does the same thing first.
+ It starts writing code.
+ Blitzy does the opposite.
+ Before writing a single line,
+ Blitzy spends days reverse engineering your entire code base.
+ Thousands of agents ingest millions of lines,
+ mapping every dependency, every undocumented constraint,
+ every architectural decision made over the last decade.
+ The result is a dynamic knowledge graph
+ that understands your software the way a principal engineer would
+ after 30 years in the building.
+ Other tools guess at context with grep searches and markdown files,
+ Blitzy never guesses.
+ It builds true understanding first,
+ then delivers over 80% of entire software epics autonomously.
+ Validated, end-to-end tested, production grade pull requests.
+ That's why Fortune 500 engineering teams
+ trust Blitzy with the code bases that matter most.
+ See for yourself at blitzy.com, that's blitzy.com.
+ Now, one of my goals with asking you all for your case studies,
+ is that I think that it does not help us
+ when we only get the varnished, published, post-hoc,
+ look at how great everything is sort of view.
+ In fact, I think that the single most important thing
+ that case studies can do for us right now
+ is to help people avoid making the same mistakes
+ that others have already made.
+ The more that we're making our own new mistakes
+ and then sharing those forward as well,
+ the faster we're all going to adapt.
+ An example of a challenge,
+ which I think is very common across a lot of AI work
+ and which needed to be overcome,
+ comes from Sebastian and Morocco,
+ a real estate team that sells between 50 and 100 homes a year.
+ The team's biggest problem was dropped follow-ups,
+ and up until AI, they didn't really have a developer or builder
+ who could build them something to help.
+ With the help of AI coding agents,
+ they built a system on top of their CRM that recorded calls,
+ worked out who was on the call and what was learned,
+ and suggested the next step is a card.
+ The leader would agree or disagree with each card
+ and agreed upon card becomes a task in the CRM.
+ They had a comprehensive set of tools,
+ including things like plod for in-person recording,
+ clod code, codecs for review, and more.
+ Now the pipeline worked,
+ and the operation side found that it saved real time.
+ But, and this is the challenge that I think is extremely common,
+ their early versions were extremely overbuilt.
+ Four or five agents passing work to each other
+ and hundreds of numbered rules,
+ and downstream all sorts of things went wrong.
+ The card started to go to an email the leader stopped reading,
+ leaving zero cards answered in a week,
+ jobs failed quietly while still showing success,
+ and a backup failed silently for weeks.
+ And so the next iteration was designed for concision.
+ They cut it back to a single loop with cards on the phone
+ and an alert for every failure.
+ The team leader said,
+ AI makes it really easy to create a lot of activity
+ that feels like progress
+ without changing anything in the business.
+ And I think the lesson to start really narrowly
+ and build from there
+ is one that is extra important to remember
+ now that AI can barf so much
+ that it makes us feel like we've done a lot
+ when really it's just a bunch of junk that's not helping anything.
+ Next up we have an example from EduCare.
+ EduCare sells continuing education
+ to school mental health professionals.
+ It's run by two co-founders
+ who both have full-time jobs.
+ The goal for this year
+ was to see how much of the business
+ they could build and run with AI and no staff.
+ They used AI for courses,
+ compliance reviews, software,
+ marketing, analytics and operations,
+ and built their own agents
+ and a shared knowledge system.
+ They now have provider approvals,
+ a growing course catalog,
+ custom web tools and automated marketing,
+ but critically,
+ the capabilities grew faster than revenue.
+ AI didn't solve the most quintessential problems
+ like finding customers building a brand
+ or achieving product-market fit.
+ And what's more,
+ they had that same experience of overbuilding.
+ Hours spent fixing and rebuilding systems
+ that were meant to save time,
+ integrations that were breaking,
+ agents that were losing context,
+ and models that were disagreeing with each other.
+ Now for these guys in a regulated industry,
+ they were dealing with the fact
+ that small AI mistakes
+ can have compliance consequences.
+ Their advice is to start with a business problem
+ rather than an AI capability,
+ to build simple workflows
+ before autonomous agents
+ and to count the time spent maintaining them.
+ The co-founder said,
+ perhaps my biggest mistake
+ was confusing building the infrastructure
+ to run a business
+ with actually growing the business.
+ I think these guys are absolutely awesome
+ for sharing this
+ because this is such a common story,
+ especially with young entrepreneurial,
+ dynamic, small businesses.
+ So much is hard
+ that it can be very easy
+ to work on the things
+ where you can feel
+ like you're making the biggest progress,
+ even if that progress is just in stuff
+ that is, while important,
+ ultimately incidental to success
+ and doesn't solve for the core questions.
+ Now the last challenge
+ is another very different
+ and fascinating one
+ that gets at the challenges
+ of operating with AI
+ in the current public environment.
+ For the second year in a row,
+ a solo developer
+ is making an indie horror game
+ for Steam using AI.
+ AI handled the code
+ in the video and 3D model pipelines
+ with tools including Codex,
+ Suno,
+ TripO,
+ Rodin,
+ Cdance,
+ and the Unity command line.
+ Last year,
+ they described it as working
+ around the limits of the models,
+ whereas this year
+ felt like keeping up
+ with a runaway train.
+ Everything worked better
+ than ever they said,
+ and last year's game
+ hold a 9 out of 10 rating on Steam.
+ So why is this year's game on hold?
+ In short,
+ players have grown so hostile
+ to games made with AI
+ that the developer
+ doesn't want to release it yet
+ to see if that sort of animosity
+ cools off at all.
+ Now this particular developer
+ is working in the realm of games,
+ but I think that there are other areas
+ where you can see the sort of antipathy
+ potentially impacting your product as well.
+ If you've got a content product
+ that's produced in part with AI,
+ you better believe there's going to be comments
+ dragging you and hating that content
+ without really even engaging with it
+ simply because it was made,
+ even in part,
+ by artificial intelligence.
+ I certainly hope that this changes
+ and that more people start to recognize
+ that this solo game dev
+ being able to build something cool
+ that people really loved
+ is a great example
+ of why AI has been official.
+ It is allowing more creation in the world
+ and a game that otherwise
+ could have never existed.
+ Alas, this is one of those
+ there's no way out
+ but through kind of things
+ and everyone is to some extent
+ going through some version of this.
+ Our last set of case studies
+ sharing common
+ the pattern of someone building
+ something valuable
+ and getting some personal utility out of it
+ but ultimately being blocked
+ in how applicable it was
+ because of some external constraints.
+ The first of these examples
+ comes from a surgeon
+ at a large publicly traded hospital.
+ The neurosurgeon recently joined
+ an understaffed hospital
+ owned by a large hospital company.
+ They used Claude Code and Codex
+ to take over a medical assistant's work
+ like emails, phone calls, and reminders.
+ That grew into a personal
+ hippocompliant practice system.
+ It handles patient handouts,
+ discharge instructions,
+ follow up scheduling,
+ check up calls,
+ and surgical video review.
+ Newer models can now even build
+ patient specific 3D models
+ for planning surgery
+ and hard to reach areas of the head
+ and the surgeon spends more time
+ talking with patients
+ and less on documentation.
+ The surgeon reports that
+ colleagues are frequently in awe
+ when they see it
+ but under a regional
+ and then national corporate umbrella
+ changing anything
+ even something like IT policy
+ is a non-starter.
+ That means nothing has been adopted
+ beyond the one surgeon.
+ Now, obviously, it's great
+ that that value is at least
+ getting to them and their patients
+ but it's also a great reminder
+ of just how much the barriers
+ to AI adoption
+ are going to be institutional inertia
+ rather than any capabilities of the system.
+ Our next case study comes from a company
+ that works on fall detection
+ for assisted senior living.
+ The company's clinical team
+ holds more than 100 meetings
+ a week with communities
+ and clinicians were building
+ the data decks by hand.
+ The data contains patient health information
+ meaning it could not go
+ into outside AI deck tools.
+ So a manager built
+ an internal deck app
+ with cloud code and opens.
+ It allows for chatting over the fall data.
+ There's an agent that helps build each deck
+ and deck builds actually
+ get scheduled in advance.
+ It saves more than 100 hours a week
+ and communities say the data is now
+ something they can act on much more easily.
+ One deck, for example,
+ showed a heat map of the hours
+ when a residence falls clustered
+ allowing the family to hire
+ extra help for those hours
+ and the resident hasn't fallen since.
+ And yet, even though
+ it's now having such a positive impact
+ it was nearly derailed
+ by legal and compliance.
+ They pointed out that getting approval
+ for anything that touches PHI
+ is a huge hurdle
+ and suggest that as we've heard earlier
+ getting those bodies involved earlier
+ because it's going to take a while.
+ The challenge in our last case study
+ comes from regulatory policy.
+ A math teacher at an adult
+ education school in Sweden
+ used cursor, cloud code and codex
+ to build an app called copasta
+ which is a text expander
+ for common phrases and comments.
+ The whole company has adopted it
+ using it instead of paying
+ $250 per person per year
+ for something off the shelf.
+ The teacher also built
+ three browser plugins
+ to add features to the school's web platform
+ where the vendor would have taken years.
+ Two of those are now working
+ and in testing with colleagues.
+ The teacher's big challenge
+ was that GDPR rules in Europe
+ meant that they couldn't ship updates
+ through the Chrome Web Store
+ meaning that those updates
+ had to go out as an encrypted zip file
+ from a public GitHub repo.
+ The teacher's advice was basically
+ that when it came time
+ to scale something that was working for one
+ in places where there are strict
+ compliance requirements
+ hand it to IT to secure and maintain.
+ Summing up
+ there were a set of pretty clear patterns.
+ A lot of the motivation for this work
+ was being able to cancel software.
+ Sometimes that was a value because of cost
+ but a lot of times it was just because
+ they could customize features
+ that wouldn't have been priorities
+ for the particular vendor.
+ This also showed another pattern
+ of the person who does the job
+ and who recognizes those particular needs
+ being the one who builds the tool.
+ However, from there
+ things get more rather than less complicated.
+ Many of these case studies show
+ a common challenge in building too much
+ and the difficulties in maintaining what you built
+ and in many cases
+ when the software was ready to scale
+ from that individual to others
+ there were unexpected challenges
+ of compliance or approvals
+ that slowed everything down.
+ Hopefully after hearing some of these case studies
+ you have more ideas for both
+ what you could be doing with AI
+ but also how you can overcome
+ some of those common challenges.
+ For now that is going to do it
+ for today's AI Daily Brief
+ I so appreciate everyone
+ who contributed these case studies
+ and like I said apologies
+ to those that I couldn't fit in this show.
+ Keep up the good work
+ and until next time
+ Peace
