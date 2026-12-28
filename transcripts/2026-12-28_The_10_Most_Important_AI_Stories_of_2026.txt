@@ -1,0 +1,342 @@
+ It was another quiet year in AI. Not all that much happened. The pace of releases was fairly tepid.
+ Companies didn't really think that much about having to change anything.
+ But, you know, with all that said, since it's the end of the year, I thought it would still
+ be valuable to look at what the most important stories were in 2026, even if they were pretty
+ minor. The AI Daily Brief is a daily podcast and video about the most important news and
+ discussions in AI.
+ All right, friends, quick announcements before we dive in. First of all, thank you to today's
+ sponsors, KPMG, Robots and Pencils, MyCo and Blitzy. To get an ad for a version of the show,
+ go to patreon.com.ai-dailybrief or you can subscribe on Apple Podcasts. And if you want
+ to learn more about sponsoring the show, send us a note at sponsors.ai-dailybrief.ai.
+ Obviously, if it wasn't clear, that was a delirious and not that funny joke, because 2026 was very
+ much the opposite of a calm year. It was a massive, although ultimately, as I will argue, I think
+ transitional year that exists at the precipice of two different paradigms.
+ What I'm going to do with this episode is countdown what I think the most important
+ stories of 2026 were. And I'm actually going to do it in countdown form because it's more
+ fun to debate when I actually rank these stories, as opposed to just making them all equivalent.
+ The key themes that cut across the stories are safety, examples that have changed our sense
+ of safety, new people coming into that conversation, markets, things that happened,
+ new ways of looking at things, and a lot of setup for next year, public participation,
+ the expansion of who is even having this conversation, government relationships
+ specifically, the emerging and soon to be, I think, much bigger tension between the labs
+ and government capability, i.e. what changed about what AI can do and usage modes, aka how this year
+ changed how we use AI. I will note on that last theme that Tuesday's entire episode is about
+ how what using AI means changed this year. And that is a much more practical version of this show.
+ So for those of you who are interested mostly in that, look out for that on Tuesday.
+ Now, first up, a handful of honorable mentions. The first honorable mention
+ is pacing the frontier. And this I'm using as a stand in for employee voices from inside
+ the labs as advocates for a different or evolved approach to AI generally and AI safety specifically.
+ In some ways, the loudest and most notable version of this was the former anthropic researcher
+ Jacob Coxen, who did an absolute media tour after resigning and prognosticating 10%
+ odds that everyone dies. But the original pacing the frontier letter itself,
+ signed by more than 1300 employees from different frontier AI companies, not only let us know
+ how these attitudes were changing and how people's willingness to share those attitudes,
+ in spite of what their employers might have thought were changing, it also gave us a new language.
+ The pause AI movement has of course been unsuccessful, pausing or stopping a thing with this much
+ momentum fuels too many counter to the laws of physics, even if they believe that that may
+ be where this is all headed. Pacing the frontier is a different, more amenable concept.
+ It leaves out of it some fairly significant questions, like how general or specific the
+ pacing is, what the criteria for pacing should be, how much to pace and slow down,
+ and of course the mechanism to even do so. But I believe that on an intuitive level,
+ people see that very term of pacing the frontier and it feels like a reasonable starting point
+ for a broader conversation. Now certainly there are also folks who think that any sort of slowdown
+ has its own negative consequences that we're not appreciating, but in spite of that,
+ it definitely became the language that the industry adopted. This was certified in
+ September and November when anthropic CEO Dario Amade issued two of his own essays,
+ We Must Pace the Frontier and We Must Pace the Frontier part two, which started to share specific
+ ways in which anthropic was proposing to do that pacing. So that is our first honorable mention.
+ Our second honorable mention is the SpaceX IPO and cursor. On the one hand, GROC and XAI and
+ then SpaceX AI and whatever its name is at this point has at various points along this journey
+ been tempting to write off. They have never had a model that was really at the frontier
+ versus just nipping at its heels. And although they did have this powerful asset in X,
+ it has never been clear exactly how far that would take them. However, there is a truism in
+ Silicon Valley that it is generally unwise to fully write off Elon around anything that Elon
+ really cares about. And we've also had glimpses of that. The fact that they were able to
+ build the Colossus cluster and have GPUs running just four months after breaking ground
+ was pretty insane. And in the middle of this year, somehow, Elon brought a whole
+ bunch of his pieces together in a way where the whole started to make a lot more sense.
+ First, SpaceX and GROC started renting compute to companies like Google and Anthropic.
+ This was in advance of SpaceX's IPO, and it added mightily to the bottom line,
+ becoming basically their biggest revenue stream almost immediately.
+ More than just giving them a positive revenue stream for the market to latch onto,
+ it also connected the dots between a compute selling strategy which they were now engaged in
+ in the traditional on the earth kind of way. And the ambition that Elon had talked about for some time
+ and which many had written off as a literal flight of fantasy, but were all of a sudden
+ taking a lot more seriously of data centers in space. With data centers on the ground as well,
+ instead of that being a weird thing that Elon said in interviews, it started to look like a real
+ strategy that SpaceX would basically be the only company able to pull off. Elon and SpaceX
+ rode this momentum into an IPO and then leveraged their newly valuable stock to acquire Cursor
+ very quickly thereafter. And while that acquisition has not yet turned into a truly competitive
+ frontier model, and there are continued rumors that Elon is extremely frustrated at the rate of
+ progress when it comes to model training, it's certainly brought a differentiated level of
+ product quality. GROCBOT was one of the first personal agents to market and helped set the
+ tone for that space, and Cursor's evolution to GROCBuild and the company's determination
+ to make it open to any type of model has created a real path for the company,
+ even in the absence of a frontier model. Now, ultimately, I don't think that this makes it
+ into the realm of the most important stories, but it is here in my honorable mentions.
+ Lastly, a story that could look much more significant in the future. My final honorable
+ mention is Anthropics Wet Lab. In September, we learned that Anthropics was setting up a
+ biology lab where it could do things like AI driven drug development beyond just computer
+ simulations. Now, as Anthropics careened into IPO, it was very clear that biology and
+ medicine innovation was going to be a big part of their narrative.
+ For me, though, the reason that this story makes it as high as it does
+ is not in fact about narrative. It's about the potential future business model.
+ We'll talk about Anthropics IPO later in the show, but the TLR of where things are right now
+ is that they've gone well. And yet, for a very long time now, the market has been looking
+ to price much more skepticism into the AI trade than is currently priced in.
+ It has been looking for ways to increase the cost of capital and to decrease valuations,
+ and one of the best potential excuses to do those things would be the newly public labs
+ not meeting their incredible growth expectations. If you start to see Anthropics revenue from selling
+ tokens slow down, one of my big questions is, do they start to hint that maybe in the future,
+ the more important business model is not selling the inputs of intelligence,
+ but indeed selling the outputs? I don't think that is at all far-fetched,
+ and the fact that we subsequently got the Claude conjecture drops,
+ which included some provisional patent filing from Anthropics around potentially
+ interesting biology suggests that they are certainly keeping that option open.
+ If the labs do decide to hoard the best intelligence for themselves and sell the
+ outputs rather than the inputs, that would change an extraordinary amount,
+ not just about how markets think about AI, but in terms of how we think about the whole economy.
+ Okay, so with those honorable mentions out of the way, let's talk about the top 10.
+ Number 10 is the NSA's encryption warning. For some time throughout the second half of
+ the year, starting all the way back in March and April when Anthropics announced
+ Mythos and Project Glasswing, it was clear that cybersecurity and updating legacy systems was
+ going to be a big theme for the year. The whole idea of Project Glasswing and keeping Mythos to a
+ selected group was to try to give institutions the ability to update their systems in advance
+ of that type of capability becoming generally available and more specifically available to nefarious
+ actors. In the second half of the year, all of those threats started to become real,
+ and not only did we see an uptick in hacking activity, we saw some fairly dire warnings,
+ including this one from the NSA, about the need to update entire cryptographic systems
+ to a new set of post-quantum standards that couldn't be cracked as easily by AI.
+ Modern encryption has rested on the idea of brute force math that's too hard to do in any
+ economical way. AI, however, is changing that equation, and so new systems need to be put
+ into place. Now this warning hit a public that was already in a fairly nervous position,
+ and so has amplified even further, but in this single story you have business and society
+ trying to adapt to AI capabilities increasing, power balance issues between the government and AI
+ companies, basically all of the big themes that have shaped 26 and are key going into 27.
+ Most important story number nine is the hyperscalers coming back. At the end of 25,
+ heading into 2026, the AI race was widely seen as three companies. Open AI and Anthropic,
+ of course, and Google DeepMind. Google has spent a lot of 2025 coming back and actually
+ offering something different and highly competitive at the frontier after a couple
+ years of struggle and then reorganization started to pay off. However, the launch of
+ Opus 4.5 at the end of 2025 and the focus on coding and the harnesses where coding happens,
+ like Claude Code and Codex, left Google along with everyone else in the dust. For much of
+ this year, AI was being treated and talked about as a two-horse race, and yet throughout the
+ year, basically all of the big hyperscalers have in some ways made some interesting resurgence,
+ each in a very different way. For Google, it's just actually competing on the exact same access
+ that Open AI and Anthropic are. Gemini for Neon has been a breakout model for them,
+ and it's very clear that something has shifted in their pace of delivery, and people have a lot
+ of optimism about Google models specifically heading into next year. Microsoft, on the other hand,
+ has been positioning itself as a total alternative approach with a different set of
+ priorities. In the middle of the year, Microsoft released a set of models that were
+ positioned as base models that could be fine-tuned and owned more wholly by the
+ enterprises that were using them. They have been beating the drum of sovereign AI,
+ an AI that doesn't require you to hand your trade secrets over to the labs,
+ and I think the message has been hitting. Now, whether their specific approach to model
+ development can actually compete and hang, I think remains to be seen, but they are giving
+ themselves a real point of differentiation that could be extremely important in the context
+ of their core market. The Meta comeback story at this point is pretty well known.
+ In some ways, it followed a similar pattern to Google, where they appeared kind of adrift for
+ a minute, and then there were a bunch of internal issues and squabbling and strife,
+ and a very soap opera kind of period, only for them to finally come back and start pushing
+ models that were getting increasingly capable, and more important in the case of Meta,
+ dropping the first personal agent to really hit Muse, which is by far their most successful
+ AI product to date. There still remain a lot of questions, especially in markets,
+ about how much money Muse can make and how profitable it is to run it,
+ but it has undeniably brought Meta back into the conversation in a huge way.
+ Of the hyperscalers, Amazon is the one whose comeback is the most modest,
+ but it is still notable because it kind of came out of nowhere. We had had basically
+ zero indication that Amazon was still even remotely interested in model training,
+ until founder Jeff Bezos was deployed to announce their new open weights model Ergo.
+ At this point, it's still speculative, but there are a heck of a lot of people who are
+ very excited about the idea of Amazon as an actual open weights model defender,
+ and so take it in total and you have a very dynamic and competitive environment heading into next year.
+ A new study from KPMG in the University of Texas at Austin found that when people work with AI,
+ similar skills don't guarantee similar outcomes. Researchers studied more than 500
+ early career professionals and found that the best performers consistently
+ amplified the value of AI by guiding, evaluating, and refining its outputs.
+ These top performers called AI amplifiers weren't defined by what they knew alone,
+ but by how they worked with AI. Learn more about what separates AI amplifiers from everyone
+ else at kpmg.com slash us slash AI amplifiers. Something I keep coming back to on this show
+ is how fast this industry moves. Models change, tooling changes, what's possible changes,
+ sometimes in the course of a week, all of which makes the big consulting deliverable,
+ the grand plan in the huge deck, look built for a world that holds still.
+ Robots and pencils built its delivery model to match the pace of the industry.
+ They're an applied AI consulting partner, and their approach, frontier delivery,
+ starts with the business need, then sends small, senior, forward deployed teams to
+ meet it. Think of it as getting in the river instead of drawing a map of where the river
+ used to be, and every release makes the next one faster and your team smarter.
+ If your AI roadmap keeps getting longer without getting more real, that's worth a
+ conversation. Head to robotsandpencils.com slash AI Daily Brief and book an AI briefing.
+ One of the great challenges for small businesses right now is that AI could be
+ incredibly transformational for them, but they're exactly the type of businesses that
+ don't have a lot of time to go learn AI. So if you run a small business,
+ have a side project, or just have a lot of moving pieces to keep track of,
+ you should try MyCo. MyCo is a new AI assistant built for small businesses.
+ It's basically a contact in iMessage or WhatsApp. Connect your email and calendar,
+ then just start talking to it. You'll be surprised how much it picks up about your
+ business in seconds, and MyCo texts you when something needs your attention.
+ It's proactive, so it might say, hey, this email still needs a reply. I drafted one.
+ Want me to send it? You can give the go ahead right there.
+ Head to MyCo.com for three months free of MyCo Pro. No credit card required.
+ The links in the show notes.
+ Every AI coding tool on the market does the same thing first. It starts writing code.
+ Blitzy does the opposite. Before writing a single line,
+ Blitzy spends days reverse engineering your entire code base. Thousands of agents ingest millions
+ of lines, mapping every dependency, every undocumented constraint, every architectural
+ decision made over the last decade. The result is a dynamic knowledge graph that
+ understands your software the way a principal engineer would after 30 years in the building.
+ Other tools guess at context with grep searches and markdown files.
+ Blitzy never guesses. It builds true understanding first,
+ then delivers over 80% of entire software epics autonomously.
+ Validated end-to-end tested production grade pull requests.
+ That's why Fortune 500 engineering teams trust Blitzy with the code bases that matter most.
+ See for yourself at Blitzy.com. That's blitzy.com.
+ Most important story number eight is depending on your perspective,
+ a story that didn't happen or a narrative that was just too early.
+ I'm talking, of course, about the SAS apocalypse. The idea that coding agents
+ were getting so good that instead of paying exorbitant seat-based SAS fees,
+ companies would just roll their own versions of any software that they needed.
+ What was wild about the SAS apocalypse narrative, which happened at the beginning of the year,
+ was the speed at which Wall Street went from AI bubble talk to SAS apocalypse.
+ Basically in Q4, before all these coding agents in Opus 4.5 came online,
+ Wall Street was trying to figure out how on a seat-based model,
+ there were enough seats in the world to justify the infrastructure buildout such as it was.
+ When agents came online and it became clear that the top end of a user
+ was not 20 or even $200 a month, but potentially thousands or tens of thousands of dollars per
+ month in tokens, Wall Street got off the bubble conversation real fast and veered all the way
+ to I guess all traditional software is gone. Now what that didn't take into account for
+ is of course the fact that a lot of companies don't want to be in the business of CRM in
+ addition to whatever business that they're in. And yet even now, as the SAS apocalypse narrative
+ itself has turned down a bit, there are plenty of folks who think that it is still just a matter
+ of time. Recently Anthropic talked about how they were trying to remove as many third-party
+ dependencies as they could, and that brought the SAS apocalypse talk right on back.
+ Number seven, easily our most soap opera story for the year, the many affairs of Jensen Huang.
+ I don't think that this one is particularly surprising nor is it complicated or hard to
+ explain. It would be one thing if this was entirely a personal issue of Jensen's romantic
+ proclivities. What made it much more than that was of course the fact that one of the affairs,
+ one of the many as we would find out, was with a woman who was suspected, or at least that was
+ what was being reported, of being a Chinese intelligence asset. Now the whole happening
+ from there is well known. Another affair came out, Jensen resigned, lots in the tech industry
+ pushed for him to come back because of his singular importance to what many view as AI's
+ most important company, NVIDIA, and eventually there was direct White House intervention
+ from both Trump and Vice President JD Vance that didn't fact reinstate Huang.
+ Now as we close the year, we are in the midst of hearing after hearing after hearing,
+ and those will continue into next year. But regardless of what comes out of that,
+ and even if Jensen never gets in any more trouble than he's in right now,
+ his role in the industry and his influence has significantly diminished
+ since before the whole thing happened. As we get set up for some of the most
+ important AI policy battles, where Jensen is diametrically opposed to for example,
+ Dario and Anthropic, that diminished influence could end up mattering quite a bit.
+ Most important story number six, data centers in the midterms.
+ Now it's been clear for a while that people don't really like data centers.
+ It was also clear that they were going to be some sort of issue in the midterms.
+ I think though on average, they ended up being a bigger issue than people might have
+ thought. They didn't rank nearly as high as the top issues of corruption and cost of living,
+ but they were in many ways kind of wrapped up with both.
+ President Trump's perceived cozy relationship with the tech industry
+ brought in the responsible governance concern. And of course, a lot of the antipathy was the idea
+ that data centers were going to raise electricity prices, whatever truth or not there was in that,
+ making it also a cost of living issue. When the midterms were held,
+ basically every down ballot referendum around whether to allow them or not
+ was voted against, showing a clear sign of where public attitudes are.
+ And yet even more than that, the reason that they make this list is that because
+ this was happening in an election year and because it became not just a news issue,
+ but an election issue, it helped bring a huge number of new voices into the AI conversation.
+ And that I believe is one of the single biggest changes from the beginning of the year to the
+ end of the year. When we talk about AI policy now, it is not just an insular conversation
+ of technologists and AIDB listeners, even if that might be better for everyone,
+ given all of your clear brilliance. It is a conversation that involves everyone now,
+ and data centers in the midterms are a big part of the reason why.
+ And now we reach the top five. Number five, probably the most predictable of all of these,
+ it's the Anthropic IPO. This was significant in a number of different ways.
+ First of all, it represented the culmination of Anthropic surpassing open AI and revenue,
+ which happened earlier in the year, which itself was representative of the
+ significance of agents and coding agents and enterprise as the key markets for AI at this
+ stage. It has been important in terms of the market's access to a direct AI buy,
+ not just a proxy, and important in the sense of people being able to have a stake in these companies.
+ I said when talking about the midterms that a big theme was people coming into the conversation,
+ well now they get to participate in it financially as well, which is all part and parcel of the
+ same expansion. There is also of course a dimension of this for Anthropic's relative
+ influence and increase in relative influence in the industry. Heading into some of the
+ key policy discussions, Anthropic has the wind at their back and is pretty undisputedly at
+ this point the most influential company in the space, and that could matter hugely heading into 2027.
+ Number four, AI doing math. This is in some ways a stand-in for the non-stop barrage
+ of capability increases that happened throughout the course of the year. Although I do think
+ that the specific hugeness of stories like AI and the Riemann Hypothesis is bigger than
+ just exemplary of other changes. It was not very long ago at all that AI that could write
+ you a sonnet couldn't comfortably add two numbers together. It was even less time ago
+ that we were thrilled that AI had gotten all the way to being able to have gold medal performance
+ at the International Math Olympiad, the biggest math competition for high school students.
+ And yet now as we end this year there is an active and ongoing conversation
+ about whether AI has pretty much just solved math at this point. It demonstrates both a
+ blistering pace of change and also to some the potential magnitude of the disruption
+ that could come to other industries. Because it follows the total transformation of software
+ engineering a lot of people are viewing this as the next domino. Now I think in some ways
+ the sheer and utter verifiability of math makes it even less telling than software
+ engineering when it comes to how AI will impact other industries. But that doesn't
+ change the feeling of a tidal wave crashing and looking for where to go next. On top of that
+ all of these increases in math capabilities also have pretty direct impacts on things like
+ AI's ability to solve encryption so there are downstream effects that are more than just
+ whether academic mathematics as we know it is now solved as a field.
+ Moving into our top three at third I have open claw in the rise of personal agents.
+ From a usage perspective this was the year that agents finally became real and that we
+ shifted in general from assisted AI to agentic AI. It is this shift that has enabled and
+ accelerated all the other changes and continues to be at the heart of future acceleration
+ and conversations about recursive self-improvement. Open Claw got us kicked off and started taking
+ advantage of the new models that came at the end of 2025 and giving us a platform to see the
+ guts of how agents could work to put together our first agents and indeed our first agent teams
+ to sell out Mac minis around the country. Now the paradigm of agents has shifted fairly
+ dramatically. Instead we're now increasingly interacting with coordinator agents and in
+ the form of Meta's Muse and Open AI's Dots and Claw's Duet these personal agents which
+ become the starting point for all of our broader engagement with AI. Everything about AI from
+ here on forward is dictated by the transformation in what agents can do both individually and
+ together and open claw and later the rise of personal agents really showed how significant
+ that change was going to be. Number two. Number two is another two parter. It's the Pentagon
+ versus Anthropic the version that happened in February plus the fable five shutdown.
+ The first part of this was the tension between Anthropic and the Pentagon
+ about Anthropic trying to have red lines around how the US military could not use their models.
+ The US government establishment did not like that and took the extraordinary step of designating
+ Anthropic as a supply chain risk. Now that is unprecedented that designation has never been
+ applied to a US company and for Anthropic they think it's also complete BS given that the
+ US government never stopped using their models. That is a battle that is still winding its
+ way through courts right now but it wasn't the only skirmish between the two actors.
+ When fable five was released a report from Amazon CEO Andy Jassy about an
+ explored or jailbreak that they had found with fable led to a complete US government freak
+ out and them demanding that foreign nationals not have access to those models and because
+ there was no way to actually do that. Anthropic having to for three weeks turn the model off
+ entirely very clearly more than the specifics of these particular cases. What mattered was
+ the fact that they dramatized what will be the most significant relationship in 2027
+ which is that between the government and the frontier labs. Almost all of the big questions
+ and big decisions about the most advanced intelligence are to some extent power struggle
+ questions. Do the labs get to determine if a model is too powerful or when to be able to release it?
+ Is that the government? And if that is the government is that a form of soft nationalization?
+ Are there even forms of less soft nationalization in the offing? The negotiation in that
+ relationship is so significant that I can barely find words for it and it was dramatized
+ most clearly in these two moments. But our number one story for the year the one that
+ I think in many ways 2026 will most be remembered for is the hugging face breach.
+ When a set of agents from an at that time unknown lab broke into hugging face
+ it felt to many like an inflection point had been hit a line had been crossed
+ and we were firmly in this new era where the game was very very different.
+ Now we learned that it was open AI's agents and all sorts of details
+ and it wasn't so much that the breach itself had some crazy impact in fact it very much didn't
+ but it was the story about that breach where questions about AI and AI safety specifically
+ broke containment out of the AI industry. This story would not be number one on my list if
+ the only people who had been paying attention were again folks like you guys the AIDB listeners
+ but that wasn't what happened. Instead it was a huge cross-section of people
+ from all different walks of life with very different relationships with AI
+ who are all of a sudden looking over and saying wait a second what is going on over there
+ in case it's not abundantly clear at this point I think the most important changes that have
+ happened over the course of this year is the bigification of everything in and around AI
+ an expansion of the stakes and increasing capabilities and a broadening of the people
+ paying attention and participating in the conversation. The hugging face moment was
+ all of that manifest. Now friends I honestly cannot even imagine the types of things that
+ we're going to be talking about a year from now so much of what has happened this year
+ were things that very few people were talking about heading into last January
+ and if you are interested by the way in predictions I've got a show coming up tomorrow with AGI
+ Chronicles author Kevin Roos where we spent about an hour talking about every different
+ category of prediction with both of our thoughts so keep an eye out for that. For now
+ in addition to a big wow what a year also a big thank you for me for hanging out for this
+ entire year and for choosing the AI Daily Brief to be a place where you learn about
+ and contribute to and figure out this crazy new world that we are moving into.
+ For now that is going to do it for today's AI Daily Brief appreciate you listening or
+ watching as always until next time peace
