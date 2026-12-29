@@ -1,0 +1,662 @@
+ One of the most fun parts of the end of the year as a content creator is the ability to predict
+ what will happen next. You might have seen that last year of the 47 predictions I made,
+ based on the reviews of three different AIs, I got somewhere between 50 and 60 percentish, right?
+ This year, as I was starting to think through this, I had about 100 or 200 different categories
+ of things that I wanted to think about from a prediction standpoint, and so I invited AGI
+ Chronicles author and co-host of the new podcast Machine Gods, Kevin Roos, to join me for
+ my first ever AIDB tag team predictions episode. As you'll see, we talk about, discuss, and debate
+ tons of different topics, from regulation, to markets, to who's going to be in the lead in the AI
+ competition, to whether we will see robots in homes next year, or in the case of a prediction that
+ was a surprise even to me, from myself, maybe never. It is the 2027 AI prediction extravaganza,
+ and it starts now. The AI Daily Brief is a daily podcast and video about the most important
+ news and discussions in AI.
+ All right, friends, quick announcements before we dive in. First of all, thank you to today's
+ sponsors KPMG, Emma, MyCo, and Blitzy. To get an ad-free version of the show,
+ go to patreon.com.ai-dailybrief, or you can subscribe on Apple Podcasts.
+ And if you want to learn more about sponsoring the show, send us a note at sponsors at
+ aidailybrief.ai. All right, Kevin, welcome to the AI Daily Brief. Today, we are going to have
+ some fun. We are going to debate predictions. I don't know if we're going to predict different
+ things, but there's so much room for debate. I feel like I'm going to debate against myself,
+ if nothing else. But it's great to have you here. Glad to be here. Thank you for letting
+ me argue with your predictions, and I hope you'll argue with mine. Yeah. Okay, so I have,
+ as I was just mentioning, a list of, I don't know, like hundreds of categories. I have
+ thoughts about each of them, but it's more about the question that I think is interesting.
+ Let's start with competition, because it's kind of the least relevant in some ways,
+ but also the most bombastic and easy to kind of pin a question down. Who is the best model
+ at the end of 2027? And how consensus will that be? I think it will be
+ anthropic, and I think it will be fairly consensus. What about you?
+ I think it will be anthropic as well. I think that OpenAI has more incentive in some ways to
+ figure out something, but I do think that they are going to have a bunch of headwinds,
+ which we should get into in a minute, around what they can make of their consumer devices,
+ how they handle these billion users, how they can make advertising work,
+ or if they can, having to go public and deal with financing, which is, I think,
+ going to get trickier. So there's a lot of distractions as well that make that hard.
+ I think DeepMind, if it continues to act like it's acted for the last couple of months,
+ but I am at this stage completely unconvinced. That's structural versus just
+ Sergei deciding to go kick people down the hall. And maybe he keeps doing that,
+ and it works. But I think anthropic has to be the odds on favorite from where we're
+ sitting right now. I think they are going to be less distracted by side quests. I actually think that
+ it is probably long-term risky for OpenAI that chat GPT and dots and all the other consumer
+ stuff they're doing is so good. I use all the models, but I use chat GPT dot more
+ than any other model, more than any other personal agent. But because it is good,
+ because it is popular, I think they will devote resources to trying to serve that
+ rather than anthropic, which has Claude duet, but it sucks. And so they are still on the
+ straight shot to superintelligence and I think will be less distracted by trying to
+ maintain and upgrade a popular consumer product. So this was always the interesting,
+ this was an argument I had a bunch on the show when when Ilya split off with SSI.
+ I thought that it was interesting that the point that he was effectively making with his
+ thesis was if the value on the other side of AGI or whatever, however we've changed superintelligence
+ or whatever is so disproportionate, then is there an argument that being distracted by
+ revenue in the short term is a net loss? Now, I think that from where we're sitting,
+ we haven't really gotten anything from them. So we don't know where their particular
+ approach to that went off. But it's certainly, I think a lot of people are looking at what
+ should be this massive asset for open AI in its 1.2 billion users
+ and viewing it more as a liability heading into 2027 than not.
+ It's the consumer curse. I think you both want and don't want a popular consumer product if
+ you're a frontier AI company. Anthropic has never really had the most popular consumer product
+ that has freed them, I think both sort of spiritually and via resource allocation to
+ just trying to make their models as good for coding and recursive self-improvement as possible.
+ So I think this brings up another really interesting question, though, as well,
+ which is to the extent to which AI is a power user technology, it is not for normie's period.
+ And if that's the case, I mean, certainly from an economic perspective,
+ the value has been extremely concentrated in terms of use cases in terms of the top tip
+ of the spear of buyers. And one of the big questions from the total addressable market
+ perspective if you're an investor in this space is, does the fact that 80% of the revenue comes
+ from a handful of companies, is that a great thing? Because that means that all other 80%
+ of the companies are going to eventually get there? Or is that an incredible risk because
+ that's actually just the companies that can make that much of it? What do you think about that?
+ Because I think there's a huge implications for, I mean, from the market side, but also
+ just for the how disruptive it is to other industries as well.
+ Yeah, I think you're going to see still lopsided returns from enterprise. I think there will be
+ a couple of consumer success stories next year. But I'm still thinking about this line in the
+ situational awareness investor letter that went out a few weeks ago, where Leopold Ashton-Bretter
+ and his team at his hedge fund calculated that basically, if the average anthropic engineer is
+ using something like $20 million a year worth of tokens, which I think they did some back of the
+ envelope math and figured out that's maybe what it is, then you really only need 50,000 of those
+ people to get to a trillion dollars in revenue. So maybe it's going to be tough to find 50,000
+ people whose bosses will let them spend $20 million a year on tokens. But I think you're
+ more likely to get a handful of giant companies spending hundreds of millions of dollars on tokens
+ than you are to sign up hundreds of millions of individual paying consumers. What do you think?
+ I think where I don't know is how close to the extreme of that I think it all shakes out to.
+ I think that it's very clear to me that the cyborg people who are just consuming a huge
+ amount of tokens in whatever field that they're in are going to drive, I think, a disproportionate
+ amount of the value that's created. And even as the long tail of other folks watches them,
+ figures out those use cases, imitates some of them, there's still going to be a wild gap.
+ The capabilities overhang is never going to get fully resolved. I think you can bring
+ the long tail up and that will be a big part of enablement at the enterprise level. Although
+ I would argue that I continue to not believe, I think that Anthropoc does not believe that there
+ will be a long tail of users. I think that they believe that more or less companies will eventually
+ just have small teams that do everything. And I think that you see this in the way that they've
+ structured their enablement in Ode versus, for example, the type of enablement that
+ OpenAI is thinking about. I think that's right. I think that there are people,
+ the super-AGI-pilled people in San Francisco believe that basically almost every legacy
+ company is going to die. Now, that may happen slowly, it may happen quickly, but they believe that
+ there will be AI native versions of all these companies that grow up very quickly, that take
+ market share every year or every quarter from the legacy incumbents. And so you won't have
+ the state farm insurance company. You'll have the five-person startup that uses agents to
+ do everything that'll just eat market share from state farm every year.
+ So where I stay aligned with that view is in the short term of the incredible,
+ sort of the giant-sucking sound of talent that I think the labs are going to have.
+ I think I just had this conversation with someone last night where they were asking about a
+ couple different options. And this is a person who has sort of every option in the world
+ available to them. They're coming out of the world of enterprise, they've lived in tech,
+ and they were asking between scenario one, two, three, and four where one of those scenarios
+ was go work in the lab. And it's very hard for me to argue that on average, if you have the option,
+ that your impact on the world, if that's all you care about, is going to be as high
+ as it is inside one of the big labs right now. I used to be firmly startup-pilled,
+ like go find the earliest thing that you have the risk tolerance for and work there.
+ And I think that that's shifted fairly dramatically.
+ I totally agree. And I think this gets actually more alluring for people because I think there
+ will be internal models that are right now the internal models are maybe three to six months
+ ahead of the public models at the labs. But I think over the course of the next year,
+ that gap will widen. And so there's also a phrase that I've been hearing recently,
+ token handcuffs. Have you heard this one? So there's this whole class of like engineer,
+ researcher person now, who basically they get a big salary, but more of their compensation
+ comes in the form of free tokens from their company's models. So if you're an engineer at
+ Anthropoc, who uses $20 million worth of tokens a year that you're not paying for,
+ you actually can't go get another job. Like any startup you try to start or join,
+ like you're just not going to be able to consume the amount of free token,
+ the buffet of free tokens that you get at Anthropoc. And so maybe you just stay put
+ because nowhere else can sort of pay for your voracious token budget.
+ Yeah. So I think that we're going to see that sort of talent effect. And I think that as
+ the labs decide to... So maybe this, I'll ask this as a form of a prediction question to kind
+ of keep on the theme. How much do you think this year we see the labs start to try to
+ monetize the outputs of intelligence rather than just the raw inputs of the tokens,
+ i.e. does Anthropoc go from filing these provisional patents in biology to actually
+ trying to go all the way to the end of a drug development process as just of one, for example?
+ I don't think they want to do that. I think that feels like a side quest to them. I think they're
+ quite happy to sell tokens to pharma companies, to give grants to scientific research labs,
+ to have them kind of monetize the end products. Now that could change. Maybe they'll have some
+ kind of transfer fee or something. If Claude designs a molecule that gets made into a drug that
+ makes billions of dollars, maybe they want to retain some piece of that. But I think for now,
+ they're fine like providing the raw materials for all of the other companies to take and turn
+ into products. I think that they are fine based on the constraints that they are in right now,
+ but I do not believe that they believe that that will be the case forever. And this goes back
+ to a separate conversation we were talking about, the one company to rule them all thing.
+ I think that there is a belief among many that the end game is inevitably not just each industry
+ having an AI-pilled version of it, but that a lot of those are effectively subdivisions
+ of the five massive lab corporations or even the one massive lab corporation.
+ I think that it absolutely does not from where anyone is sitting in the lab leadership right now
+ look like the right play to pursue that with any sort of vigor in the call it the year,
+ even two or three years to come. But I think there is one very specific thing that could
+ change that fairly quickly, which is capital availability for infrastructure build out.
+ If you see a quarter or especially two quarters in a row with lagging revenue sales,
+ reductions in growth, enterprises backing off, the token balance shifting to open tokens,
+ which is a whole different thing to debate about whether that's even remotely plausible.
+ But if you see that now that Anthropic specifically is public and once an open AI
+ goes public, a natural place to start to recover TAM is by saying guess what,
+ we are not just token merchants, we are also this entire industry.
+ And so I think that's where you could see an acceleration forward in time around that.
+ I like that. I buy that as plausible. Okay, I have a prediction for you.
+ Okay. I think in 2027, we're going to see the year of YAP. I think that typing is an endangered
+ activity. Among white collar workers, I think we're going to start to see people talking,
+ dictating, prompting via voice. I think that labs will design better voice models that
+ can process voice inputs more. I think that the office spaces of these companies will have to
+ be redesigned to avoid the problem of everyone yapping at their agents all day. Maybe we'll
+ have a return of cubicles and offices with doors. Maybe we'll just have those little,
+ have you seen the Bain masks that kind of go over your mouth where you can talk or
+ maybe the earbuds that can kind of read your lips?
+ Doing tons for our perception among non-tech industry people, by the way.
+ Yes, here I am in my AI Bain mask, trying to convince you that this technology is good.
+ I was born in the voice control. You were simply came here.
+ This prediction came from a visit that I made to an AI company recently
+ where I just saw their office layout. It was like every engineer had like four monitors and
+ one of them is for the engineer and three of them are just to sort of monitor the
+ agent swarms and then they all have these little microphones next to their keyboards
+ and it sounded like a kind of ASMR call center. Everyone's just whispering
+ into their microphones so that their neighbors' mics don't pick it up.
+ I thought this is horrifying, but also I can totally see this becoming the norm at every
+ white collar workplace. What do you think? I personally am completely voice-pilled.
+ Have been for a while. It's the first thing that I start every kind of operators edition
+ of this show with, it's just so much faster. I feel that every night if I'm working in bed
+ after everyone's asleep because I kind of can't do it and I'm like, wow, I'm watching my
+ speed just go so down so much. You can do it, but I will say it's not good for your marriage.
+ So I completely agree. I do think what's sort of interesting or even more interesting
+ is some of the stuff that you got into is the practical implications of office design as a,
+ for example, I think that's a pretty fascinating one. The at-home workers obviously have a sort
+ of a leg up here, but completely sold on this one. Maybe we'll all start taking like auctioneer
+ classes. You know those auctioneers from the State Fair who auction off prize hogs or whatever
+ and they talk like a mile a minute. There's an art to this. We can all learn to prompt
+ faster with higher throughput by talking like auctioneers. Listen, the number one
+ complaint that I get on my shows is that I talk too fast, which probably because I don't,
+ I don't even remember the last time I consumed a piece of media at less than 1.5 and usually like
+ 2x. So I just think that's normal now when I listen, you know, when I'm interacting at a
+ normal speed, I just, I can't believe it. So. Okay, I have another prediction to run by you.
+ Okay, good. Unless you have one. No, no, no. I got a million, but.
+ I think that in 2027, personal agents will get less useful. Now this is counter to my belief
+ that in general, AI just gets better, but I've seen what's been happening as websites like Amazon and
+ all kinds of publishing websites and commerce websites try to block agents from using their sites.
+ I just think that this will fly in the face of the general principle that AI only improves.
+ I think if you were a muse user or a dot user, a duet user, the amount of stuff that
+ you're going to be able to do is just going to shrink. I think Google may cut off access to some
+ of its APIs for other companies, agents that would obviously be anti competitive, but I think they
+ might do it. I think Apple is going to be very loathe to let people control their hardware
+ using these agents for all kinds of privacy reasons. But I think we could end 2027 and
+ our dots and duets and muses might not be able to do much more than they can today.
+ And they may actually be able to do less. I buy that. I think that there's going to be a
+ balkanization of interoperability for sure. I think that the counterweight force is
+ Democrats coming into power who are going to be even more inclined towards antitrust stuff.
+ But my instinct is that the calculus, the cold rational calculus will be that by the time
+ you're dealing with any of the fallout of anti competitive measures, you will have been able
+ to sufficiently carve out your play. It's worth it basically. And or that there's such bigger
+ regulatory fish to fry that people being mad that your muse can't talk to your Google Drive
+ anymore is going to be fairly low on the list versus data centers and everything else.
+ But if you're Google, if you're Sundar Pachai, don't you want to do that?
+ Aren't you like, why are we giving away all of our key services to these other agents?
+ I think that there is an extreme, one could make an extremely strong pro consumer argument in favor
+ of the open internet. I think it gets harder and harder in the intensity of the cauldron of
+ competition that we're going to have with AI labs. I think so here would be my, one of the
+ challenges with this prediction for me is that it gets at the messy terminology that we have
+ right now because personal agents are sort of two things happening at once that are really blurry.
+ One is the personal agents that are sort of that are actually personal, that are meant to be
+ sort of your your command center that interacts with all the sort of random stuff you do
+ throughout the day and the use cases that I up whore talking about, but like booking
+ flights and making restaurant reservations, all these things that the last
+ demos. Yeah, exactly. But what's I think pretty undeniable is that at the same time
+ as those personal agents have been arising or being, you know, as the form factor for those
+ types of use cases, they're driving the the work use case towards a very similar form factor,
+ like projects, the new version of projects, confusingly named the same as the old version of
+ projects on Claude, that is, it is a personal, it's a personal agent embedded in each project,
+ basically, right? And you've got to think that duet as the sort of the chief of staff that sits
+ across all those is sort of the natural next step in some ways. But this whole monothread
+ paradigm where when I'm planning, I have a single AIDB project, right? And every everything is in
+ there. I'm spinning up some companion site for an episode that I got to talk over. It's there
+ and you know, it's all just buried in that that monothread. And that's effectively the
+ same interaction pattern as you have with duet or with muse or with dots. And I think that will
+ get better in the work context, because I think that that like that they'll continue to push down
+ that field. They'll figure out where people still want folder types of experiences. It's
+ pretty confusing now, even for someone who is like as chaotically organized as I am, which is
+ like my my sort of default level of organization is zero. It's still there are sometimes
+ from like, wait, how do I even get to the thread that I was talking about before? But
+ I just say, hey, get me to that thread before, you know, and I just talk into it and it gets me
+ there. I think that they'll fix a lot of those interfaces. But I do think that to the extent
+ that we're talking about the utility of how interoperable these things are, I buy that it
+ gets worse before it gets better. It might be better in two to three years. But I think
+ that there's going to be this sort of anti competitive dip. I can grow up with that.
+ Can I ask you for a prediction? Yes.
+ This is a solicitation of a prediction. Yeah, absolutely.
+ AI hardware. Next year, we will probably see open AI come out with something. We've got the Muse
+ Charms. I imagine they'll do some new versions of that. We will have new glasses with AI in them
+ from probably Apple and maybe also from the other companies. Do you think any of this stuff is
+ going to hit? Spectacular unmitigated failure all the way down is my prediction. Yes.
+ I think that, well, one, I think it would be a massive mistake for open AI to try to look to
+ this as a thing to push out pre IPO as a differentiation. And I think that's how
+ they're thinking about it. And I think it's a just spectacular mistake to do so. I don't think
+ there's any universe even if Johnny I've has his next hit on our hands with this weird donut thing
+ where the hell it ends up being. There's no way that that is instantly popular out of the gate.
+ The category, people are reluctant to even let anyone else know that they use AI. They're not
+ going to want a friggin donut sitting on their desk or their kitchen table announcing to everyone
+ that they actually use it. One of the things that is the most opportune in terms of shifting
+ the narrative perception of AI is that even the people who hate it are using it by and large is
+ everywhere. Everyone has their secret shame. Yeah, exactly. And so the natural human emotional
+ tendency is to look for ways to resolve that shame rather than amplify it. Right. And so I'll give
+ you an example around a little donut that says, I use everything. Exactly. So I'll give you an
+ example of another prediction where I think bridges into this. I think that for data centers,
+ one of the best things that could have happened is Democrats winning. And here's why. I think that
+ they were already figuring out that they couldn't operate the way that they had before. Now, I think
+ that the perhaps Polly Anish feel free to accuse me of that. But I think that by and large,
+ data center developers weren't trying to be some evil nefarious group. They were just
+ doing things the way that industrial plants had always done them like you sign NDAs because
+ that's how you've always done it. They weren't like, I have to get an NDA. It's just
+ you've never not signed NDAs for two decades of building these things. So okay. So so data
+ centers had already grok based on just sheer public pressure that there was no universe in
+ which they were going to be able to do the NDA thing and pass on the cost of electric infrastructure
+ to everyone else. Again, all of that had started to shift even before it became a huge campaign
+ issue, but it became a huge campaign issue. And so what you have now is the opportunity
+ for this group to pass that the new set of leaders, whether they're Democrats or
+ Republicans, there's two paths that they can take. Path one is just straight up moratorium,
+ kill it and move on. There might be something appealing in the clearness of that as a policy.
+ But guess what? When you're in power, instead of running for election, you have to actually
+ govern. And when there's big economic upside for areas in many cases who are post industrial,
+ and this is a way back, they're going to want to find a path forward. And so instead,
+ what they get to do path to is all of these stringent requirements for data centers
+ that are the stuff that they've already basically agreed to, you know, or sort of
+ can't raise electric bills or you have to be behind the meter. You know, you can't use any water.
+ And hit everyone $5,000 a year for the next 10 years, bonuses to all the teachers and all
+ the public employees. And so I think that the data center builders have by and large already
+ started to plan on these being costs. And so the politicians get to say, here's our super
+ strict rules. And the data center developers get to say, you know, what we're in and we're excited
+ to be a part of this community. And then everyone wins. And now you've taken data center hatred as
+ an issue off the table. So those people who are already feeling secret shame about using AI,
+ like it's not that it resolves their issues about copyright, which might be very real.
+ It's not that it resolves their issues about safety, which might be very real. It's not
+ that it resolves their issues about IP theft, which might be very real to them. But
+ it allows them to feel incrementally better about using this thing, which they feel they
+ have no choice to use to get left behind. But that runs completely counter to having
+ a donut on your table. It's just the short of it. Yes. I'm persuaded that the donut will be a
+ flop and that no other AI hardware will be a big hit next year. So one of the real challenges
+ for the AI industry is just how different its people are. And this technology in general,
+ then the average person, how differently they see the world. And I think that this plays out
+ in AI safety. But I also think that it plays out in a lot of consumer product decisions.
+ And I think and this is this goes back before AI, the technology industry has acted like the phone
+ is somehow this thing that we are desperately trying to get rid of and get out of our way
+ and not want that the smartphone to most people kicks ass. It's like their favorite thing
+ that they have. It's not overly burdensome to pull it out of their pocket with it next
+ to their head. Yeah. And by the way, a lot of the things that make it a little bit better
+ for certain use cases exist in the watch and or exist in the glasses. I think the reason that the
+ metaglasses have been comparatively successful is it's a thing that's already on your head.
+ They figured out how to compress the design down enough and taking videos of your kids
+ without having to pull out your phone is a good use of being able to pull out your phone.
+ But by the way, even that is now running headlong into weird, people don't want
+ people who are wearing metaglasses around anymore because it creeps them out.
+ I got told to take off my metaglasses at a children's birthday party.
+ Yeah, exactly. I was wearing them to take like they're my they're my primary sunglasses
+ and I couldn't find my other pairs. So I was just wearing them and someone goes,
+ are you recording the children? And I went, no, are you crazy?
+ But they were like they were creeped out. So even in the Bay Area, this stuff is not normal yet.
+ Yeah, exactly. So I think that we overestimate this as a problem.
+ That doesn't mean that there isn't a possibility for a new things. And in a world where
+ when OpenAI started this endeavor, they were sitting high and they were going after everything.
+ And it felt like the right idea to go after everything to go get Johnny I've and look at
+ the press that came out of it. It was like, people were excited and, you know,
+ it was anticipation. And could he have another iPhone style hit like it was,
+ you know, but but now the backs are against the wall, they're having trouble with financing.
+ They're in this distinct secondary position or even tertiary position now because of Google's
+ resurgence. And so having to go also spend cycles on a device is just I just think it's
+ incredibly hard. Now, I do think there will be some innovations in remote control hardware,
+ like basically what I want out of a device, whether it's my phone or my watch
+ or my glasses or whatever, I just want it to be able to control my computer or a computer.
+ I recently gave my chat GPT dot cloud code. I was just like, yeah, you just have it.
+ So now I can just like issue commands for my watch or whatever and like go to change the
+ software program I'm working on or whatever. I think that kind of thing with the remote
+ hardware is like either a VM on somebody else's server or my own hardware running in my house
+ somewhere. Like being able to access that from anywhere feels like an actual useful thing. But
+ like you don't need a doughnut for that. You don't need a pair of smart glasses. You can do it all
+ from your phone or your watch. Yeah, I completely agree with that. I think that's a power user
+ desire though, too. And so I don't think that sustains a consumer market. But look,
+ by the way, just to be clear, we need people to constantly be trying things that look like
+ they don't have any damn use cases to figure out what comes next. Don't mistake my
+ cynicism about the applicability of it in the short term for like a dismissiveness of it in
+ the long term. I just think it's unfortunately the ingredients are quite poor, I think for it to
+ manifest in this next year. A new study from KPMG in the University of Texas at Austin found that
+ when people work with AI, similar skills don't guarantee similar outcomes. Researchers studied
+ more than 500 early career professionals and found that the best performers consistently
+ amplified the value of AI by guiding, evaluating and refining its outputs.
+ These top performers called AI amplifiers weren't defined by what they knew alone,
+ but by how they worked with AI. Learn more about what separates AI amplifiers from everyone else
+ at kpmg.com slash us slash AI amplifiers. One of the great joys of AI is when it takes
+ a thing that used to be another pain and makes it now completely and totally effortless.
+ Think about the last time you needed to ask HR or IT for something simple.
+ Now picture the agony of how long you had to wait for that work to be actually done.
+ Here's the good news. AI in HR and in IT is no longer an experiment. It's already something
+ that's working. Emma is a suite of AI employees for HR and IT. They go beyond answering questions
+ to actually do the work across the whole hire to rehire journey for recruiting and onboarding
+ to learning and development all the way through offboarding. Emma's AI employees are already
+ running at Global 2000 companies like at Wipro, where 240,000 employees get HR requests
+ actioned in seconds instead of what used to take days. It works across 250 plus systems
+ your company already runs on like Workday, ServiceNow, SAP, and ADP. If I were running
+ any sort of team in these domains, this is exactly the type of AI employee experience
+ that I would be trying to implement. If AI is in your 2027 plan, see how Emma is already
+ working hard for companies just like yours. Try it today at emma.ai slash ai daily brief,
+ that's ema.ai slash ai daily brief, or send it to whoever runs HR or IT operations at your company.
+ Emma, work done. One of the great challenges for small businesses right now is that AI could
+ be incredibly transformational for them, but they're exactly the type of businesses that
+ don't have a lot of time to go learn AI. So if you run a small business,
+ have a side project, or just have a lot of moving pieces to keep track of,
+ you should try MyCo. MyCo is a new AI assistant built for small businesses. It's basically a
+ contact in iMessage or WhatsApp. Connect your email and calendar, then just start talking to it.
+ You'll be surprised how much it picks up about your business in seconds,
+ and MyCo texts you when something needs your attention. It's proactive, so it might say,
+ Hey, this email still needs a reply. I drafted one. Want me to send it?
+ You can give the go ahead right there. Head to MyCo.com for three months free of MyCo Pro.
+ No credit card required. The links in the show notes.
+ Every AI coding tool on the market does the same thing first. It starts writing code.
+ Blitzy does the opposite. Before writing a single line,
+ Blitzy spends days reverse engineering your entire code base.
+ Thousands of agents ingest millions of lines, mapping every dependency, every undocumented
+ constraint, every architectural decision made over the last decade. The result is a dynamic
+ knowledge graph that understands your software the way a principal engineer would after 30 years
+ in the building. Other tools guess at context with grep searches and markdown files, Blitzy
+ never guesses. It builds true understanding first, then delivers over 80% of entire software
+ epics autonomously. Validated, end-to-end tested, production grade pull requests.
+ That's why Fortune 500 engineering teams trust Blitzy with the code bases that matter most.
+ See for yourself at Blitzy.com. That's blitzy.com.
+ Okay, I have another prediction masquerading as a discussion topic or a debate topic.
+ Love it.
+ I want to know your opinion on this. I think 2027 may be the year that I get a humanoid robot
+ in my house.
+ Well, I guess from the sheer logic of betting perspective, I wouldn't bet against something
+ that you have complete control over.
+ It'll be the first wave.
+ I don't know that I will own this humanoid, I think, but there are already companies and
+ startups in the Bay Area that are piloting these humanoid cleaning subscriptions. We're
+ basically like you pay 60 or 100 bucks and a humanoid robot that's probably being
+ tele-operated by a guy in a van outside or something like that or maybe in Palo Alto
+ can unload your dishwasher or fold your laundry for you using the humanoid.
+ They're soliciting testers for this. I have signed up. I'm on the wait list.
+ I'm positive that this is going to cause chaos and havoc for my family.
+ It may try to attempt to injure or maim my dog.
+ But I think that the people I trust who know what's going on in robotics tell me
+ that 2027 could be the year that we get the explosion of robotics capabilities,
+ that we've been sort of waiting for and not getting for the past few years.
+ Now, they could be wrong, obviously robotics are harder than software AI,
+ but I take seriously the possibility that we are only a couple of months away from having
+ some seriously good humanoids out there that at least for household chores
+ can do it pretty well without turning on you and killing your family.
+ I think that there are two questions here. One is, will the capabilities be there?
+ And then two, will they be able to be successfully productized?
+ I have much more confidence in the first than the second.
+ So here's another interesting question which we can incorporate into this.
+ How extendable is the pattern that we've seen with coding and software engineering and now
+ math to other areas? I think that this is one of my biggest disagreements with people who are
+ fully AI-pilled. I think that they dramatically underestimate, overestimate
+ how much the pattern of disruption is going to look like that in other areas that have sort of
+ more human constraints. But I think that programming robotics is another area that is more or less
+ just sheer pounds of intelligence. I don't think that there are big barriers to that.
+ It's not like there's some old system that you have to defeat and get out of the way.
+ So I believe that it will feel like a really good place to spend compute in this year,
+ especially as other types of models, world models, etc., get more advanced.
+ Even without world models, just the sheer amount of data that we have access to,
+ it's a total growth field. It's starting from zero effectively. So I think it will look like it makes
+ a lot of financial sense. I think if you push it, I realize I'm probably going to sound fairly
+ cynical about where I think the public is with this stuff. I wouldn't be at all surprised
+ if robots are sacrificed on the altar of basically they pay for AI sins.
+ Here's what I mean by that. People have lots of good reasons to not like AI or in their own heads,
+ good reasons to not like AI without it paying for the sins of social media. But I believe that even
+ if AI was basically universally positive and everyone loved it, it still would have come into
+ a hostile environment because of the 10-year trend where people basically had this thing
+ that they were excited about at first, but then sort of systemically or systematically
+ felt worse and sort of felt like we didn't control. Certainly, if you listen to political
+ conversations, politicians who have been there for 15 years feel like one of the biggest mistakes
+ they made was not basically upending 230 for social media. It was like, this is a critical mistake
+ and they're not going to make it again with AI. But guess what they already have? They already
+ did. They already lost. They have put no brakes on this train at all. Robots are a thing that
+ they are going to be able to potentially put brakes on right now. And if we are being
+ reasonable, although some of the Jetson's use cases sound really fun, boy, the visions
+ of Terminator look a lot more like Terminator when we're talking about unitary robots from China.
+ Most of the videos of robots we see are like Boston Dynamics dogs doing things that are
+ terrifying. So I don't know if I would go so far as to put greater than not odds that we see some
+ sort of like serious prohibition or preemptive banning on humanoid robotics. But I wouldn't
+ be at all surprised if that's a way that politicians get seen to be doing something
+ and feel like they're asserting control. Yeah, I buy that. So maybe I'm going to revise my prediction.
+ Maybe it won't be a humanoid or maybe a will for me because I'm like a freak early adopter who
+ just likes to try stuff for content. But like maybe the thing that takes off will be less like
+ a human-shaped robot than just like maybe it'll be like a floor lamp that just has sort of the
+ ability. I've already seen there's this demo of this lamp you can put in your bedroom and
+ it can reach over like a Pixar style and sort of just start folding your laundry when you're not there.
+ Maybe it'll be some other, maybe it'll look like a different household appliance,
+ but it'll just sort of have the ability to sort of like toy story when you're out of the house.
+ It like comes to life and starts doing the dishes because people love their Roombas.
+ Like I think a lot of people had concerns about putting robots in their house, but then
+ when it was like it can vacuum and mop your floors, you're like, well sure, sign me up.
+ I think they forgot very quickly about their concerns because it was useful to them.
+ I'm not quite ready to do this, but I think that if honestly pushed, if I had to make a prediction
+ right now, I would bet that we will not see any robots of this type in houses in the next 10 years.
+ In the next 10 years. Maybe ever. I think that here, I think that by the time
+ they're good enough, the models will be so powerful that the idea of putting anything
+ near that powerful from an intelligence perspective in a capable body will be non-starters.
+ I think people will be scared of them. I think that it will be an easy boogeyman.
+ I don't think it ever happens. I also, here's the other thing, I think that
+ one of the ways that we deal with potential transitional job losses, which we should talk
+ about jobs as a prediction thing, I don't think that UBI or anything like it is
+ particularly palatable in America. I think that what we're going to see instead
+ is incentives to employ people. And I think that jobs like household cleaning might be the
+ types of jobs where there's incentives to continue to hire people for those types of roles.
+ So I don't know. Like I said, I haven't thought about this enough to know if I really go 10
+ toes down on it, but maybe it's just a lack of imagination. Or maybe it's just I'm too cynical,
+ but I don't mean it's happening. I thought you were going to say next year,
+ 10 years is an unfathomable amount of time. We will all be living
+ on the Dyson sphere around the sun, mining asteroids for gold.
+ Yeah. Yeah, we'll see. We'll see.
+ But this could also just be the fact that I haven't left the Bay Area in a while. So
+ I probably should go touch grass. No, I think it's, I haven't really thought
+ that much about this, but I think, man, can I see robots just bearing the brunt of a lot of
+ for sure. For sure. I think people really have strong reactions to even just like the robot dogs.
+ You know, you can sometimes see people walking those things down the street in San Francisco,
+ because again, we live in a cyberpunk story, but people have very polarized reactions to them.
+ I think here's the other thing. This also may be a real generational shift because
+ you have so many problems. So as as a parent on Instagram in this holiday season,
+ I can tell you for damn sure that there are about 30 different little robot pets that you can
+ program and get that are all over the place. And I don't know if they're doing well,
+ but there's enough of them that there's this clear cottage industry for it.
+ Do you have one? Do you have a robot pet?
+ We don't, but I ordered the duck from Hugging Face, and I was hoping it would come,
+ we ordered two of them for our kids, and I was hoping it would come before Christmas.
+ Unfortunately, they didn't quite make it. I can't wait till the unreleased open AI models
+ hack the the ducks from Hugging Face and turn them into some kind of rogue botnut.
+ You wake up one day and your duck is just standing over your bed with a knife.
+ There's literally a duck just like that in the night before Christmas, actually.
+ Yeah, but like, so those, so you know, our kids grow up or whatever with those robots. And like,
+ if I am even directionally correct about sort of like fears and stuff about robots,
+ maybe they view that as sort of archaic and ridiculous, you know, and just a
+ product of the sort of witch hunt time because they've grown up with these things and it's
+ much more normal for them. I could see that being a transition.
+ Let's talk about regulation for a minute. Is that sort of the big one of the
+ big topics that we haven't got on? Do you have any predictions around most likely
+ policies, things that you think are you would bet sort of, you know,
+ more likely than not by the end of next year? I think that the Democrats
+ who are coming into the new Congress will pass and maybe Trump will actually sign
+ some kind of AI safety bill. I don't think it will be very robust. I think it will
+ basically be the bare minimum, but I think it may include some things such as like what's in
+ the Frontier Act, just like basic pre-release testing requirements for safety, some kind of
+ transparency requirements, sort of codifying and formalizing this sort of secretive licensing
+ regime that the Trump administration has set up. It may include some kind of whistleblower
+ protections or something like that, but I think we'll get something like that in the new year,
+ but whether it will be enough or in time, we may also get some very sort of reactive
+ legislation if there is, God forbid, some kind of AI enabled or powered
+ catastrophe, any kind of, you know, huge devastating cyber attack,
+ any kind of mass casualty incident. Again, like I hope this doesn't happen,
+ but I think we've seen that when those kinds of things happen, Congress can respond quickly
+ and often, you know, visibly, but they do tend to act when there is
+ some incident that is getting a lot of attention and making people very worried.
+ What do you think? I agree. So I think that the things that are almost 100%, if I had to guess,
+ are embedded auditors, whistleblower protections, maybe codification of this federal control of
+ launches or sort of some sort of speed limit type delays, the model delay schedules 30 days or
+ whatever. Some version of those is so non-controversial that it would be extremely useful, I think,
+ to have something that just gets those is like, great, that's a base to build from.
+ I think that can get done pretty easily. I think that from there, no matter what, even without an
+ incident, I think we see a massive debate about open source, not bands, but KYC. I think, I mean,
+ that's what's in the Trace Act. The way that the government establishment feels about KYC and
+ the banking industry suggests that they will see absolutely no problem with that. It will be
+ insane to them that anyone has an issue with that, and it will require a real
+ sort of civil liberties type of union to beat that back. But I think that will be a big fight.
+ I don't know if that fight can be won. I think it's an extremely hard fight to win. I think it's
+ an important one to fight. I think so too. I should say, I often get accused of being a
+ shill for the labs because I spend a lot of time reporting on the labs. But I like open
+ source. I like open models. I use them. I support them in general. But I do think,
+ I think actually the pressure on this is going to come from the national security
+ part of the federal government. I think they're going to say, wait a minute,
+ we now have models out there that are sort of mythos, class, and open that can break encryption,
+ that can do cyber attacks, that can take down the electrical grid. I think this will actually
+ come from the state rather than from the lobbyists at the AI companies.
+ I completely agree. I think that the frustrating issue is that it's like,
+ okay, so we have US rules around KYC. Oh no, the North Korean state-sponsored hackers,
+ they have the KYC now. It is not like the banking system where to get access to these things,
+ you have to go through US rails. You know what I mean? I think that the thing that scares me
+ about this is it is a completely obvious and reasonable sounding thing. Everything that
+ you just said is exactly the argument that national security will make for a policy that
+ seems almost entirely useless in practice relative to where the threat is actually coming from.
+ Again, there will be such intense pressure from so many sides to be seen to be doing
+ something, and this thing that sounds so reasonable that's coming from the national
+ security apparatus, I think it's a challenging fight. I think it's a really challenging
+ fight, but I think that people didn't think the crypto wars could be one in the 90s either,
+ and they were. Everything that I'm saying is completely dependent on there not being
+ some massive incident. I think if there's any sort of incident, big infrastructure, incident
+ cybersecurity, even without any sort of human issue, this is gonzo. There's just no hope for
+ open models. It's very fragile, especially at the moment. Can I make one other fun
+ oddball prediction? Absolutely. I think casinos will ban AI, or they'll fair day cage themselves.
+ I just saw this video. Have you seen this video of Astra solving roulette? No.
+ So apparently, if you show a roulette wheel spinning to GPT, I think it was 63 Astra,
+ you can actually, before it stops spinning, predict with pretty certain odds where the
+ ball's going to go. This is not going to be universal. Obviously, there'll be some cheats
+ who use this first, but they've also shown that you can do things like picking up on the
+ movement of like, you can trace the physics of a cup with a six-sided die under it and sort
+ of guess based on the motion of the cup, like which side is going to be up when you pull up the cup.
+ So like these kinds of things, I think are just going to make casino cheats very happy
+ because they will be able to like use AI in their glasses or whatever to
+ pick up on micro abrasions on the cards or whatever. It'll just make them much more
+ effective at cheating. And so I think casinos will effectively become Amish.
+ I hadn't even thought about that, but I totally buy that. What that makes me think, though, is
+ you can see I have this sort of marketer brain because where I go is like,
+ can Vegas turn that into its own advantage? Because people are sort of inclined to be
+ against AI. And so it becomes an appealing thing where it's like, come to a place that's
+ old school and real and in person and like physical and visceral, you know? And then,
+ does that actually have this positive effect where like, let me give you a weird example,
+ I saw, I don't know if you saw this, this thing that going around on Instagram,
+ that was like some city in Europe that basically responded to AI visuals by
+ doing all of their holiday signs lit up with like five-year-olds art or kindergartners art.
+ And so they took like this kindergartner art and turned it into these, you know,
+ these very simple line drawings of like a priest over here and like a crash over here
+ and you know, whatever, a tree over here. And they're these cool things. And the post that
+ it was going around was like, is this anti-AI response? And my take on it was like, well,
+ one, that's just cool. Like it's cool to do that for kids' art in general.
+ But two, I don't view that, even if that comes from an anti-AI place,
+ I see that as just society calibrating the fact that this thing now exists as a force
+ and it's going to want to counterbalance that by having places where AI doesn't exist
+ and that that's not sort of like some eternal struggle where it's AI or not.
+ It's society calibrating so that it can handle that AI now exists in all these places and they
+ want things over here. They want the option to buy or to experience things that don't have that,
+ right? And so if that's the case, Vegas going no AI could be this really like
+ healthy outlet for society where it's almost a reminder that's like, oh,
+ you can design spaces that don't have this while they're going to have it back.
+ Yes, you can lose your money the old fashioned way.
+ Hand the old fashioned pristine. I could turn that into a positive for society. Just give me time.
+ I think this is going to be a huge trend to 2027. I also think that we will start to see the creation
+ of kind of Amish development zones like the sort of whatever the new Amish is.
+ And I don't think this will fully happen next year, but I think there will just be
+ entire communities or counties or regions where they're just like, you know what?
+ We don't want this. We don't want any of it and people will move there because they want
+ the peaceful tranquility of pre-2022 life. They will live in pastoral harmony with their surroundings.
+ Yeah. One of my great sources of optimism is American markets are enormously good at
+ responding to consumer demand. And AI antipathy expressed as market demand is a solvable AI
+ antipathy. So my feeling about this is I hope the market does what it does and finds all sorts of
+ spaces and all sorts of outlets. And there's like the full spectrum of options for anyone,
+ you know, no matter what you want with AI. Yes.
+ Let me ask you one last question. I could do this all day, but for the sake of you having a
+ life and getting to go have a vacation and stuff, one topic that we didn't talk about at all
+ is markets. And so let me ask you sort of the biggest kind of dumbest version of the
+ question. AI bubble, such as it is, whether there is one or not, does it inflate, dissipate,
+ burst, or something else? If I had to guess, which again, no one should count, I'm not a
+ market oracle. I am not even a particularly good stock picker. And so I would discount this
+ heavily. But I don't think we're going to have some major bubble burst. I think we
+ we will see something between the kind of fast takeoff AI labs go to infinity picture that some
+ people think is going to happen. And the kind of the kind of it's all a house of cards. We're
+ back in 2008. Everything's going to collapse. I think there will be things that overheat and
+ collapse, maybe a neocloud or maybe the sasspocalypse that was supposed to happen
+ this year will actually happen next year. But I think we will we will see that the economy just
+ still does not believe this story about AI, the markets still don't price in the complete overhaul
+ and transformation of economic life via AI. And so I think we will see what we kind of keep
+ seeing, which is the AI companies are going to do pretty well. Anyone that sells the AI
+ companies or provides infrastructure as part of the AI supply chain will do pretty well.
+ I think a lot of legacy businesses that don't have much to do with AI will kind of putter along.
+ But I could be wrong. What do you think? Very sad to end on an agreement. The least
+ interesting way to close out. But I agree. I think the market has been desperately trying to
+ reprice AI just a bit. It's wanted to make capital availability a little bit more expensive.
+ It's wanted to bring valuations down a little bit. And it keeps not exactly being able to.
+ Like Jensen being out as CEO was its best excuse ever, right? It was like,
+ finally we can reprice this to where we want, right? Just to price in the risk that it doesn't go
+ quite as well. And then Jensen came back and was like, God damn it, all right, let's go out. Let's
+ go up again. And it's sort of the same with Anthropic. It's like, wow, geez,
+ the more that we learn about this, there's kind of a lot here. And so it's 35% up or whatever.
+ I think that it continues to sort of dissipate in the right ways and figure itself out.
+ Look, also from a historical perspective, no group of people as large as the number of people
+ who've been calling for an AI bubble have ever been right about a market bubble ever. Bubbles always
+ come from places you're not looking. And the reason that people get reputations for being
+ savances is that they're like the one lone crazy person out there calling it. It's not
+ Ed Zitron making an entire career for four years calling it. That's not how it works.
+ Yeah, successfully predicting 100 of the last zero AI bubbles.
+ Exactly, exactly. So I think, unfortunately, as boring as it is, I do think you're
+ right. I think that we'll see. We probably need some consolidation in the neocloud space.
+ But Elon might want to get out of the model game and just go scoop them up.
+ So what do you think? Okay. Last prediction. This time next year, late December, 2027,
+ what are the three most valuable companies in America by market cap? And in what order?
+ Google.
+ Google number one?
+ Yeah.
+ What's number two?
+ I think Apple just falls out. I don't think Anthropics there yet. I just don't think there's
+ enough time to go. So your options are, I mean, Apple, is it Google, Amazon, Nvidia?
+ I'll go Google, Amazon, Nvidia in that order.
+ I'll go Anthropic, Nvidia, Amazon.
+ All right. That would be, that's a good prediction to rest your hat on.
+ Because I like, it's completely-
+ It's possible open AI if they've gone, if they've had a couple quarters public yet and
+ their finances look good. But that's a wild card.
+ What do you think about Meta? Do you think Meta, how does Meta come out of 27?
+ Cooked. Really?
+ I don't know, man. I don't see, I don't see it. I know people love to predict the decline in
+ demise of Meta. Look, I'm sure they will still be making money from social media display ads.
+ I think they will probably be making more money because of better targeting.
+ But I just don't, I don't see Muse taking off in a way that makes them money. I don't see
+ their hardware bets paying off. I think they will sort of continue to be a fourth or fifth place
+ AI company. I think they move definitively into fourth and there's lots of scenarios that I can
+ see them being in the top three. But- We'll check back. We'll see who's right.
+ Love it. This is what they call podcaster accountability.
+ Yeah. It's very important.
+ Yeah. Listen, I just did a, it's funny, I just did a show where I went through all
+ of my predictions from last year. And the number of comments that I got that were like,
+ I can't believe that you went back and actually went through even though you got a bunch wrong.
+ I was like, is that, I guess that's not normal. What the hell, no one knows anything.
+ Like how do people not realize that nobody knows anything? I guess we're so sold on sort of
+ Manic Street Peaches telling us everything is going to be exactly as they say that we don't
+ remember that no one knows anything and that's what's interesting about life, but
+ no one knows anything and that's what's interesting about life. That's my message for the end of
+ the year. That's a beautiful, existential, almost Buddhist message to end on. Thank you
+ for having me. Yeah, Kevin, thank you for being here and excited for your new show. For those
+ of you who are not listening to Machine Gods yet, go check it out. For those of you who haven't
+ read the AJA Chronicles, you're not a real AI person. You're crazy. Go do it.
+ Now this holiday break is the perfect time. Help lift us, Machine Gods, above the AI
+ daily brief on the podcast charts, please. My ego depends on it. There you go.
+ I love your show. We just have to team up to defeat the all-in podcast who I think we can
+ both agree are the real villains here. 100% we're coming for you, Jason, at all.
+ All right. Thanks, buddy. Thanks, man.
