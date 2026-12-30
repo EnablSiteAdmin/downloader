@@ -1,0 +1,388 @@
+ The way we use AI at the beginning of this year is very different from the way we're
+ using it at the end of this year. In this episode, we're looking at all of those big changes
+ in a way that hopefully also provides some best practices and a guide for how to think
+ about using AI heading into 2027. The AI Daily Brief is a daily podcast and video about
+ the most important news and discussions in AI. All right friends, quick announcements before
+ we dive in. First of all, thank you to today's sponsors, KPMG, Robots and Pencils, Super Intelligent
+ and Blitzy. To get an ad-free version of the show, go to patreon.com.ai-dailybrief or you can subscribe
+ on Apple Podcasts. And if you want to learn more about sponsoring the show, send us a note at
+ sponsors.ai-dailybrief.ai. Now, as I was thinking about this end of year episodes,
+ one of the things that really stood out that felt incredibly important to cover
+ was just how different the actual usage patterns of AI are, especially now there is
+ so much crazy news on a societal and economic level that it can be distracting from the fact
+ that for a lot of us, the whole point on a weekend week out basis is just to keep figuring out how
+ to use these tools to do whatever it is we want to do better. And when so many things change
+ as fast as change this year, it can be a bit hard to keep up. So let's talk about some of
+ those broad pattern shifts and what they might mean going forward. The first one is one you've
+ heard me bleeding on about all year, which is the shift from typing to voice. There are a
+ couple things that go into this. First of all, voice is just a massively faster medium.
+ Most people can talk two, three even four times faster than they can type. This becomes especially
+ important in the context of directing and coordinating multiple agents across multiple
+ project streams. And you can tell in terms of the emphasis of where the labs were,
+ that this has been a really important shift for them as well. Not only have you seen
+ them spending more resources on better voice recognition experiences, they're actively
+ designing voice based command and control into some of their core platforms. Open AI has
+ recently released Skydive as a great example of that. 2027 is I believe the year to just give in
+ and start to see where using voice to coordinate might be a better fit. And if you can bring yourself
+ to talk to your computer as you're sitting down in front of it, start by using mobile.
+ We'll talk about mobile in just a little bit, but I think an increasingly large portion
+ of our work, because it is about initiating and coordinating agent efforts,
+ will be able to happen on the go and voice is a perfect medium for that.
+ Next up, perhaps the most obvious shift, 2026 was the year that we finally saw the
+ shift from assistant to agent. This has been the thing that people have been waiting for
+ basically since chat GBT came out, and people started walking all the way through the
+ implications of these tools. Still for a long time, all the way up really until this year,
+ a huge portion of people's use was with what you might call assisted AI. You initiate an AI
+ to go do some research for you, you have an AI look at and improve an email. Agents bring
+ with them more autonomy, more ability to take on longer and more complex projects.
+ And what's interesting and what's clear heading into 2027 is that even those assisted use cases
+ are increasingly still running through the agent flow. We'll talk about personal
+ agents a little bit later, but personal agents are basically an agent way to get at
+ those assisted use cases. And so in many ways, I think there is no more important
+ and fundamental shift for this past year than the one from assistance to agents.
+ Next up, one which I am blissfully thankful for when Claude code came out in the beginning
+ to middle of 2025. It was really for developers. It lived in the terminal,
+ which was a interface or really a non interface that primarily developers were comfortable with.
+ And even heading into this year, as opus 45 came and unlocked more agent coding use cases,
+ and more people who weren't software engineers came to using things like Claude code,
+ there was still a huge emphasis on working in the terminal. You can go back and look at
+ a variety of AI influencer posts from the beginning of 2026, just waxing poetic about
+ using the terminal. I was always a bit more skeptical, although I did eventually cave and
+ got familiar and comfortable with using the terminal as a core way of doing my work that
+ involved building things. However, it has been to my great relief that the industry has moved
+ fairly dramatically from the terminal to actual user interfaces that make even more of these
+ advanced use cases much easier, much more user friendly, and more than anything more
+ viable to run multiple of them at the same time. Related to that in the first quarter
+ or two of this year, when you were using things like Claude code and codex,
+ a lot of it was happening locally on your machine. It was interacting with folders on your
+ computer, which is something that as a non engineer, I hadn't done for, I don't know, years.
+ Up until the beginning of this year, I hadn't popped out of the cloud for something like a
+ half decade or more. And so it was a little strange and involved a bit more coordination
+ than was comfortable, frankly, to have to interact with local file systems. That's
+ especially the case when I've got two or three different computers that I'm using
+ at any given time, based on where I am and what I'm doing. Now, there is still some lingering
+ local that's happening. Many experiences and codex, for example, default to local in a way that
+ I really wish they didn't. But by and large, everything is shifted back to the cloud,
+ with anthropics experience being exemplary of this. No longer do I have to think about
+ things like remote access in the same way that I used to, I get to just interact
+ with everything from anywhere, exactly the way that I want. Now, it should be noted that
+ the local experience has not gone away totally and remains an option. But for the
+ average user, and perhaps even the average power user, we are comfortably back in
+ cloudland. One big mindset and practical shift that happened around the middle of
+ the year was the one from token maxing to token efficiency. And boy, this happened fast.
+ Token maxing had a week or two in the sun, but it was significant in what it said about
+ the transition between the assisted and agentic era in a way that I think is
+ worth recognizing. Basically, 2026 rolls around, Opus 45 is there, then GPT-52 follows,
+ and you've got Cloud Code and Codex, and all of a sudden, everyone is using code and
+ software to do work that is way outside of software engineering. That opens up not
+ just new efficiencies in the work that people were already doing, but the ability to
+ take on orthogonal and new and different types of work that was never possible before.
+ In that environment, companies were really excited to push their people to see what
+ they could do to be more ambitious. And that's where the token maxing idea came from.
+ There was this very brief window where companies were using the amount of tokens
+ that an employer was going through as a lucid, real proxy for their AI usage.
+ Obviously, as we know from Good Heart's Law, as soon as something becomes a target,
+ it ceases to be a good measure. But more than that, companies learned extremely quickly
+ that the cost paradigm that was shifting along with this, specifically from seats to tokens,
+ meant that almost immediately they needed to get people into the efficiency mode as well.
+ Now, a bunch of our other transitions get into that, so we'll leave it there for now,
+ but RIP token maxing, we hardly knew ye. Part alongside the push for token efficiency,
+ and also in part due to the fact that we just had more and more complex use cases that involved
+ putting more complex systems together, this year saw a big shift from thinking in terms of single
+ models, i.e. what is the model that I use, to thinking in terms of multiple models, i.e.
+ for each particular use case or part of a larger workflow, which model is best suited for
+ that particular type of work. This is that implications for a lot, including how we receive
+ new models. It used to be that every model launch just asked the question,
+ is this now the new default best model? Now the questions are much more about what that particular
+ model is good for and how people might want to think about integrating it. What's interesting
+ is that the single to multiple model mode is happening not just between the labs,
+ but also within the lab's core products themselves. To take the example of
+ Claude projects, which will come up again in a minute, it has a very specific perspective
+ on which models should be used for the coordination and planning,
+ versus which models are better suited for different types of work that get spun up on
+ threads. I think heading into 2027, one of the things that will be a relic of the past
+ is the discreteness of the question of is this new model the best one,
+ as we just look for ways to use anything that's valuable or that offers something different,
+ whether it's a capability set or a different efficiency equation.
+ Next up, we have one that was a hard transition for the open-claw lovers,
+ but which probably looking backwards was completely inevitable.
+ I'm calling it the shift between handcrafted agents to preset or mass produced agents.
+ Allie Kamiller has been recently posting about this on places like LinkedIn and X,
+ where she was one of those folks, like myself, who spent a bunch of time at the beginning of the
+ year building teams of agents. Handcrafting and customizing and specifying them,
+ using MD files, digging into open-claw, running them on separate machines,
+ and over the course of the year, all of that kind of went by the wayside
+ for the agents that simply got integrated into the core harness experiences of the big labs
+ like Claude and Chatshipy T. Now I still contend that the folks who spent a bunch of time
+ working with open-claw early in the year were in a differentiated position to know how to make
+ the best use of agents, even when the interfaces for interacting with them got much simpler.
+ However, one thing that I do think should be a subtext for this entire conversation
+ is frankly the reasonableness of, with a lot of these changes,
+ not feeling like you have to learn everything right away,
+ but simply waiting for a couple months for the interface to change and update
+ and be more useful without as high a barrier to entry.
+ Very related to that last one, we had this idea at the beginning of the year
+ of building agent teams. I did whole episodes about my open-claw team
+ where I had the chief of staff agent, and I had these research agents,
+ and I had these content production agents, and then I had these other types of agents,
+ and you could find any number of those basically in any medium where people were talking about AI.
+ The paradigm as it's evolved is a bit different. Instead of these standing
+ agents that have one specific purpose, everything is moving now
+ towards an anchor set of coordinator agents and the on-demand fleets,
+ or what some people still call swarms of sub-agents that they can spin up if and as they're needed.
+ This I think also reflects another broader lesson that there is a natural pattern,
+ one which by the way I think is inevitable and unavoidable, of having our first attempts at
+ organizing agents, mirroring human organization before we figure out the differences and the
+ ways to unshackle ourselves from those constraints based on how agents are different
+ from people. Closely related to this is I think one of the paradigms that for me
+ has most fallen by the wayside is the idea of agents as digital employees,
+ and by that I don't mean the concept of agents doing consistent and repeated sets of work. I think
+ that is obviously true and that is happening more than ever. What I mean is the idea of Jim from
+ accounting sitting next to mycroft the digital agent from accounting where mycroft has some very
+ clear specific well-defined role that they do in and out all the time. Certainly that is
+ happening somewhere and every time I bring this up I get responses from people who are
+ still operating within this digital employee paradigm and it works for them and if so great.
+ I think broadly speaking though the better analogy for the way that agents have evolved
+ is digital firms. So instead of thinking about hiring an agent to do a particular type of work
+ it's more like you're initiating a relationship with a consulting or engineering or implementation
+ firm that can bring to bear as many bodies as it needs for the particular problem that can
+ be staffed up and staffed down at will that can be constrained by resources or time or goals
+ and that theoretically can pour just an absolute ton of energy on it more than anyone individual
+ could until the work is done. I basically think about my quad as a whole slew of digital firms
+ that are waiting to be told what their next project is. Next up we have a couple that are
+ more human interaction patterns and in some ways these things just fell out of the changes
+ that came from all these agents. I don't want to overstate this one but I do think there
+ has been some amount of a shift from computers to mobile as voice interfaces have been better
+ and as more of our work has shifted from doing things to initiating our coordinator agent to
+ go spin up fleets of agents to do those things the more we can start to coordinate all that work
+ via mobile. Different people are farther along in their journey with this and I don't think it's
+ a strict either or but I would say that one of the greatest satisfactions of my work life this
+ year is the increasing the amount of work that I can do while hiking or walking outside
+ thanks to this broad shift. Related to that is a bit of a shift from distinct work to
+ persistent work and this to be clear is not unequivocally good in fact it's actually creating
+ its own set of challenges. More than ever there is no real done at work. One of the things that
+ fries people most with AI is the knowledge that if they only took a little bit more time to initiate
+ their agents those agents could be working even when you as a person cannot. How many of you
+ listening to this have the experience of feeling like you need to carve out a few minutes before
+ bed to make sure that any of your long duration projects are actually working at that time
+ and feel really frustrated if for example some permission came up after you fell asleep
+ that meant that that whole set of work didn't get done. I had this happen on Thanksgiving as I was
+ trying to get a how we got here episode edited because of some permission setting that I hadn't
+ seen before I fell asleep on the night before Thanksgiving I didn't have the eight hours or
+ whatever it takes to build and render a bunch of animations and the only slot that I had
+ available for that on a very tight deadline was that morning to do the review and so I
+ had to shift a whole set of things around. Now why I say this is not necessarily a good thing
+ it just is a thing is that while there's a ton of opportunity in the persistence of work
+ it also is going to require us to develop new norms on an individual and organizational level
+ so that we don't just all completely lose our minds.
+ A new study from KPMG in the University of Texas at Austin found that when people work
+ with AI similar skills don't guarantee similar outcomes. Researchers studied more than 500
+ early career professionals and found that the best performers consistently amplified the value of AI
+ by guiding evaluating and refining its outputs. These top performers called AI amplifiers weren't
+ defined by what they knew alone but by how they worked with AI. Learn more about what separates
+ AI amplifiers from everyone else at kpmg.com slash us slash AI amplifiers.
+ Something I keep coming back to on the show is how fast this industry moves models change tooling
+ changes what's possible changes sometimes in the course of a week all of which makes the big
+ consulting deliverable the grand plan and the huge deck look built for a world that holds still
+ robots and pencils built its delivery model to match the pace of the industry
+ they're an applied AI consulting partner and their approach frontier delivery
+ starts with the business need then sends small senior forward deployed teams to meet it
+ think of it as getting in the river instead of drawing a map of where the river used to be
+ and every release makes the next one faster and your team smarter if your AI roadmap keeps
+ getting longer without getting more real that's worth a conversation head to robotsandpencils.com
+ slash a ideally brief and book an AI briefing if you want to up your AI and agent game in
+ 2027 check out super intelligence trainings at be super.ai no matter where you are whether
+ you're racing to catch up building agentic leadership and discovering how to do more than
+ you ever thought possible or if you're an AI champion for your organization and helping shape
+ the way that others learn AI as well super intelligent has a program to match these programs
+ were all designed by a combination of myself and frequent adb guest new far gas bar and she is the
+ leader so if you have ever thought to yourself damn that new far is smart this is a way to get
+ some direct training from her find out more about all of this at be super.ai let's see
+ deeply understands your code base before it writes code here's the first place that
+ pays off security in the age of AI vulnerabilities don't live in isolation they live buried inside
+ millions of lines of interconnected code we're patching one thing quietly breaks three others
+ that's why surface level scans fail blitzy starts from its knowledge graph of your entire
+ application identifies and surfaces CVEs across the full estate proactively recommends patches
+ and can execute the PR each fixes grounded and how your systems connect and validates
+ are nothing new breaks and the knowledge graph dynamically updates keeping you ahead
+ of an ever accelerating threat landscape one blitzy customer resolved 21 active CVEs across
+ six core microservices in four days zero compile errors every validation scan clean months of
+ planned work fixed in less than a week security remediation grounded in real architectural
+ context at the speed of compute harden your code base at blitzy.com that's blitzy.com
+ one of the obvious big shifts that is being driven by all the labs is the idea of personal
+ agents as the core coordinator experience across everything I talked earlier in this
+ episode about how even the assisted use cases now run through your dot or your duet or your
+ muse and as ubiquitous as these have started to become I think we're still very much at the
+ dawn of what this personal agent experience is going to be the biggest clear pattern so far
+ is the labs pushing us to have closer to a single point of contact as a more manageable way
+ to interact with the entire universe of things we're doing with AI and I do think that that
+ is something that's going to stick alongside that there is a real personal and professional
+ blur right now even this term we use personal agents I think most people that are using their
+ dots and duets don't necessarily have strict lines between the personal side of that usage
+ and the professional side of that usage in the same way that our brains don't necessarily
+ strictly divide and segment our life up in that way for some folks they do but for a lot of us
+ it's all just kind of one big mess of the stuff that we're doing part of the reason that I think
+ there is such a push for the personal agent coordinator type of paradigm is that it's better
+ naturally suited to that sort of personal and professional blur and it can do the organization
+ on the backside for us so that all we have to do is ramble at the thing and it can help us
+ get whatever needs to get done done without worrying whether it's professional or personal
+ one change that I think will in some ways have been much to the chagrin of the AI talk
+ fluencers who are constantly posting their best practices for using AI often by the way just as
+ a sincere attempt to help others is that I believe that we've gone from a period of careful context
+ management to something that can be generously called YOLO there were so many techniques
+ and tricks and tactics for files and systems to help transport your context and now everything
+ is just aggregated over time learned through projects managed by these coordinator agents
+ and living inside the harness and while yes there are still some very advanced users
+ I can feel new far cringing over here as she listens to me talk about this one
+ who actually do sophisticated context management and I'm sure get gains from it
+ for a lot of the rest of us the natural settings of the harness are kind of just
+ taking care of this which brings us to our next change the primacy of models versus the
+ primacy of harnesses even up to the end of last year the big question for folks was about which models
+ they were using for things and while that hasn't fully changed obviously we care a lot like I said
+ before about which models are good at different tasks the harness has in many ways started to
+ become an even more important consideration or at least one that has more implications for how
+ we absorb new opportunities tools and models what I mean by this is that if you are primarily
+ a codex user versus a claud user the cost of switching between those two is going to be higher
+ than the cost of transitioning out models within one of those you will very frequently here at this
+ point people talking about how when a new model comes out from the company that doesn't make
+ their harness rather than going and using that company's native harness that just pipe into
+ that model via API even someone like me who uses both codex and claud I still have set up
+ claud to interact with open AI models via API because it is my primary workspace and so I needed to
+ just have access to everything and for as much as I was just saying that careful context management
+ has shifted to yolo part of why it has shifted to yolo is the amount that we've simply handed
+ over to the harnesses one implication of that though is a bit more harness lock in because
+ I don't manage my context as carefully as I might have six months ago I'm a little bit
+ more stuck where all that context lives which in my case is going to be claud I don't know
+ exactly how I think the whole harness scene evolves I don't know whether it's good advice
+ for example to just pick one and really stick with it I do know that the selection of harness
+ and dialing in that harness for your use matters a lot more than it used to
+ and I think that that's going to continue the next one is one that I don't necessarily
+ want to overstate because it certainly reflects my experience but I'm not sure how broad it is
+ and that I would call moving from many services to consolidation at the beginning of this year
+ I was frequently using mid-journey and manis and gen spark and all sorts of different tools
+ and increasingly most of the things that I'm interacting with are coming in through the avenue
+ of apis and mcps into my core harness for example I am a big foul dot ai user but I don't think
+ other than setting it up for the first time or managing token budgets and auto refills I've
+ ever signed in to foul I think in general we are seeing a bit of a consolidation around the
+ core experiences of the harnesses that the labs have provided and I would anticipate that continuing
+ which is going to be a hard road to hoe for a lot of the services out there
+ although I do hope that they figure out ways to continue to provide differentiation
+ such that competitive pressure keeps up just for the sake of competition if nothing else
+ somewhat similar to the idea of context shifting from careful management to yolo
+ another one that you've definitely heard me talk about before is a shift from folders to
+ mono threads mono threads started to be possible towards the beginning of the year
+ as the labs figured out better compaction strategies that allowed them to compress the
+ conversation as it happened so that you didn't have to do a bunch of transitioning context from
+ one session to another you might remember if you did my early courses that a lot of what we talked
+ about was how to build good handoff files between sessions that is more or less a relic of the
+ past now because of the advances that the labs have made in allowing you to exist within a
+ single project or a single session but this trend has gone beyond just compaction strategies
+ and has moved into an entire interface style which is honestly best exemplified by what projects
+ initially meant in clod versus what they mean now although very confusingly both still exist as
+ options the first version of projects in clod was basically a folder system where there was
+ shared context shared files but basically it was a folder of different sessions and this
+ is a good way to organize things I had a folder for a idb I had a folder for super intelligent
+ I would often have folders for discrete projects that were complex and had a lot going on
+ more recently though clod has been pushing instead for this approach where instead of a
+ folder it's a single long mono thread where you're interacting primarily once again with
+ the coordinator agent that then manages threads which are the equivalent of the sessions of the
+ past now this is a much better fit for the way that I work but given how chaotic and disorganized
+ it can feel I'm going to be interested to see how broadly it gets adopted and whether the
+ labs feel like they have to continue to offer some version of the folder type of organization
+ as well I would certainly say if you haven't yet it is very much worth creating at least one
+ project of the new style in clod so you can see how this mono thread paradigm works from a business
+ model perspective we already talked a little bit about the fact that we've kind of gone from a
+ seat based paradigm to an api based paradigm this has obviously been the case for firms which
+ is why token maxing had such a short window but this is also the case for individuals yes
+ individuals are still fighting the fight to get as much as they can out of their seat based
+ subscriptions but most of the power users at this point that I know have developer or
+ console or api accounts right alongside those and have whatever harness they're using wired
+ to be able to use any model and any tool in any service from wherever their core interface is
+ even if they also have those subscriptions this has also been necessitated by the
+ fact that a lot of the top end models like fable 5 2 right now can pretty easily and quickly
+ run out of usage credits leading to people to need to buy overage for their normal sort of usage
+ one of my most popular shows of the year was the show where I gave a bunch of ideas
+ for where you could use html and websites instead of previous artifacts like pdfs and spreadsheets
+ and I think that does represent a broad trend it's not that pdfs and spreadsheets have gone away
+ but the interactivity the dynamism the expansiveness that html and other types of
+ software artifacts enable has made them a default choice for way more work than was
+ the case at the beginning of the year it is very rare at this point that I'm sending
+ someone a deck that's just a standard pdf as opposed to a web page unless they have explicitly
+ said for some reason or another they don't want to interact with the web page or they need it in
+ that pdf format but even with that it is basically incidental at this point to ask you
+ how to translate in the best way possible whatever your web or code based artifact is
+ into those more standard old formats this is another one where if you haven't tried this
+ yet I would give yourself a challenge of for a week asking every time you need to output
+ something try to turn it into some code based project or a website or something like that
+ instead of whatever you might have reached for before in 2026 I do believe that we saw
+ the real emergence of personal and ephemeral software and these I think are two slightly
+ different things personal software or n equals one software is basically anything
+ where you build yourself a little application that allows you to do some work that is
+ completely customized to your particular needs where we're seeing this in a lot of cases
+ is individuals or small businesses or startups where there is maybe some option for the type
+ of software they need but it has way more features than they need or where the number of different
+ users means that if they did have specific feature requests they know that they would be
+ so far down the queue that they couldn't realistically expect they would ever come around
+ I don't think we've yet seen the mass shift of big companies off of sass
+ but certainly the dynamics around individual and small company use cases are changing
+ very very quickly ephemeral software is a related but slightly different category
+ where people are often discovering that there are use cases for building software
+ that never would have been cost efficient before but can be now because it's okay if
+ it's jettisoned or discarded after it's used for me this comes up when I build something
+ as a companion experience to a particular website obviously in the world where I
+ would have had to work with a developer on that it never would have made sense
+ but now it's totally different anything both of these types of software are going to do
+ nothing but expand in the way that we use them finally in this section two big mindset
+ shifts that I've talked about from creator to director and manager and from creator to editor
+ the first one I think at this point is pretty well trodden territory that we are increasingly
+ instead of doing the work managing and directing agents that do that work for us
+ for many this role has been a bit easier to embrace than the one we'll talk about next
+ you are thinking at a higher order now you are designing the output you want
+ setting whatever guardrails are required and then letting agents go to all the
+ challenging busy work what I think has been harder for people to embrace and
+ certainly one that I have worked on very carefully is the shift from creator to editor
+ for a lot of the second half of this year it was easy for me to feel like the amount of time that
+ I was spending pruning improving iterating on or generally editing the output of AI
+ with some weird externality and an annoyance I've now come to understand
+ that for a lot of what I do it's simply the cost of doing business because of AI
+ I get to build these extensive companion essays alongside how we got here episodes
+ there is no world in which I could be the creator of those assets if creator was the only paradigm
+ available to me I would simply not do them but the cost of allowing AI to be the creator for those
+ things which is the thing that allows them to exist is the cost of the time that I have to
+ spend editing them so that they are not slop for me it's easier to carve out and appreciate
+ that time when I treat it as just part of the job rather than something annoying that maybe
+ one day I might not have to do now the next handful of shifts are ones that I think are still
+ emerging the first is agents using computers for us certainly this has been a huge emphasis of the
+ labs and computer use on virtual machines is a lot of what has enabled agents to be as powerful as
+ they are right now still I think that labs have a sense that there's going to be a much bigger
+ transition than we've already experienced so far in moving from us manually managing our devices
+ to agents doing it for us certainly things like skydive suggest that but I think that that
+ is still very emergent and not everyone is fully on board I don't exactly know where
+ I'm going to land when it comes to this but it is going to be something to watch in the coming year
+ another emergent category is one that I've been talking about a lot if the very end of 2025
+ unlocked coding and building software for everyone the models at the end of 2026
+ have unlocked video 3d and games for everyone as I've said before I don't believe that those
+ use cases even in their democratization will be quite as widespread as coding which is sort
+ of a keystone use cases that unlocks everything else and can be integrated into every other
+ use case but I do believe that people will spend a lot of 2027 experimenting with how to use video
+ 3d and games as part of their work in ways that would have been unimaginable even a year ago
+ now one that I believe has not yet come to fruition and I wouldn't even consider emergent
+ yet is the shift from individual agents to team agents at the beginning of the fall I talked
+ about why team agents were the next big thing and it still does make sense to me on some
+ intuitive level that given that our work falls into broadly speaking two categories work that
+ we do on our own and work that we do with other people that a team agent paradigm with agents
+ that exist in the space between different people's work rather than just within the silo of their own
+ individual work feels inevitable and yet at the same time there is vanishingly little in that
+ right now now I don't know if that's just because we're early or because AI is cleaving
+ the world into the advanced users and everyone else and that gap is becoming such a chasm that
+ the individuals are just doing on their own the work that teams used to but it is one
+ that I'm certainly going to keep an eye on because I still have to think that some interactive
+ agent paradigm has got to be a part of the mature ecosystem the last shift is one for all of us to
+ embrace heading into the next year more than even before the biggest constraint in 2027 will be
+ the level of our ambition we are all blessed right now with unimaginable superpowers that
+ just a few years ago would have seemed like complete magic the more that we can stretch
+ ourselves to constantly think bigger and ask what the even crazier more ambitious
+ more pie-in-the-sky version of something is I think the better our experience with AI is going to be
+ I cannot wait to see how much this has all changed a year from now as we head into 2028
+ but for now that's going to do it for today's AI Daily Brief. Appreciate you listening or
+ watching as always and until next time peace
