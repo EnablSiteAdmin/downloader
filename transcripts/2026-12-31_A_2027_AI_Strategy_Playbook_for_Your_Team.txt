@@ -1,0 +1,2407 @@
+ The opportunities, stakes, and challenges of AI are doing nothing but going up as we
+ head into 2027, and today I've brought back NewFar Gaspar to provide a set of questions
+ and an AI template for how your company can think about AI heading into the new year.
+ The AI Daily Brief is a daily podcast and video about the most important news and
+ discussions in AI.
+ All right friends, quick announcements before we dive in. First of all, thank you to
+ today's sponsors KPMG, Parallel, Super Intelligent, and Blitzy. To get an ad
+ free version of the show, go to patreon.com slash aidailybrief, or you can
+ subscribe on Apple Podcasts. And to learn more about sponsoring the show, send us
+ a note at sponsors at aidailybrief.ai. All right, NewFar, welcome back to the
+ AI Daily Brief. We are continuing, not even to end, we're no longer going to call
+ it end of year coverage. We're going to call it 2027 planning and prep coverage
+ instead. But we are talking today about companies, enterprises, and everyone's
+ trying to figure out how to use AI as an organization heading into next year. And
+ I am excited to have you here to talk about it. I'm excited as well. And
+ by the way, even if you are managing just a team, I think that you will
+ find a value in the discussion that we have here. Yes, awesome. All right,
+ so we're going to have you lead this. Obviously, it comes out of a lot of
+ experience. I will inevitably have lots of thoughts that I want to
+ introduction share as well. But why don't you kick us off?
+ So sure. And again, thank you for having me here. A topic that is very
+ near and dear to my heart and to make it as practical and actionable as
+ possible. What I decided to do is to structure the 2027 planning into a
+ list of 10 questions that I think every company and every team should
+ answer in order to be ready for 2027. And I believe that eventually your
+ answers should fit one page. And we will provide you at the end, a companion
+ page to help you run the exact same process that we will walk you through.
+ And to set the stage for the discussion today, where I see 2027
+ going is to become a testier for AI. Because I think that for many
+ companies and individuals, AI is now an established part of how they
+ work. And I think that the hype and some of the previous ways that companies
+ used to make decisions is giving way to more difficult ROI questions. I
+ think that because costs went so much higher in 2026, and a lot of
+ overhyped promises did not materialize for many companies. CFOs and
+ CEOs and other leaders and investors are rightfully asking many
+ questions. And I think that calls for a more mature and realistic and
+ grounded planning for 2027. I don't think that you should not be
+ ambitious. Not at all. You should be very, very ambitious. But I think
+ that your goals should be much more tied to the business outcomes.
+ And that based on everything that we've learned over the last few
+ years, you should be much more established with how you design
+ and plan for 2027. The entire episode will be focusing more on
+ where the leaders are and companies that are where I think
+ companies should be at the end of 2027. But even if you are
+ behind and I'll give you some indicators to understand that you
+ are behind, I think that you will understand where direction we're
+ headed and all of the questions will be very relevant. So we will
+ show them up later. But before we do that, I want to express where
+ I think that we are at the end of 2026 and to give some
+ background for the plan. First thing that I'm seeing very
+ clearly in many companies is the value gap. We are seeing
+ this proportional value between what individuals are seeing or
+ smaller teams or smaller companies versus company level
+ impact. That's because Battle Next Shift saved times filled up
+ again with other work, not necessarily work that moves the
+ needle. And it's also very hard in many cases to find where I
+ contributed and where not. We're also seeing what we
+ discussed in a full episode on the long lost art of thinking
+ or the output that is going much faster than how well and
+ people are willing and able to check it. And we see a lot
+ of review fatigue, generic output and people signing off on
+ thinking across the board. We're also seeing a lot of
+ investment in decision and there is a lot of uncertainty around
+ future headcount and org chart because of macroeconomic as
+ well as AI implications. And many companies are very slow to
+ make the decisions accordingly. And that's also in the
+ background. We're also seeing and there was a very active
+ chatter recently on companies and individuals waiting for the
+ next model to perhaps solve the challenge that they don't want
+ to try and solve manually. And now so they're willing to
+ postpone some of the harder problems to be only tried when
+ more able technology materializes. We're also seeing a
+ lot of FOMO on which gets companies to change tools, but
+ also on the vendor side, some of them especially the
+ smaller younger ones are not necessarily the most stable
+ sometimes they change and it's harder to make investment
+ decisions with all of that at play. And we're seeing a lot of
+ dependency and a lot of uncertainty and I think it's
+ very timely around the labs, their decisions, their guardrails,
+ of course, everything that we've seen with governments, I
+ think that a lot of the cyber risk has yet to be very
+ clear if we're able to mitigate so lots of worries and
+ dependency in the background. And lastly, and you talk
+ about it a lot, we're seeing a lot of the gap growing
+ rather than shrinking between the individuals and
+ companies that are ahead and people that are behind. So
+ that's the setting the stage. I want to pause here for a
+ minute because something that I've been thinking about a
+ lot is almost every other year from 23 on we were
+ having some version of the same conversation at the
+ end of the year when it comes to AI in the
+ enterprise, it was how much is it adopted? How many
+ use cases are being used? What are the challenges
+ there? How much are people thinking about ROI? I think
+ that this year it has just been completely blown to
+ pieces in some ways. It is a totally, I mean, none of
+ those challenges have necessarily gone away, but the
+ new set is so much more complicated. I think it's
+ creating a lot more paralysis in some ways. Part of
+ this is the shift to agentic, which really just
+ changed the gap between your best users and your
+ non-users is so different. I don't think that there's
+ been any sort of clear path to translate these
+ individuals who can potentially now do the work
+ of 10 previously into team-based processes. In
+ fact, when I was looking at, I was doing an
+ episode about trends and ideas for next year. When
+ it came to team agents, which is something that
+ I had done a whole show about coming into the
+ fall, I basically said I don't think that I
+ can really put it on there because I don't see
+ any momentum towards that like practically right
+ now. So anyways, there's all these challenges
+ that I think make it an even weirder moment than
+ we've had in the past and that make all of the
+ kind of old heuristics around ROI discourse and
+ things like that. It's just I think you have to
+ throw them out of the window. And so I'm
+ excited to have these set of questions because I
+ really think that companies need to almost go
+ back to the beginning and rethink their
+ strategy from the ground up. If you're
+ running off of a 2024 AI plan that hasn't
+ been updated, I think you are perhaps just as
+ lost as a company that's doing nothing right now.
+ Yeah. I agree. I do think that some of the
+ solutions are, as you say, very first principles
+ thinking and the way you use to think about
+ business forever and ever. And you just need
+ to implement some of these thinking principles
+ on AI. And some of them are completely
+ different ways of thinking and much radical
+ way of planning than what we used to do. So
+ we'll try to cover all of them and see
+ whether we agree on most of these.
+ Awesome. I'm excited.
+ Good. So before we go into 2027, I did
+ want to try and give you a map of where
+ different companies are. And for many
+ companies, the various stages where
+ perhaps they are in AI match what they
+ did every year. So I called what most
+ companies did in 2025 the established
+ year. Acceleration was 2026 and value
+ was 2027. And reaching it is the test
+ for the year, even if you are behind.
+ And even if you will see how I map the
+ things you're saying, hey, I'm a year
+ behind, that's perfectly fine. You can
+ very easily accelerate because you can
+ learn from the mistakes and the
+ experiment of others. You don't need to
+ have a three year process to get to
+ where we are. You can definitely move
+ through the steps faster. You can
+ probably skip some of the mistakes as
+ well. For example, the duplication
+ that many companies are experiencing,
+ some of the chaos that many companies
+ are experiencing, there are some playbooks
+ that you can adopt in order to move
+ faster. If you are behind, what I will
+ show is the catch up map for you.
+ So what I refer to as established is
+ where the company builds the basics.
+ It writes an initial AI policy, as
+ Nathaniel said, you probably need to
+ write your AI policy again or make
+ sure that it still stands. And at
+ this stage, companies should have
+ given everybody access to an AI tool
+ and build AI literacy for all. And this
+ stage is basically done when all three
+ are in place. Even if you are in the
+ established step, many of the decisions
+ and the considerations that we will
+ show are still relevant for you.
+ Then in 2026, I call it the acceleration
+ year, where people move from basic
+ literacy to more of the proficiency.
+ Most people in your company should be
+ able to use our build agents and
+ they experiment a lot. And companies
+ in 2026 from where I sit primarily saw
+ or measured value around the usage and
+ output, how many agents were built, how
+ many people were using, how many tokens
+ and so on. And not as many companies
+ were focused on the business value.
+ The acceleration phase is done when
+ all three things are true. People can
+ use our build. They have the way to
+ share what they build with others
+ and the core systems connect to your
+ AI tools under clear guidance. So that's
+ in a high level. It lays the ground for
+ the value year that is 2027. So if you
+ don't have even these three things in
+ place, you definitely need to get your
+ act together around that. And I think
+ that in the acceleration year, companies
+ were more willing to spend tokens as
+ a learning fee. But it also has some
+ downsides because usage, as we're
+ seeing, does not necessarily equal
+ value. Usage does lead to innovation,
+ does lead to more proficiency, but it
+ does not have a direct correlation to
+ value. And grassroot innovation often
+ brings a lot of duplication, a lot of
+ local results that are great, but do not
+ add up to the company level from a value
+ perspective. And you also see in many
+ cases a lot of shadow AI that is a usage
+ of AI that is not governed at all and
+ not intended. Review fatigue and
+ bottlenecks that are shifting and
+ thereby are not necessarily driving
+ the results that we imagine. Often
+ some of those are at the root cause
+ of the gap between the expectations
+ and the reality. And lastly, we want to
+ take you in 2027 to the pursuit of the
+ year of the value with greater
+ technology, strategy, usage maturity,
+ and what you build being more pointed
+ at driving business results. I think
+ that the funding and the decision
+ everything should be measured around
+ that. And you measure outcomes rather
+ than outputs or inputs. And I believe
+ that the success in 2027 will be
+ where I shows up either at the top line, the
+ bottom line or both. And of course in
+ many cases to the key performance
+ indicators, KPIs for each and every
+ business unit. Together we will probably
+ need several parts. You will need
+ business goals with measures. You will
+ need budget that you can justify and
+ not just for the sake of usage. You
+ will need clear criteria for what goes
+ on the roadmap of the big things
+ that you build or buy. And you will
+ need a stance on who gets to build
+ what. You will also need to have
+ your agents fully connected to the
+ core systems on top of verified
+ knowledge. And you will need to redesign
+ some or most aspects of work in order
+ to get to the very ambitious results
+ that many companies want to get. And you
+ need the people to be ready for
+ everything that we're doing. So we're
+ kind of setting the bar quite high.
+ And you would also want and that's
+ important to place the people within
+ the relevant places strategically.
+ Meaning where you need the human
+ judgment because of risk regulation
+ or quality or judgment. That's where
+ you place them and you take them out
+ of the loop where they don't matter.
+ Meaning that you are intentional about
+ where people stand versus autonomous
+ work. And for the rest of the episode
+ what I was planning to do is walk
+ you through the 10 different
+ questions that will get you to plan
+ 2027 accordingly. I want to start
+ with question one. And the question
+ one starts with kind of an
+ understanding of where do we stand
+ and what do we need to stop start
+ and continue in 2027. First of all
+ I want you to start with a one
+ pager of 2026 and decide on the
+ activities that move the needed and
+ ones that don't. Before you do that
+ even take a look at the maturity
+ stages that they just shown you and
+ put your company on the map. If you
+ have some elements that are missing
+ from the establish or acceleration
+ phases make sure that you first
+ tackle those because those are
+ table stakes in order to get to
+ where we believe that you should go
+ in 2027. And if that's the case
+ and you have some gaps your first
+ act is to create a catch-up plan. How
+ do you get to where the leading
+ companies are in 2027 as fast as
+ possible given what you know about
+ your own company. And of course no
+ matter what you do make sure that
+ it's tied to business results and
+ goals as well. Then look at what
+ did not prove its value in 2026 and
+ I'm sure that many individuals and
+ companies have things that they
+ experimented with that are no
+ longer relevant. Nathaniel mentioned
+ the policy but sometimes it's the
+ agent or the capability that you
+ built early on and now is no longer
+ valid. Maybe it's the first thing that
+ you tried and just didn't work well
+ or ended up being way too expensive to
+ maintain versus the value that they
+ drive. Some cases the result is
+ because of the technology was not
+ mature enough and maybe just try
+ again once the next generation of
+ models is ready. Sometimes it's
+ because of poor change management that
+ you didn't drive the results and
+ sometimes it was just not the
+ right thing to work on so
+ distinguish between those. The two
+ things that usually serve
+ companies list is in-house built
+ software that was overly complicated
+ and you end up having way too many
+ people having to maintain it and
+ stuff and support it and so on. I'm
+ not saying not to build in-house, I'm
+ saying not to build in-house
+ things that the ROI does not
+ justify the in-house build and the
+ the other thing is a lot of
+ duplicated effort where you're
+ seeing that across the company you
+ created many very complex
+ solutions that do basically the same.
+ Also I want you to on the flip side
+ study the teams that got the
+ disproportionate value from AI
+ that also resonates with what you
+ said before that some people it's
+ almost unfair the advantage that
+ they have. We also see these islands
+ within companies so the teams that
+ do get the disproportionate value
+ from AI you need to understand
+ why what's happening there has they
+ have they changed something do they
+ have a different way mode of
+ operation that others can mimic or
+ maybe they are just so good that
+ they need to be put front and
+ center or get more funding to go and
+ do that and expand their impact.
+ If it's just something to learn then
+ replicate and create the same
+ operating model in other places.
+ Some of the highest value solutions
+ that I've seen came from teams that
+ either tackled business challenges
+ that created growth. For example
+ I've seen great solutions of agents
+ that handle the long tail of
+ customers that nobody has the
+ bandwidth as part of the go-to
+ market team to handle them and all of a
+ sudden they had a lot of autonomous
+ sales that really moved the top line.
+ Other examples of things that work
+ well is where AI experts truly did
+ joint ventures with the business
+ owners and they were able to drive
+ the change and get much more
+ concrete results that are both
+ technology and business led and
+ perhaps and even most importantly
+ ones that manage the capability
+ that they built like a product.
+ So they were thinking about what
+ to build. They had clear ownership.
+ They made sure that the quality
+ stays on par and that the total cost
+ of ownership justifies the investment.
+ The trap in this question or in
+ these topics is to turn the map
+ into an audit that takes month.
+ So I'm not by all means saying
+ go and do a process that will take
+ you weeks or months at a time to
+ assess where you are.
+ I want you to do a very quick
+ process here but that you have an
+ initial map of directionally
+ where you're headed and what you're
+ not going to do anymore.
+ I think the piece that really stands
+ out to me is one that would be
+ very easy to overlook is dividing
+ what didn't work into categories
+ of why it didn't work.
+ I think that could be enormously valuable.
+ One of the biggest challenges
+ for everyone right now
+ that just structurally individuals
+ are better suited to solving
+ for themselves than organizations
+ of any size are for themselves
+ is the difference between using AI
+ to do the old stuff in a faster
+ or better cheaper way
+ versus totally new processes,
+ totally new outputs that are
+ enabled by AI.
+ And it's not in either or
+ but there is so much inertia
+ pointing organizations,
+ especially the larger they get
+ at the first of efficiency AI
+ of doing the same stuff
+ that understanding
+ if there are efforts
+ especially towards new things
+ what was it that was driving them back?
+ You would predict that there's going
+ to be a higher fail rate
+ on the new things
+ the new ways of using AI
+ that sort of opportunity AI
+ that there would be on efficiency AI
+ and so understanding
+ what it was about those things
+ so you don't throw the baby out
+ with the bathwater
+ I think is enormously important
+ and quite quite difficult to do.
+ And once you double click
+ in many cases you realize
+ that the root cause is not
+ what you initially expected
+ so that's a very important analysis to do.
+ A new study from KPMG
+ in the University of Texas at Austin
+ found that when people work with AI
+ similar skills
+ don't guarantee similar outcomes.
+ Researchers studied
+ more than 500 early career professionals
+ and found that the best performers
+ consistently amplified the value of AI
+ by guiding, evaluating
+ and refining its outputs.
+ These top performers
+ called AI amplifiers
+ weren't defined
+ by what they knew alone
+ but by how they worked with AI.
+ Learn more about what separates AI amplifiers
+ from everyone else
+ at kpmg.com slash us slash AI amplifiers.
+ Today's episode is brought to you by parallel
+ web search built for AI scale.
+ Your AI agents are only as good
+ as the information they can find.
+ Parallel gives them the live web.
+ They can search, read full pages,
+ run deep research
+ and watch for changes with sources.
+ It's the fastest, most accurate
+ web search built for agents.
+ Results come back as fast as 200 milliseconds
+ quick enough for live products.
+ Companies like Harvey,
+ Notion and Rogo
+ all run parallel in production
+ at volumes where accuracy
+ can't be second best.
+ Sign up and get $80 in free credits
+ at parallel.ai slash aidb.
+ That's parallel.ai slash aidb.
+ If you want to up your AI and agent
+ game in 2027
+ check out superintelligence trainings
+ at bsuper.ai.
+ No matter where you are
+ whether you're racing to catch up
+ building agentic leadership
+ and discovering how to do more
+ than you ever thought possible
+ or if you're an AI champion
+ for your organization
+ and helping shape the way that
+ others learn AI as well
+ superintelligent has a program to match.
+ These programs were all designed
+ by a combination of myself
+ and frequent AIDB guest
+ Newfar Gaspar
+ and she is the leader.
+ So if you have ever thought to yourself
+ damn that Newfar is smart
+ this is a way to get some direct
+ training from her.
+ Find out more about all of this
+ at bsuper.ai
+ Here's why most legacy modernization
+ projects fail.
+ The AI doing the work
+ can't understand code bases at scale.
+ It sees a small slice of context
+ examine syntax
+ and misses years of decisions
+ distributed across the global
+ application ecosystem.
+ Blitzy solves this the way it
+ solves everything.
+ Grounded in your code
+ before any migration begins
+ Blitzy's agents reverse engineer
+ the entire legacy system
+ into a persistent knowledge graph.
+ Every dependency every constraint
+ every piece of tribal knowledge
+ that used to live in one
+ engineer's head.
+ From that understanding
+ Blitzy autonomously executes
+ language migrations
+ framework upgrades
+ and monolith to microservices
+ transformations
+ all validated end to end.
+ One Blitzy customer modernized
+ a 10 million dollar monolithic
+ insurance stack in 16 weeks
+ against a 137 week baseline
+ with coding agents
+ that's 9x compression.
+ Retire technical debt
+ while accelerating your roadmap
+ see how at Blitzy.com
+ that's blitzy.com
+ So let's go to the second question
+ and this one is
+ how or what ambitious
+ but attainable business goals
+ do we set
+ and more importantly
+ or as importantly
+ how do we measure them
+ because I think that
+ you have to set business goals
+ that move your core
+ as I said your core
+ business indicators
+ and the measure is your impact
+ on the top or bottom line
+ or whatever your company cares
+ about the most
+ and it needs to be connected
+ or what you're doing
+ needs to be connected
+ enough to either
+ usage and build volume
+ date rack adoption
+ and
+ R and potentially should only be used
+ if at all
+ you continue using them in 2027
+ as leading indicators
+ rather than the thing
+ that we're doing too
+ because we don't adopt AI
+ for the sake of using AI
+ we adopt AI because
+ we want to be better
+ in our business
+ and as you regularly say
+ there is a huge opportunity
+ in 2027
+ to be so good at that
+ that you create a gap
+ from your competitors
+ and that's part of the
+ opportunity here
+ so that's the main topic
+ you can
+ keep looking at productivity
+ or efficiency
+ as some of the things
+ that you're pursuing
+ as you call it efficiency AI
+ but I think in many cases
+ you definitely need to also
+ look into setting
+ ambitious goals
+ in other places
+ so
+ and by the way
+ another thing that often
+ is very important here
+ is sometimes to even create
+ a constraint
+ or like a very hard goal
+ for your employees
+ like saying something like
+ we will support
+ 30 more customers
+ without increasing the headcount
+ or we will give
+ every customer a much more
+ delightful personalized experience
+ with the same headcount
+ or we will produce
+ two x products
+ in the same time frame
+ or we will do the same work
+ at 50% of the cost
+ but some of them
+ as you hear
+ are more efficiency oriented
+ some of them are growth oriented
+ but if the team realizes
+ that you mean business
+ and that these goals
+ are hard
+ but not like
+ I heard a leader
+ telling the company
+ we're gonna deliver 100x
+ over the next few quarters
+ and then they looked at
+ them and say
+ come on man
+ and we're not gonna
+ deliver
+ we're a large and encumbered company
+ we're not gonna be 100x
+ but if he were to say 2x
+ then perhaps they would have
+ find the way to get there
+ so the reason why I push very hard
+ to set the goals and mean them
+ is because in some cases
+ that's the only way
+ to really drive the local efficiencies
+ into measurable goals
+ otherwise a lot of the local efficiency
+ is just being absorbed
+ by shifting bottlenecks
+ or time filling up
+ the work in
+ or work filling out the time in other places
+ I want you also to decide
+ how to measure
+ and how much to invest
+ in the measurement process
+ it's a difficult thing
+ and often you will want to work
+ with a finance expert
+ and find sometimes
+ surrogate ways to measure
+ like A, B testing
+ with and without
+ agents doing the work
+ or compare agents
+ versus humans
+ or find ways to truly
+ project the value
+ even if you cannot track it regularly
+ in other cases
+ you will use testimonials
+ to measure the value
+ as a proxy and surrogate way
+ in other cases
+ you can use the measurements
+ that you already run
+ and assume that
+ any for example sales uplift
+ is because we injected
+ a lot of AI to the sales process
+ if you're not sure
+ whether AI should be attributed
+ all of the uplift
+ you can always discount
+ and attribute part
+ of the uplift in sales
+ but as much as possible
+ try to measure that
+ in the way you measured work
+ because we're no longer playing
+ we want to make it
+ serious part of the core businesses
+ I also want you to not forget
+ the people
+ there is a very popular term
+ that is being mentioned again
+ and again in R&D organization
+ we're going to become a software factory
+ and I think for many
+ developers hearing
+ that they are now a factory workers
+ gets them to cringe
+ and feel very badly
+ about their position
+ so don't forget that
+ employee and customer satisfaction
+ is still part of what we want to
+ make sure that is in place
+ so I would encourage you also
+ to make sure that the moral
+ is not going down
+ because I've seen companies
+ where the results were quite nice
+ and then employees felt as if
+ they are part of a factory
+ they didn't like the work
+ they either resigned
+ or just with morals being down
+ the velocity goes back down
+ so don't forget the people
+ and make sure that you don't
+ assume that usage is value
+ that's a trap that I've seen again
+ and again
+ and I want you to avoid it in 2027
+ Maybe this is too abstract
+ but I think an interesting shift
+ that you're trying to say
+ that you're framing in terms of
+ attainable like focusing on business goals
+ as the sort of metric
+ is can we officially declare the death
+ of use case based thinking
+ when it comes to AI
+ everything is a use case
+ it's going to be everywhere
+ it's going to be completely
+ across your organization
+ and in a world where AI
+ is totally ubiquitous
+ across all functions
+ and a huge portion of tasks
+ the only thing that makes sense
+ from a measurement standpoint
+ is ultimately business goals
+ not sort of measures of inputs
+ which is usage of AI
+ and things like that
+ It feels like we've been on
+ that trajectory for a while
+ but maybe 27 is the year
+ when that becomes sort of the standard
+ I think part of what we said at the beginning
+ that agents are so much more capable
+ and so much more prevalent
+ directionally leads that way
+ and we do expect an exponential growth
+ of the technology
+ I think that you will agree with me
+ I think that sometimes
+ use case based value measurement
+ will still matter
+ especially if it's a moonshot
+ or something that is
+ like the part of the revolution
+ or the growth that you're pursuing
+ but eventually I agree
+ like AI is the business
+ and thereby it needs to be measured
+ as part of the business
+ that nuance is why the enterprises
+ hire you and not me
+ because I'm just
+ I'm good for the keynote
+ that gets everyone angry
+ and fired up
+ Moving on
+ the next one will be the budget
+ right we can talk about return
+ all day long
+ but we need to fund
+ for the value to materialize
+ and obviously it's like
+ literally the million dollar questions
+ of what does the AI budget need to cover
+ I'll try to do my best
+ I'll urge you to also add your
+ five cents
+ I'm sorry all of my analogies
+ are money
+ and then together we can be
+ directionally wrong
+ and laugh at ourselves
+ so I think that as you said
+ the budget for 2027
+ you need to decide what it covers
+ beyond the individual tools
+ a few thoughts from what I've seen
+ first of all in companies
+ with token cups and budget limits
+ I've seen people oversensoring
+ themselves
+ so be sure that the budget
+ does not handicap
+ your people will get them
+ to go backwards
+ instead of forward
+ with what they're building
+ using and the value
+ and that's something
+ that I've seen repeatedly
+ people are starting to
+ go back to using AI
+ only when they have to
+ or as an extended Google
+ rather than being ambitious
+ with their experimentation
+ and building
+ and what they're doing
+ because they're afraid
+ of meeting their budget
+ and the token cup
+ I think that every time
+ someone reaches their budget cap
+ if you have them
+ it's a very meaningful conversation
+ because if they ran out of AI budget
+ because they misused the tools
+ or they did work
+ that does not move the needle
+ definitely you should teach them
+ how to get more out of their tokens
+ but if they reach their cap
+ because they build amazing things
+ that's great
+ let's encourage them
+ and make sure that others
+ are doing so as well
+ so find a way to give this
+ more delicate messaging
+ even if you are more budget
+ constrained with AI
+ the other thing is that
+ because the technology is hunger
+ for tokens is growing
+ even if you are a bit behind
+ I think that you should factor
+ in easily at least 50% more
+ perhaps than what you spent
+ in 2026
+ and some people will sweat
+ with what I'm saying here
+ the other thing
+ that I want to make sure
+ that you are including
+ as part of the budget
+ the cost for the people
+ who build, enable and support AI
+ my rough marker again
+ and I'm trying to project here
+ is that unless about
+ between 5 to 10% of your head count
+ is invested in building
+ maintaining supporting AI capabilities
+ and infrastructure
+ it's probably not going to be
+ sufficient in 2027
+ to move as fast as what we're
+ saying that you should
+ you can probably get there
+ with flat head count
+ by just moving people around
+ from other jobs
+ there are many roles
+ that perhaps are no longer needed
+ now that AI can do a large
+ portions of the work
+ so you can just allocate
+ more people for being
+ AI builders for their company
+ or for their team
+ and because individuals spend
+ varies a lot to buy role
+ I've looked at the data
+ currently what I'm saying
+ is that the median per
+ employees ridiculously low
+ it's around $15
+ but once you go into coding
+ agents or people who are
+ actually using and building
+ agents the numbers go around
+ to $150 per employee
+ and for the heavy users
+ we're talking $1500
+ per employee give or take
+ so some numbers
+ to give you a ballpark over it
+ is
+ I want you to avoid the trap
+ from policing the caps
+ so tightly or setting the budget
+ so tightly that you stifle
+ innovation and you go backward
+ as we said before
+ feels like one
+ on this budget front
+ one area of easy alpha
+ to use an overly
+ reductive and silly term
+ is a skill that is not as hard
+ to develop as some other
+ AI skills is matching model
+ and effort level with task
+ and I think one thing
+ a lot of organizations
+ have already put this in place
+ but it is so standard
+ I think still for people to
+ just crank whatever model
+ they have to the highest
+ setting the newest model
+ every time for every task
+ and one of the ways
+ to make budget go way
+ farther is to just not do that
+ right
+ to actually understand
+ and last year at this time
+ I think that advice would have
+ run a little hollow
+ because we were just at the
+ frontier of models
+ like opus four five
+ unlocking new capabilities
+ now it really is a meaningful
+ portion of tasks
+ that can be done on medium
+ or sometimes low
+ or sometimes a model
+ that's one generation ago
+ even I'm thinking
+ even in the context of a firm
+ that hasn't done
+ any sort of routing
+ or anything like that
+ but just we're deciding
+ like which model to use for what
+ again of all the things
+ that are hard
+ getting people to take the time
+ to run a couple tests
+ write this document
+ make this deck
+ with that model versus this model
+ is the difference worth the cost
+ I think that could be a valuable use of time
+ good okay
+ so with budget in mind
+ we can move to the roadmap
+ the question under the roadmap
+ will be what do we build
+ what do we buy
+ and what waits for the next model
+ as we said before
+ some companies and individuals
+ are rightfully pausing
+ things that are overly ambitious
+ assuming that
+ when we have the next generation of
+ of GPT or Claude
+ or Gemini
+ we will be resolving that
+ from the get go
+ so we don't need to
+ scaffold around that
+ I think that you have to sort
+ the 2027 roadmap
+ into these groups
+ where I would continue to build
+ in 2027
+ will be on the two ends
+ on the one end
+ the things that are
+ gonna be delivering
+ competitive advantage
+ so even if this is a very complex build
+ one that will require
+ a lot of maintenance
+ enhancement and support
+ and perhaps rework
+ if it's a competitive advantage
+ definitely consider building that
+ on the other end
+ definitely everything that is
+ like software capabilities
+ for yourself or for small teams
+ one that is primarily low risk
+ and the hyper personalization
+ will add a lot of value
+ these are definitely the things
+ to continue building in-house
+ I want you to buy
+ when either you don't have the skills
+ or the funding to maintain it
+ does not justify the in-house building
+ and also if you're about to
+ directly compete
+ with a well-established vendor
+ that will probably move much faster
+ than you can regardless
+ of your company size
+ also pause and think
+ whether it's worth building in-house
+ if every generation
+ of the vendor feature release
+ which we know are very frequent
+ is basically gonna be
+ raising the question of
+ should you just move to
+ buy that from a vendor
+ and as we said before
+ make sure that as you make the decisions
+ you count the total cost of ownership
+ including support, maintenance
+ and continued improvement
+ and always companies are
+ very very optimistic about these costs
+ and they never account for them enough
+ so take some buffers there
+ and I think that some work
+ is definitely worth doing now
+ for the things that you either tried
+ and you know that the technology
+ is not quite there
+ or you have some very ambitious things
+ that according to the benchmarks
+ on what is well known in the industry
+ it's not ready
+ you can still get your context ready
+ your processes
+ and your proprietary knowledge
+ such that once the technology matures
+ then you can kind of go all in very quickly
+ the trap in here
+ is to build in-house
+ what you end up
+ that you should have brought from the get-go
+ and I want you to also make sure
+ that Roadmap has a clear owner
+ whether it's at the macro company level
+ or at the individual team level
+ a lot of what I'm seeing in companies
+ is lack of direction in this area
+ where there is no clear vision
+ of where it is that we're going
+ with what we're building
+ and everything is very opportunistic
+ and idea-based
+ which is great
+ but also have someone kind of steering
+ especially when the investment
+ in the build is quite high
+ One sort of nuance here
+ that I've been thinking about a lot recently
+ is some of the answers
+ to these questions
+ about build versus buy
+ I think might have
+ comparatively more diversity of answer
+ based on organization size
+ specifically I think that
+ smaller organizations
+ frequently have to buy software
+ that was not designed for them
+ that has way more features than they need
+ and comes with a price
+ where they can't pay less
+ to not use some of those features
+ and that's where I can see
+ some amount of this
+ sort of shifting off being valuable
+ I think that all of the concerns
+ about cost of maintenance
+ and people's time
+ are still really valid
+ and I think
+ people's probably default assumption
+ should be to stick with vendors
+ if it's sort of reasonably priced
+ maybe use the sort of changing tithes
+ to try to get better deals
+ but I have seen
+ we just did a case studies
+ of Christmas thing on the show
+ and a lot of the successes
+ followed a pattern
+ slightly smaller organization
+ building a piece of software
+ where the available SaaS options
+ were not designed for organizations
+ of their size
+ and came with too bloated
+ with too many features
+ and too many barriers to entry
+ in terms of learning
+ and the one other thing
+ that was interesting is that
+ those
+ the successful implementations
+ tended to have come from an individual
+ who built it for themselves first
+ and then slowly scaled it
+ for the rest of their team
+ so it wasn't like some team wide initiative
+ to go replace something
+ it was one individual who
+ built it for themselves
+ and then figured out
+ what it would take to scale to others
+ so anyways
+ all of these recommendations
+ come with the asterisk of contextual
+ to your specific organization
+ in terms of size
+ and what you do
+ and level of technical awareness
+ but I think this one in particular
+ has a really wide array
+ of what the right answers are going to be
+ Yeah and skills
+ Yeah I agree
+ All right next one
+ who gets to build
+ and that's actually a great continuation
+ to what you just said
+ I think that you need to have a stance here
+ and that's of course
+ also maps to governance
+ and say it out loud
+ you also
+ have to give the builders
+ a clear path to production
+ and that's often something that I see
+ is lacking in many companies
+ several options
+ on how to build
+ or how to distribute
+ the labor of build
+ I am seeing more and more
+ that some version of forward deployed engineers
+ whether they're in-house
+ or outsourced or whatever
+ but ones that work closely
+ with the business units
+ work very well
+ of course you can completely outsource
+ when you don't have the skills
+ or you can have a central AI team
+ doing a lot of the building for you
+ you can also go federated
+ where a central team takes over complex work
+ once it gets to be overly complicated
+ but until then it's being built
+ by the business units
+ and you can of course
+ go fully democratized and build
+ let everybody build very widely
+ with the right infrastructure
+ I do think that in many cases
+ the full democratization
+ has not proven itself in companies
+ because when everybody builds
+ nobody is accountable
+ for what gets built for others
+ so I do think
+ that some kind of a central AI teams
+ or people who are more
+ let's call it focused on
+ owning the AI is very important
+ I also see on the flip side
+ that complete ownership
+ of a central AI team
+ does not work
+ because in many cases
+ the value
+ or the specific slice
+ at the hands of the business owners
+ so having some kind of
+ ivory tower AI team
+ that is not talking well
+ to the rest of the company
+ has not proven itself as well
+ a few more things
+ that I want to say here
+ is that a big trap
+ in production here
+ will be to build
+ things that are so heavy
+ or have such a complex
+ governance process
+ that nobody can ship
+ for example
+ I've seen one company
+ where there were 20 different gates
+ before someone could put
+ anything in production
+ and in such a setup
+ you can imagine
+ how many solutions
+ got productized
+ close to zero
+ so I want you to
+ put the guardrails
+ but make sure that they are not
+ overly there
+ and lastly
+ I want you to make sure that
+ building within your
+ governance and guardrails
+ and so on
+ is also the easy
+ and the right way to do that
+ because otherwise
+ if it's not easy
+ to work according to your standards
+ then people will start
+ building a shadow AI
+ and things that are not governed
+ so make sure that you have the
+ infrastructure and the foundation
+ which is what we're going to cover
+ immediately next
+ the thing that also
+ is delightful
+ and works well
+ and easy to build
+ because otherwise
+ nobody will use that
+ so moving to
+ what infrastructure
+ and knowledge foundation
+ do we invest in
+ here I want you to decide
+ what you find
+ such that agents and people can build
+ on company data safely
+ the bare minimum
+ has two parts
+ the first one is the ability to
+ build and deploy agents
+ and applications
+ that connect to your core systems
+ that's like the bare minimum
+ and you will be surprised
+ how many companies don't have
+ an infrastructure that let
+ individuals and even
+ professionals build like that
+ the second is the knowledge foundation
+ and it covers
+ how work gets done
+ and the official access
+ to the company data
+ the one that they exist in
+ databases
+ the data itself
+ like the official company data
+ has to be verified
+ because one wrong number
+ that spreads into everything
+ built on top of it
+ is a huge problem
+ you also need to evaluate
+ what people build
+ so make sure that evaluation
+ is easy
+ and as part of the processes
+ and the infrastructure
+ for people
+ when they're building
+ and once people productize
+ whatever it is an agent
+ the capability and application
+ those have to be monitored
+ for cost
+ for equality
+ for usage and for value
+ companies that have good
+ evaluation practices
+ and monitoring
+ are probably the most AI
+ forward that they've seen
+ company without it
+ have both a lot of incidents
+ as well as
+ they are significantly slowed down
+ because it's very hard to iterate
+ and
+ with how fast everything is moving
+ you have to be able to
+ iterate quickly
+ so that's an important part
+ of the infrastructure
+ if your data is still
+ closed for AI
+ or undocumented
+ 2027 is there to finally fix it
+ if it's an official company data
+ the experts
+ like the analyst
+ and the data experts
+ need to be in charge
+ when it's business knowledge
+ the business people
+ needs to be in charge
+ and I want you to avoid the trap
+ of making it
+ into an overly complex process
+ of a company brain
+ that will take
+ 10 years to establish
+ or a data lake
+ that
+ nobody will have the energy
+ to continue building
+ because
+ the everybody will find a work
+ around until it's there
+ so investing that
+ but proportionally too
+ how fast everything is moving
+ into the
+ like your business criticality and so on
+ all right
+ so
+ the next question will be
+ which work do we redesign
+ and what happens to roles
+ and I know that this one is near and dear to your heart
+ I think that in 2027
+ you need to decide
+ how you redesign the work
+ such that
+ bottlenecks are resolved
+ as much as possible
+ because a lot of the
+ value gap that we've seen in 2026
+ can be attributed to bottlenecks
+ just shifting to other places
+ without a clear resolution
+ and then you need to decide
+ what that means for roles
+ and the ratios between roles
+ within a company
+ and the overall headcount
+ I think that in 2026
+ two groups
+ that got the highest value from AI
+ one was the
+ young girl companies
+ small startups
+ one that were
+ built AI native
+ or were able to
+ iterate on
+ the way they work very quickly
+ during the year
+ because they were not as encumbered
+ by others
+ the others
+ were the companies that have already started
+ to not think about
+ their traditional org chart
+ or as you said before
+ to bolt in AI
+ onto old shaped boxes
+ and hope that it will drive
+ the business value
+ but ones that were primarily thinking
+ about
+ what business goals are we trying
+ to accomplish
+ and as such
+ how do we redistribute work
+ do we
+ have the exact same
+ handoff between
+ roles
+ in many cases
+ the answer is not
+ and we need
+ fewer handoffs
+ and we need to perhaps
+ have slightly different roles
+ I don't think that companies
+ should become
+ individuals doing the entire work
+ on their own
+ with just a bunch of agents
+ I think that's still
+ having some kind of a brainstorming
+ or the ability to have
+ multiple perspectives
+ when the work is critical
+ still matters
+ but I do think that a lot of the way
+ we used to do work
+ is very tied to human limitation
+ and in many cases
+ that should not be the way
+ that we're thinking
+ so we definitely need to
+ put especially
+ critical processes
+ ones that we know are moving the needle
+ because we're value driven
+ into a one pager
+ and realize
+ which of the existing handoffs
+ can be completely changed
+ or removed
+ and what does it mean
+ about the work chart
+ or the work chart if you want
+ in some cases
+ that requires some radical changes
+ that are not easy
+ or nice to have
+ but those are
+ a necessary step
+ to drive the value
+ and part of what you need to put
+ in front of you
+ a typical trap
+ will be to make some changes
+ that just shift the battle
+ next to the next team
+ and then the next team is
+ moving the overall impact
+ on the company down
+ because they have not
+ changed as well
+ so it also needs to be
+ a process that doesn't just
+ look at micro versions
+ of your company
+ I also think
+ and I'm bringing the elephant
+ to the room
+ while there is a lot of uncertainty
+ and I'm by no means
+ an advocate
+ for a head count reduction
+ but I do think
+ that these discussions
+ need to happen now
+ ideally in where I sit
+ you just need to
+ think about
+ what other growth opportunities
+ what other tasks
+ freed up individuals
+ and roles
+ will need to take over
+ for example
+ if you don't need
+ as many analysts
+ have them become
+ and AI builders
+ that accelerate everything
+ for everyone
+ but if you don't have
+ the discussions
+ and paint a pleasant
+ and clear picture
+ to your people of
+ if you're completely redesigning
+ the work
+ what will be
+ the work going forward
+ they will find
+ anyway that they can
+ to slow you down
+ or stop what you're trying
+ to do
+ because of job security
+ this is one where
+ I'm extremely sympathetic
+ to the difficulty
+ of this inside
+ big companies
+ startups love
+ talking about the idea
+ that they're building
+ a plane
+ in the skies
+ it's flying
+ but
+ massive organizations
+ trying to change
+ org structure
+ while everything is happening
+ is enormously difficult
+ I'm interested to hear
+ if you've seen any
+ really strong
+ and particularly replicable
+ examples
+ for where an organization
+ has successfully
+ actually changed
+ part of their org chart
+ without changing
+ everything all at once
+ I think what
+ one thing that I'm
+ interested to see
+ or I think I might
+ look towards
+ if I was an organization
+ would be
+ building on your point
+ trying to start
+ with a net new process
+ first
+ in a net new area
+ right
+ so
+ there's
+ every organization
+ has some list of
+ 10 to 100
+ to infinity things
+ that they would have
+ liked to do
+ or they would like to do
+ or new opportunities
+ that they want to pursue
+ that just aren't
+ quite important enough
+ because they're unproven
+ or they have risk
+ or whatever
+ that they don't
+ end up doing
+ or always get kind of
+ kicked down the field more
+ I think that there's merit
+ in starting
+ something brand new
+ in those areas
+ because there's nothing
+ to replace
+ and I think it's the replacing
+ rather than even
+ the new way of working
+ that's going to be hardest
+ but
+ like I said
+ I'm interested to see
+ if you've seen any
+ replicable examples
+ of some
+ an organization
+ that successfully
+ transition part
+ of their organization
+ to a totally different way
+ of working
+ as opposed to just
+ rebuilding raw
+ fresh from the ground up
+ yeah
+ so I have seen
+ I'm sure you will
+ not be surprised
+ that where I've seen
+ results and changes
+ like that will be
+ are in the organizations
+ because as we know
+ coding is probably
+ the most mature use case
+ so what you're seeing
+ is changes
+ both to how
+ design product
+ and engineering
+ are working together
+ as well as
+ changes to the ratio
+ some organizations
+ now have
+ perhaps more of the
+ product people to
+ because they focus more
+ on deciding
+ what to build
+ and the rest
+ is more able to build
+ to be built quickly
+ by agents
+ that are able to code
+ in other places
+ there is a lot of
+ much more closed
+ connected work
+ or either everybody
+ is building to
+ together
+ and even though
+ there are some nuances
+ all of them can contribute
+ to the code
+ and in other organizations
+ one that are more radical
+ they even
+ created just
+ almost one role
+ as an engineer
+ that can also plan
+ or a product
+ that can also build
+ so
+ this is probably
+ where you're seeing
+ the biggest shift
+ to date
+ but I do think that
+ directionally
+ they prove
+ both the
+ aches and the challenges
+ as well as
+ the fact that it is
+ feasible
+ yeah
+ yeah
+ it's super interesting
+ I think this is
+ one of the goals
+ that I have for the show
+ next year
+ is to
+ bring in
+ more
+ examples
+ that are sort of
+ in the middle of happening
+ rather than just
+ complete
+ and
+ backward-looking
+ I think one of the challenges
+ with case studies
+ is
+ by the time they get
+ put to a state
+ where they've been approved
+ for pushing out
+ the circumstances
+ have totally changed
+ they're no longer
+ useful for others
+ who are trying to learn
+ what's much more useful
+ in some ways is
+ when a new thing happens
+ understanding
+ how that thing
+ is being implemented
+ or if it's being implemented
+ or what challenges
+ are people seeing
+ so we'll try to
+ cover this a little bit better
+ but it's hard to get people
+ to be willing to talk about
+ these sort of vulnerable things
+ as they're in the middle of
+ happening
+ and fail publicly
+ potentially
+ yeah
+ good
+ all right
+ we're making progress
+ I think this is
+ an important one
+ and that
+ the question here
+ will be how much autonomy
+ do we want
+ sometimes it's process
+ by process
+ sometimes it's
+ overall directionally
+ but I think that
+ you have to
+ agree as an organization
+ what runs fully
+ on its own
+ and where people check
+ in many cases
+ were referred to
+ that is where people
+ or humans
+ stay in the loop
+ I believe that
+ there are three stages here
+ that's my own benchmark
+ but
+ the first one is
+ where loops
+ are kind of happening
+ by accident
+ some people
+ get themselves
+ out of the loop
+ some people
+ are staying in the loop
+ but basically
+ everybody has
+ their own judgment
+ about the work
+ some of them are
+ letting agents
+ do everything
+ and they never check
+ and then
+ you get quality incidents
+ some of them are
+ overly checking
+ and then
+ you don't get the value
+ that you intended to have
+ but when everybody
+ makes their own rules
+ it never works
+ I want most organizations
+ to be very intentional
+ that's what I refer to
+ as being in the loop
+ by design
+ meaning that
+ you decide
+ what people have to
+ continue
+ check or initiate
+ or be the
+ deciding voice
+ or the initiating voice
+ because we want to
+ harvest their creativity
+ and judgment
+ and so on
+ versus places
+ where we
+ either already
+ allow or aim
+ during 2027
+ to create
+ completely autonomous processes
+ with everything that
+ it will take
+ more agents reviewing
+ the other agents work
+ more clear guardrails
+ and automated checks
+ such that if something
+ is wrong
+ that we are able to
+ to bring people
+ and so on
+ and I think that
+ while we are hearing
+ and you told
+ beautifully the story of
+ Spawn
+ the company that is
+ almost completely outside
+ of the loop
+ that's probably not
+ where most
+ regulated or
+ large companies
+ can be
+ at 2027
+ so
+ for each process
+ in a company
+ that is not
+ building games
+ and are able to be
+ very aggressive about
+ the complete autonomous
+ you need to weigh
+ the cost of mistake
+ your ability to guard
+ against making the mistake
+ or fix it quickly
+ and are you willing to
+ or your overall risk
+ appetite versus
+ a regulation
+ and versus
+ your overall
+ company culture
+ and where you want to be
+ I want you to
+ design
+ checks and processes
+ that lets
+ people become
+ more and more autonomous
+ in a way that works
+ and if
+ you understand that
+ there is a lot of review
+ fatigue when you
+ still leave people
+ in the loop
+ you also
+ work around that
+ and figure out
+ what to do either
+ you train people
+ on how to do that well
+ or you support
+ some of the review processes
+ and more and more
+ with AI
+ I think the biggest trap here
+ is to
+ not being intentional
+ like as long as
+ you're being intentional
+ and you
+ design
+ where people can
+ go off
+ and where people have to stay in
+ and you are very clear
+ with your communication
+ you are much better off
+ than other organizations
+ that sit in either side
+ of the spectrum
+ but without
+ a lot of intention
+ around them
+ so this is the thing
+ that I've been thinking about
+ a lot recently
+ I think that our
+ autonomy aspiration
+ I think that we're
+ going to peel it back
+ is my
+ is short
+ I think that
+ for most organizations
+ cyborgs are going to be
+ swarms
+ and what I mean by that is
+ the pattern that I'm seeing
+ with AI power users
+ is not
+ I initiate a thing
+ and come back two days later
+ to have that thing done
+ it is much more
+ I have five projects
+ with a coordinator agent
+ and I'm basically cycling
+ through each of those projects
+ getting it to do the next task
+ and then when that task
+ is initiated
+ I move on to the next one
+ and effectively a constant loop
+ and I don't know if that will
+ exist forever
+ but I think that it feels
+ closer to the right pattern
+ than I might have thought
+ a year ago
+ in terms of again
+ what we sort of aspire to
+ from an autonomy perspective
+ now obviously from a big organization
+ standpoint
+ there probably will be
+ categories of processes
+ that can be done
+ largely autonomously
+ so it's not that I'm
+ it's not that I'm advocating
+ for to sort of ignore that
+ or just keep people in
+ just because if it makes sense
+ or if it doesn't make sense
+ but I think that a lot of
+ the critical work
+ that involves any sort of
+ human judgment
+ will have
+ a more iterative process
+ than we might have thought
+ and I think your point about
+ spawn not being representative
+ is not just true
+ is true
+ but it's not just true
+ because they're a startup
+ and they were able to start fresh
+ the nature of their product
+ as an emergent world
+ that can be created
+ emergently
+ that is supposed to be created
+ emergently by agents
+ it's a custom designed
+ for minimal human intervention
+ you know what I mean
+ it is the product itself
+ is well suited to that
+ as opposed to
+ most of what gets made
+ in the world right now
+ whether it be at services
+ or products or otherwise
+ so I know this is something
+ I'm thinking about a lot
+ because I think it
+ it has a lot of impact on
+ how organization
+ or how the labs design
+ their models
+ how they design their harnesses
+ how we think about
+ training people on those harnesses
+ all that sort of stuff
+ but my belief going into
+ 2027 is that
+ at least for the next phase
+ for the next whatever period it is
+ it's it's going to be about
+ the cyborgs
+ the people who are really good
+ at commanding
+ the agent swarms
+ versus sort of some
+ aspiration of full autonomy
+ I agree
+ directionally
+ I think some areas
+ are more nuanced
+ that you have to drive for full autonomy
+ for getting the value
+ and of course
+ not in all places
+ we can afford to do that
+ I will also add
+ what you're saying
+ is that I think that
+ when you initiate
+ and direct the work
+ the review fatigue
+ is much less annoying
+ because you're basically
+ just making sure that
+ what you directed
+ is actually being executed
+ and when
+ people are
+ out of the loop
+ at the beginning
+ and they don't direct the work
+ this is often when
+ the review fatigue
+ because reviewing somebody else's work
+ is always much more tiring
+ than reviewing yours
+ so if it doesn't feel like yours
+ that's part of the problem
+ yeah I think that that's true
+ I've talked about this a lot
+ my mental shift
+ or attempted mental shift
+ to think about
+ review as part of the job
+ rather than some annoying
+ cost of doing it that way
+ which doesn't make it
+ always better
+ but I think it's a
+ closer to accurate
+ point of view
+ also again
+ for those of you who are
+ or trying to keep track
+ of the grains of salt
+ or handfuls of salt
+ with my particular takes
+ I basically operate
+ on the opposite side
+ of verifiability
+ to
+ coders and mathematicians
+ and things like that
+ right like everything that I do
+ is more or less
+ successful or not
+ based on
+ how my taste in judgment
+ interacts
+ with other people's
+ taste in judgment
+ which is just
+ effectively the opposite
+ of verifiable domain
+ so it could be that
+ the cyborg thing
+ that I'm talking about
+ is much closer to the side
+ of non verifiability
+ and there's much more
+ autonomous possibility
+ on on more verifiable things
+ oh you're just great
+ I think your own job security
+ who knows
+ yeah we'll see
+ okay
+ this is the
+ the heavy one
+ in the sense that
+ these are the questions
+ that we don't want to ask
+ but I believe that we have to
+ ask
+ and the question is
+ how do we create resilience
+ whether it's from security
+ whether it's from independence
+ ability to be independent
+ from a
+ vendor perspective
+ policy perspective
+ from where I sit
+ 2027 is going to be
+ a very interesting
+ and challenging year
+ in all of these aspects
+ and the question is
+ how much do you care
+ or how do you create this resilience
+ versus
+ being dependent on a single vendor
+ vendor or lab
+ or government
+ and then
+ also ask yourself
+ how well everything
+ that you're building is protected
+ cyber risk is
+ I think nobody will
+ argue that it's
+ it's
+ anything but growing
+ look again
+ at some of your decisions
+ and AI security
+ and processes
+ and investment
+ data privacy
+ anything that
+ might create a problem for you
+ know that everything is
+ even more vulnerable
+ and more and more companies
+ are being attacked
+ even though they're not talking about it
+ and very frequently
+ I think that the labs will ship
+ things that will be hard to compete
+ so
+ when you are going the other way
+ and trying to build your own
+ or to be more independent from them
+ there will be a cost to that
+ so decide which work
+ goes all in on a vendor
+ because you're willing
+ to pay the price
+ because of how good it is
+ or because pulling back
+ is not
+ that problematic for you
+ and choose which works
+ they multi-vendor
+ even in-house
+ going and built
+ in order to keep
+ your independence
+ if it's relevant to you
+ definitely you can consider
+ even hosting
+ and building your own harnesses
+ but know that this
+ also comes with a price
+ I have seen
+ companies that have been
+ very successful
+ to your point
+ in many cases
+ those are
+ very large companies
+ with large development teams
+ and a lot of in-house hardware
+ or at least the proficiency
+ to use cloud
+ to build on top of that
+ for their own
+ everything comes with a price
+ but it's part of the discussions
+ to be had
+ and remember that
+ vendor can decide
+ and I think that
+ it's very fresh
+ and with a 5.6 release
+ that they instill a lot of guardrails
+ or a government can decide
+ to shut things down
+ and so if you have business
+ critical stuff
+ relying on any of that
+ something to definitely consider
+ and I think that
+ the biggest trap here
+ is not to think about it
+ and like if you think about
+ security
+ and independence
+ and so on
+ as something that
+ is an afterthought
+ or just the problem of like
+ a handful of opinion company
+ this is
+ where you can go wrong
+ so look at your core
+ workflows
+ write down
+ what places are you willing to
+ stay as is
+ or go with a single vendor
+ and what other places
+ you need to have
+ plan B, C and D for them
+ and what are they
+ and for the security stands
+ definitely revisit everything
+ and perhaps you will need
+ to invest quite a lot of your
+ budget and attention in 2027
+ to harden a lot of your
+ protections against
+ the chaos that is out there
+ This is a little bit
+ tangential
+ but
+ this idea of
+ data sovereignty
+ it's something that
+ Microsoft is pushing
+ pretty hard
+ although it's very clearly
+ I think that's one of those
+ it's a belief
+ but it's also their business model
+ kind of things
+ given the way that
+ they've designed their models
+ which I think is great
+ from a market choice standpoint
+ but
+ how much do you think
+ organizations are really
+ do they care about that
+ are they going to care about that
+ are they buying that
+ open AI and Anthropic
+ can't be trusted
+ and they're just going to
+ compete against them
+ or are we going to be in a paradigm
+ where it's really still just
+ pick which big lab you're buying
+ from and that's that
+ for where I sit
+ it's very geographically connected
+ so Europe and some other countries
+ are probably much more conservative
+ for the most part
+ right there are some industries
+ that by design are more
+ more conservative
+ but I've seen way more
+ of this conversation happening
+ in specific geographies
+ versus others
+ and also when you have
+ in many cases people within
+ the company that have the ability
+ to own either fine tuning
+ or hosting of models and so on
+ then they will push very hard
+ so it's a combination of
+ sometimes having the ability
+ in house gets you to be very
+ aggressive about these conversations
+ and sometimes it's
+ other regulatory considerations
+ for the most part
+ it's very expensive
+ and not very practical
+ for many companies to
+ really do anything about it
+ except for complaining
+ or being worried
+ yeah I think that makes sense
+ I mean that
+ fable five designation
+ that cut the rest of the world off
+ on a whim is
+ was a was kind of a warning shot
+ for I think everyone else
+ yeah you know
+ I know you already did a prediction
+ but my prediction is that
+ something big is going to happen in
+ any of these domains in 2027
+ so be ready for that
+ or not but at least
+ I said that it's going to happen
+ okay last one
+ how do you manage
+ the most important asset
+ of your business
+ and that is people
+ and we have a lot of change
+ and a lot of what we were pushing
+ throughout this episode
+ is some radical
+ sometimes incremental
+ but sometimes radical changes
+ to work
+ and what we're telling people
+ and so on
+ and so you need to decide
+ how the adoption scales
+ and who carries the change
+ and to invest enough
+ money in the upskilling
+ and the change management
+ and money and attention right
+ not just money
+ and you also need to
+ have clear messaging
+ for your people
+ both about the expectations
+ and about the roles
+ carrot and a stick if you will
+ you also need to set
+ a minimum for everyone
+ because some people
+ will only be used
+ be using what others are building for them
+ but even that is important
+ if you want to drive
+ the value of everything
+ that we talked about
+ some people will need to
+ stay for almost all of the year
+ in the very uncomfortable
+ seat of change
+ people don't like to
+ to change
+ and you're asking a lot of them
+ I think that
+ managers and champions
+ or champions
+ or the people who are influential
+ are perhaps
+ the most important people
+ to work with
+ and to and give them the tools
+ and help them to communicate
+ clearly to their peers
+ and to their employees
+ what is expected
+ and how to go to
+ some of these changes
+ as well as being involved
+ in some of the redesign effort
+ and as I said at the beginning
+ you also want to protect
+ the well-being
+ some professions are
+ completely going through
+ the five stages of grief
+ whether those are engineers
+ or others
+ that the profession has already
+ radically been transformed
+ others
+ even if they're not there
+ they will be there
+ I can tell you even personally
+ that sometimes when I
+ work with Faber
+ and it's able to do
+ aspects of my work
+ very well
+ I do ask myself
+ if it's going to become even better
+ what will be my role
+ in all of that
+ so I can guarantee you
+ that others are feeling that
+ where they sit
+ and I want you to
+ first of all
+ I don't know if you need to go all the way to them
+ AI manifesto days
+ but at least
+ communicate clearly
+ the core messages to your employees
+ and then
+ make sure that you
+ establish a concrete plan
+ of how you go about
+ the people side
+ of everything that is happening
+ because without that
+ nothing else will drive the value
+ on the results that we're after
+ I think that
+ with everything that we just said
+ hopefully it's going to be very actionable
+ plan for you to go about and execute
+ plan and the intention
+ is probably the core thing
+ we have created for you
+ a companion experience
+ that will basically helps you both
+ run a 10 question for 2027
+ so you can evaluate where you are
+ and then
+ walk through the process
+ that we just showed
+ with some plumps
+ and concrete advice
+ on how to go about doing the process
+ awesome
+ well
+ I think the fact that this episode is about
+ two and a half times
+ as long as our normal episodes
+ is reflective of
+ a
+ our ability to talk
+ but b
+ the just the sheer amount
+ of
+ work to be done
+ that that is in front of everyone
+ I think that
+ there's one way to
+ recontextualize things
+ it's that
+ this is not
+ a subsection of work anymore
+ this is just the work
+ of being an organization in 2027
+ I would find it hard
+ hard to believe that for most organizations
+ there's a lot of stuff
+ that is more valuable
+ than managing these transitions
+ so hopefully this provides
+ some additional starting points
+ and
+ if and as we discover
+ that there are
+ a good examples
+ of some of these things being done
+ or b
+ organizational experience
+ that is finding that
+ we're totally off base
+ we'll share that as it comes up
+ but thank you new pharr for joining
+ and for leading us through this
