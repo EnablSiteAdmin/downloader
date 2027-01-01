@@ -1,0 +1,633 @@
+ Recursive self-improvement, safety versus freedom, software factories, JVON's Paradox,
+ SAS Pocalypse, and the end of the human Internet.
+ These are the biggest AI ideas of 2027.
+ The AI Daily Brief is a daily podcast and video about the most important news and discussions
+ in AI.
+ Alright friends, quick announcements before we dive in.
+ As we close out 2026, it feels very much like we are on the precipice of something even bigger
+ to come.
+ There are a set of ideas, some internal to AI, some about how we use AI, some about how AI
+ might impact society, that I believe are going to shape the year and or years to come and that's
+ what we're going to be talking about today.
+ I'll be going through them one by one and talking over two different companions for your
+ viewing pleasure.
+ The first, created and executed by Opus 55, with access to image generation via API that
+ tells the story as a civilization filling in.
+ The second talkover, and the much more ambitious of the two, comes from Opus 56, which
+ attempts, at varying levels of success, to visualize not just a representative image of
+ the big ideas, but to actually capture the essence of the ideas themselves.
+ We'll see how well it does.
+ We start with what may be, at least according to the labs, the biggest, most important,
+ and certainly most consequential idea of all, the idea of self-improvement or RSI, refers
+ to the process by which AI is used to build the next better version of AI.
+ On the one hand, there is nothing new about the labs using AI to support AI development.
+ In fact, this is a big part of why acceleration and model development has continued to increase.
+ Labs like Anthropic and OpenAI have estimated that the work they were doing by the end of
+ the year was happening at a pace several times faster than what they had done at the beginning
+ of the year, because largely due to the way that they can use their existing AI models
+ to improve the next generation of training.
+ But the part of RSI that is the most significant is not just the general idea of AI being
+ used to improve AI, it's the idea of it happening recursively and autonomously and by extension
+ potentially at a speed and opacity that doesn't allow humans to understand what's actually
+ happening.
+ The concern is that if AI is given too much latitude to improve itself, whether it's
+ fully autonomous or just the balance shifted too aggressively away from people and towards
+ the AI, that humans might very well find themselves out of the loop and unable to
+ control the pace of development.
+ At least that's the fear.
+ Now recursive self-improvement, like a lot of these ideas, is not necessarily super well
+ defined or even well agreed upon.
+ Broadly speaking, everyone does grok what RSI means, but where things get tricky is defining
+ what level between where we are now and what might be considered fully recursive self-improvement
+ is the appropriate line to draw.
+ This is very much not just a pedantic or academic exercise.
+ To the extent that we are going to have policy that dictates what labs and people
+ training models can and can't do, it is going to have to be built around some definitions
+ that are sufficiently agreed upon that that legislation can pass.
+ Many of the policy ideas that have been proposed by companies like Anthropic are to greater
+ or lesser extent just an attempt to codify those things and create a set of specific
+ guardrails that effectively act as a speed bump or speed limit even on how fast AI can
+ improve itself.
+ For some, the legislation here is simple, just ban RSI.
+ For others, the devil is going to be in the details, both from the standpoint of
+ not wanting to throw the baby out with the bathwater and lose all the beneficial gains
+ that more advanced AI could provide, as well as the practical challenge of figuring out
+ where the appropriate lines actually are.
+ Our next big idea is automated science.
+ Speaking of things that people are excited about in terms of their potential to positively
+ impact our lives, a lot of what happened in 2026 was more and more focused on
+ scientific research use cases.
+ Towards the end of the year, we got Claude Conjectures, a set of promising biological
+ findings that Anthropic was investing $100 million into other scientists and
+ scientific labs to go out and test to see their applicability in the real world
+ and their feasibility outside of theoretical scenarios.
+ Automated science is going to matter to the conversation in 2027 for a couple
+ of different reasons.
+ First of all, it's just going to be a big part of the emphasis for the labs
+ in terms of what they spend their time on.
+ One of the things that I think is extremely important to watch is the
+ extent to which automated science pushes labs in the direction of not just
+ selling raw intelligence in the form of tokens, but also getting in the
+ business of selling the outputs of intelligence.
+ Due to the frontier AI labs also inevitably become biology labs.
+ As a for example, automated science, however, is also going to be important
+ because it is going to be a big part of the conversation around both why we
+ should and why we should not restrict the speed at which AI development
+ happens.
+ What risks we will be forced to ask what risks are worth it if we can
+ plausibly get to the solutions to diseases that have just been taken
+ for granted, but don't have to be going forward.
+ Now, in all this debate, an incredibly important sub theme will be
+ safety versus freedom.
+ AI is hardly the first place where these two forces have been pitted
+ against one another, but it is very clearly the next battleground for it.
+ Almost all of the safety-based policies that are being proposed
+ involve some amount of restriction on what people can do.
+ I'm recording this about a week and a half before you're hearing it
+ on the day when the biggest debate and discussion is about
+ Anthropics saying that from Opus 56 on, their models will restrict
+ the ability of others to do AI research, specifically pre-training research.
+ This in and of itself is frustrating to some, but the implications
+ in the question of what else will get restricted is the bigger deal to many.
+ Now, the safety versus freedom conversation is on a societal level
+ a difficult one in the best of circumstances.
+ What makes it even more complicated in the context of AI
+ is that it is not known risks versus freedom, but highly
+ theoretical risks versus freedom.
+ The concerns that many of the most concerned have about AI
+ are rejected as fundamentally implausible by many others.
+ And yet they will argue, because the risks are existential,
+ there's no margin for error.
+ Now, by personal persuasion, I tend to be a bit in the Ben Franklin camp
+ of those who would give up essential liberty to purchase a little temporary safety
+ deserve neither liberty nor safety,
+ but the reality is policy can't be reduced to simple phrases and aphorisms
+ even if they come from Benjamin Franklin,
+ which is why this will be such an important idea heading into the new year.
+ Our next big idea follows a bit from the safety versus freedom conversation
+ and it is the end of public AI.
+ It is not overstating it to say that some see the decision made by Anthropic
+ to restrict the type of research that Claude can do as the beginning of this end.
+ And by the end of public AI, what most people would mean
+ is the notion that at some point, perhaps very soon,
+ the models will have crossed a capability threshold
+ that means they are no longer safe to be used by the general public,
+ that their access has to be tightly controlled and given only to a select few.
+ This is not an argument that everyone buys.
+ And in fact, Dworkesh Patel has recently been beating the drum
+ that one of our operating principles should be
+ that if AI is too powerful for the labs,
+ that if AI is too powerful the public,
+ it should be treated as also too powerful for the labs.
+ And of course, there is also the business model part of this conversation.
+ What if the labs decide that the better way to monetize
+ is to just use their own hyper-advanced tokens
+ that aren't being quickly commoditized by endless competition and pressure
+ from all corners?
+ What if the better model is just to hoard intelligence
+ and use it to compete with everyone for everything?
+ This might not be the default path going forward,
+ but it also isn't an inconceivable one.
+ For some, we have begun the slippery slope
+ and the only question is how fast we will slide.
+ If we do see some core division between the AI available to the labs
+ and the AI available to the general public,
+ will it increase our next big idea, cognitive inequality?
+ Is this particular type of inequality,
+ which is not about people's mental capacities,
+ but about the type of artificial intelligence they have access to
+ and how much of it they have access to,
+ that we should consider as fundamental
+ and something to be considered when it comes to policy
+ for the years to come?
+ Do the people who have preferential access to the best models
+ simply get so far ahead compared to everyone else
+ that it creates either A, a new division of the world
+ into haves and haves knots,
+ and or a giant sucking sound of the incredible amount of talent
+ that is just attracted to a very small handful of the labs
+ and companies that have access to the most advanced AI?
+ Certainly already, we are seeing a sense
+ among the best and brightest that the labs are the place to be
+ and that the relative freedom and unrestrictedness
+ plus the amount of it they have access to through their work
+ is going to be as big of a driver
+ of what they do with their talent as anything else.
+ And perhaps one way to resolve this issue
+ will be the discourse around an AI dividend.
+ Mostly right now, when you hear this term,
+ it's people talking about the idea
+ of these remarkably successful financial institutions
+ that are the labs sharing their prosperity more broadly.
+ Anthropic founder Tom Brown, for example, announced
+ that he and his wife would be donating $2.4 billion worth
+ of anthropic shares to 20 million US children
+ through the Trump accounts.
+ But I think the broader idea isn't just the mechanism
+ of handing AI money over to people,
+ but to also ask the question
+ of where the full value of AI is going to accrue
+ and is it likely to be too concentrated
+ in a small number of hands
+ and need some redistributive mechanism,
+ whether it's through these sort of voluntary donations
+ or something that involves deeper government engagement.
+ You can see that a sub theme
+ across a lot of these big ideas
+ is the gradual restructuring of society
+ around an economy that is largely driven by AI.
+ And because of that, highly concentrated
+ among a small handful of companies
+ that provide the intelligence to everyone else.
+ Now, the big idea that is most continuous
+ or at least duplicated from 2026
+ is that of the SAS Pocalypse.
+ The SAS Pocalypse refers to the idea
+ that AI is getting so good at coding and building software
+ that every company is at some point
+ just going to stop paying for seat-based SAS models,
+ rolling their own more precise software
+ that has exactly the features that they need.
+ This was a popular narrative on Wall Street
+ around the March and April timeframe
+ as investors quickly tried to shift their priors
+ from thinking about the seat-based AI world
+ as one that couldn't possibly justify the value
+ of all these infrastructure investments
+ to a token-based world
+ where revenue was growing faster
+ than anything they had ever seen
+ and the capability set was moving right along with it.
+ For some part of the year,
+ the SAS Pocalypse narrative died down,
+ but it has recently come back with a vengeance.
+ And it's come back in part
+ because of comments from Anthropic itself.
+ Now, interestingly, they were framed
+ in the context of cybersecurity
+ with Anthropic basically saying that they're trying
+ to reduce as many dependencies
+ on third-party platforms as they can.
+ In other words, they're not saying
+ that SAS companies don't provide enough value
+ for them to justify the cost.
+ They're saying that they introduce security risks
+ that might be untenable
+ in a world of advanced AI-powered hacking.
+ The last version of the SAS Pocalypse narrative
+ dissipated when it became clear
+ that most companies did not want to be in the business
+ of making and maintaining their own software.
+ But I think that this second round,
+ it will take into consideration
+ the security dimension,
+ which I think a lot of people will recognize is very real,
+ given how many problematic hacks
+ come through those third-party dependencies.
+ And it will also likely get more nuanced
+ in looking at not necessarily
+ how the biggest Fortune 500 organizations
+ are interacting with SAS,
+ but also how the long tail of buyers is
+ where there may be more dramatic effects more quickly.
+ A lot of SAS was already a bad fit
+ for small and medium-sized enterprises
+ full of features they didn't need
+ and costs they didn't want,
+ but with no real alternatives.
+ For those companies rolling your own,
+ especially when rolling your own means
+ a more succinct and thus more maintainable version
+ could look better.
+ And so I don't think it's necessarily the case
+ that the 2027 version of the SAS Pocalypse narrative
+ will go away quite as quickly as the 2026 did.
+ And indeed, just as we have SAS Pocalypse on one side,
+ we will likely have much more discussion
+ of Javon's Paradox on the other.
+ Javon's Paradox was one of the pro AI factions,
+ favorite philosophical and historical constructs
+ to reference this year.
+ It refers to the idea
+ that when costs of a technology
+ or a service go down,
+ it doesn't lead in most cases to less revenue
+ for the companies providing that technology or service.
+ Instead, the lowered cost of the thing
+ means more demand that couldn't afford it before
+ comes online and that new demand
+ tends to outweigh the price and margin compression
+ that comes from the reduced cost.
+ If your prices go down 50%,
+ but that unlocks 200% of your current demand,
+ you're still coming out ahead.
+ I think the biggest difference in the conversation
+ around Javon's Paradox in 2027
+ will that instead of just being a theory
+ that is bandied about on places like X and Substack,
+ people will be looking for more evidence
+ that is actually happening.
+ I think you'll see people paying attention to,
+ for example, ramp and stripe statistics
+ about how consumption patterns are changing,
+ where pockets of demand are going up,
+ how the overall composition of AI industry revenue looks,
+ and what parts come from what segments,
+ things like that.
+ It'll be a much more practical
+ and evidence-based big idea
+ than it has been up to now.
+ If you're leading AI inside an enterprise,
+ you already know that the gap right now
+ is in capability but execution.
+ That's why KPMG's You Can With AI
+ is back with a new season featuring conversations
+ with leaders like Serojit Chatterjee of Emma,
+ Mehbib of Rider, McKesson CIO, Ellery Fisher,
+ and others focused on practical execution.
+ What's working, what's not,
+ and what it actually takes to move from pilots
+ to real-scale impact across strategy,
+ data readiness, governance, workforce, and value.
+ And of course, it's co-hosted
+ by many of you.
+ And of course, it's co-hosted by me, Nathaniel Whittemore.
+ Go listen and subscribe at www.kpmg.us-ai-podcasts.
+ That's www.kpmg.us-ai-podcasts.
+ Believe it or not, recording this show is only the first step.
+ After that, it has to get edited.
+ Then the transcript has to turn into a summary.
+ The summary has to turn into shareable cards.
+ Those shareable cards have to turn into social posts,
+ and then all of that needs to become video clips on top of it.
+ And this is exactly the type of project
+ that tends to run into a very messy
+ but pretty standard process of picking different tools
+ for each steps and having to be the person
+ that moves things between them.
+ Sure, every tool did its job,
+ but it didn't know how to connect.
+ Base 44 takes a different approach.
+ Instead of picking a tool for each step of a workflow
+ and then painfully stitching them together afterwards,
+ you describe the whole thing in your own words
+ and it builds one piece of working software
+ that does all of it.
+ The systems that you can design and build with Base 44
+ from the database to the login
+ to the backend and hosting
+ actually allow you to move important workflows there
+ completely an end to end.
+ So if you have something working
+ and you're holding it together with a pile of separate tools,
+ go build the system it deserves.
+ Go to base44.com slash brief
+ for 30% off the builder plan for your first year.
+ That's base44.com slash brief
+ for 30% off your first year.
+ Thanks to Base 44 for sponsoring this episode.
+ If you want to up your AI and agent game in 2027,
+ check out superintelligence trainings at bsuper.ai.
+ No matter where you are,
+ whether you're racing to catch up,
+ building agentic leadership
+ and discovering how to do more than you ever thought possible
+ or if you're an AI champion for your organization
+ and helping shape the way that others learn AI as well,
+ superintelligent has a program to match.
+ These programs were all designed by a combination
+ of myself and frequent AI DB guest, Newfar Gaspar
+ and she is the leader.
+ So if you have ever thought to yourself,
+ damn, that Newfar is smart.
+ This is a way to get some direct training from her.
+ Find out more about all of this at bsuper.ai.
+ Here's why most legacy modernization projects fail.
+ The AI doing the work can't understand code bases at scale.
+ It sees a small slice of context,
+ examine syntax and misses years of decisions
+ distributed across the global application ecosystem.
+ Blitzy solves this the way it solves everything.
+ Grounded in your code before any migration begins,
+ Blitzy's agents reverse engineer the entire legacy system
+ into a persistent knowledge graph.
+ Every dependency, every constraint,
+ every piece of tribal knowledge
+ that used to live in one engineer's head.
+ From that understanding,
+ Blitzy autonomously executes language migrations,
+ framework upgrades and monolith
+ to microservices transformations,
+ all validated end-to-end.
+ One Blitzy customer modernized
+ a $10 million monolithic insurance stack in 16 weeks
+ against a 137-week baseline with coding agents.
+ That's 9x compression.
+ Retire technical debt while accelerating your roadmap.
+ See how at blitzy.com.
+ That's blitzy.com.
+ Now, for those who don't wish to debate
+ these big macro ideas
+ and who want to just focus on how they use AI internally,
+ it certainly feels like one of the big themes
+ will be one that the engineers started talking about
+ earlier this year, which is software factories.
+ Now, depending on which X or sub-stack
+ post your referencing,
+ software factories can mean a bunch of different stuff.
+ What I'm referring to for the sake of this big idea show
+ is the idea of reorganizing enterprise processes
+ around AI-native workflows that take advantage of agents
+ and that use building software and code
+ as a key part in delivering not just software products,
+ but other knowledge work products as well.
+ The idea of software factories
+ will, I think, be resonant
+ in that they give companies templates to potentially follow.
+ Instead of just thinking about how to become AI-native,
+ they'll be able to organize themselves
+ around examples of what that has meant for others like them.
+ And beyond just the specific idea
+ of software factories themselves,
+ I also think that this big idea represents
+ another important thing that will be the case,
+ will be that even as society is having these big debates
+ about power and control and safety and freedom,
+ for enterprises, it'll be an updated version
+ of the same thing that's been going on
+ for the last four years,
+ which is a race to adopt AI
+ and adapt to the new opportunities of AI
+ and use that to get out ahead of your competitors and peers.
+ That process of needing to integrate and adopt AI
+ has never changed,
+ no matter what's going on in the broader conversation
+ and I don't see that changing at all in 2027 either.
+ The next one is the big idea
+ that is the most amount of my subjective opinion
+ as opposed to just tea leaves that I'm reading from others,
+ although it is not entirely my construction
+ or without that external evidence.
+ I'm calling it cyborgs
+ and it refers to the idea
+ of what I think peak AI use will look like
+ in the coming year.
+ The conversation of autonomy has always been so loud
+ that I believe that there's broadly been a sense
+ that the end state of AI
+ is just the AI doing everything itself.
+ We value and prioritize and measure
+ AI's ability to go off and do things on its own.
+ For 18 months or more,
+ we were using meter statistics
+ about the duration of tasks
+ that agents could successfully complete
+ as the fundamental metric of how good agents were.
+ And if the power users that I see
+ are engaged in a highly iterative, very hands-on,
+ very directorial interactive pattern with their AI,
+ that's not to say that they don't have some big tasks
+ that they ask AI to go off and complete largely on their own.
+ But I think that on average,
+ the super ahead of the curve power users
+ probably are managing their AI a little bit more closely
+ than they maybe thought that they would
+ when they had imagined agent usage in the past.
+ You can kind of even see this
+ in the user interaction patterns
+ that the labs are pushing.
+ Things like Anthropics new project monothreads
+ where you have one coordinator agent
+ that manages everything on the other side
+ fit a model where you're directing
+ and managing lots of those projects.
+ If each of your projects has 20 sessions
+ underneath that you have to manage,
+ you hit your bandwidth really quickly.
+ If instead you have three to five core projects
+ and all of your work is interfacing
+ with the coordinator for each of those projects
+ at a given time, or perhaps in the future even more,
+ just interacting with your personal agent
+ like your duet or your dot
+ that does the coordinating with the coordinator agents,
+ it allows you to stay a lot more involved.
+ I think the other force driving the cyborg idea
+ is that in many cases, when it comes to the outputs of AI,
+ capability is not a substitute for human judgment.
+ And to be clear, this isn't because of some vein glorious idea
+ that only humans have taste and that AI doesn't
+ or that only humans have judgment and AI doesn't.
+ But what I do think is the case
+ is that the sheer volume of AI generated everything
+ has made people extremely sensitive to,
+ even allergic in some ways,
+ the things that feel like AI.
+ But that of course is a highly moving target.
+ And so even if in the abstract,
+ AI's have good judgment or taste,
+ a lot of times what good taste and judgment means
+ will be evolving so fast
+ that humans are going to have to stay involved.
+ Anyway, at least for the next period of time,
+ I think that the power users
+ will not just be those who initiate autonomous agents,
+ but who will be cyborgs who manage armies.
+ The next big idea also has subtext
+ of the power of the labs and is sovereign AI.
+ Other various versions of this include data sovereignty
+ and all of them amount to the concern,
+ especially among enterprises,
+ that they're really in some ways paying for AI twice.
+ They pay for it when they pay for it,
+ but they also pay for it in becoming part
+ of the training data
+ and having to feed so much into the machine.
+ Now, of course, the labs all have their zero retention
+ policies and things like that,
+ but there is still a sense
+ or at least a concern among many
+ that the net impact of all of the usage of AI
+ is to just allow the labs
+ to compete with whomever they'd like.
+ This has been one of the big themes
+ that Microsoft has shifted its narrative around
+ over the course of 2026.
+ In the middle of the year,
+ you started to see CEO Satya Nadella talking about this,
+ and it matched, of course, their business strategy,
+ which was to release a set of base models
+ that then could be fine-tuned
+ based on an organization's proprietary knowledge and data
+ with more power kept in the hands of those companies.
+ In 2027, the big question will be
+ whether this is something that companies
+ actually end up caring about in any sort of scale,
+ or whether it's one of those highfalutin' ideas
+ that everyone can agree with and rally around in principle,
+ but when push comes to shove,
+ they're just gonna work with whichever close company
+ has the best intelligence anyways
+ and kick some of those more downstream concerns
+ further down the road.
+ Almost through here, just three more to go,
+ and one of them is the verification bottleneck.
+ This refers to how the challenge of AI is shifting,
+ and for however much before,
+ it was how to get the most out of the systems.
+ It's now about how to design systems around the AI
+ that can actually do the verification
+ or the editing depending on your field
+ that makes all of that incredible output
+ actually useful.
+ Workslop has become a massive problem this year
+ as the generative and output capability of AI
+ basically just means people are shifting the burden of work
+ to the recipients of their work rather than themselves.
+ Instead of figuring out the exact right 10 slides
+ since it takes the AI basically no more time to do 50,
+ well, you send along the 50 page deck,
+ but that puts new constraints to consume that information
+ on all of the recipients,
+ which is basically imposing a cost on them.
+ Now that's the really basic version
+ of the verification bottleneck.
+ The more complex and perhaps more challenging one
+ is in areas where super advanced AI
+ is making potentially huge gains,
+ but in ways that are very, very difficult
+ and or time consuming to actually verify.
+ I'm thinking of course about things
+ like AI's proving of the Riemann hypothesis,
+ the proof for which comes with so much sheer volume
+ that it's quite difficult for any humans
+ to actually review and validate.
+ This will not just be a concept,
+ you'll also see a lot of entrepreneurial efforts I think
+ go into building better systems around verification,
+ whether those systems can keep up
+ with the increasing capabilities remains to be seen,
+ but it will be a big conversation.
+ The penultimate big idea is one that I include
+ almost more out of a feeling of obligation
+ than any real conviction.
+ It's physical AI, which refers to the way
+ that AI interacts with the physical world,
+ especially in the form of things like robotics.
+ To some extent, this is already real.
+ We have way more driving around as an easy for example,
+ and it seems like we might get
+ more prominent humanoid robots like the Tesla Optimus.
+ We've also had companies making progress
+ on their world models,
+ which are much better suited to physical AI applications.
+ And I suppose you could even include AI devices
+ like the long anticipated open AI device
+ as an example of physical AI as well.
+ The reason that I say that I include this
+ almost out of obligation is that it feels to me
+ and so many that at some point this has to become real,
+ specifically around robotics.
+ And yet for as fast as AI is changing on our screens,
+ it does feel like we tend to overestimate the speed
+ at which it's going to move into the physical world.
+ Also, if you've heard my predictions conversation
+ with Kevin Roos, you'll know that I have suspicions
+ that robots are going to end up paying quite a bit
+ for the sins of the rest of AI.
+ And I wouldn't be surprised to see some very strict
+ and preventive and preemptive restrictions
+ on how actual embodied AI rolls out.
+ The biggest area where I think physical AI
+ absolutely gets a big upgrade in 2027 is around vehicles,
+ where I think that the trends there
+ will do nothing but accelerate.
+ And the last big idea is kind of a doozy,
+ the end of the human internet.
+ It was in 2026 when Cloudflare said that for the first time,
+ the amount of agent usage of the internet
+ that they were seeing had exceeded human usage
+ for the first time.
+ And that was even before the advent of personal agents
+ for which a lot of the use cases
+ that the companies are pushing have to do
+ with basically outsourcing your usage of the internet
+ to those agents.
+ There's already some real bummer parts of this
+ as anyone who has dealt with any sort of comment section
+ on any part of social media
+ over the last year can tell you,
+ but there's also some really profound implications
+ aside from just annoying posting bots.
+ What happens to the digital advertising market
+ if some meaningful percentage of shopping
+ is done by agents instead of by humans?
+ Ads that have clever turns of phrase
+ or pull in your heartstrings,
+ basically anything that involves brand
+ has a lot less sway when it's just agents
+ doing research to make their own decisions.
+ I think that we have barely started
+ to explore the implications
+ of the end of the human internet
+ or even the less traumatic version
+ of the one where we're cohabitating it
+ with many, many more agents.
+ And of course, the inverse of those challenges
+ are the opportunities that come with it as well.
+ New ways to design for a new audience
+ and many entrepreneurs are currently focusing there.
+ Still the changes make it hard to imagine
+ what some parts of the internet
+ are even going to look like a year from now.
+ So that is the list,
+ the biggest AI ideas I believe in heading into 2027.
+ Let me know in the comments what you thought
+ I missed where you disagree
+ and thank you for another wonderful year
+ here at the AI Daily Brief
+ and here's to an even better,
+ more dynamic, more exciting and grazier 2027.
+ For now, that is going to do it
+ for the AI Daily Brief, signing off for 2026.
+ Until next year, peace.
